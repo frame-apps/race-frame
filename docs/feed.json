@@ -1,6 +1,6 @@
 {
-"generated":"2026-12-02T11:26:35Z",
-"count":298,
+"generated":"2026-12-02T17:13:41Z",
+"count":296,
 "sources":[
 {
 "series":"Formula 1",
@@ -358,31 +358,6 @@
 "Cars"
 ],
 "disc":"Tin-tops"
-},
-{
-"series":"Formula 2",
-"title":"Lusail International Circuit , Lusail",
-"date":"2026-11-28",
-"endDate":"2026-11-28",
-"location":"",
-"source_series":"Formula 2",
-"groups":[
-"Cars"
-],
-"disc":"Open-wheel"
-},
-{
-"series":"MotoGP",
-"title":"Valencia GP – Race",
-"start":"2026-11-29T13:00:00Z",
-"end":"2026-11-29T13:00:00Z",
-"location":"Circuit Ricardo Tormo, Spain",
-"session":"race",
-"source_series":"MotoGP",
-"groups":[
-"Bikes"
-],
-"disc":"Circuit"
 },
 {
 "series":"Formula 1",
