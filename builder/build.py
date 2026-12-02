@@ -495,10 +495,16 @@ def main():
         report.append({"series": s["name"], "status": status, "source": used, "events": len(got), "error": err})
         log(f"  -> {status} ({len(got)})")
 
+    # manual rows are dropped once an automatic source has any event for that series inside the row's dates
     manual = load_manual()
-    have = {(e["series"], (e.get("date") or (e.get("start") or "")[:10])) for e in events}
+    auto_days = {}
+    for e in events:
+        auto_days.setdefault(e["series"], set()).add(e.get("date") or (e.get("start") or "")[:10])
     for e in manual:
-        if (e["series"], e.get("date") or e["start"][:10]) not in have:
+        d1 = e.get("date") or e["start"][:10]
+        d2 = e.get("endDate") or d1
+        days = auto_days.get(e["series"], set())
+        if not any(d1 <= d <= d2 for d in days):
             e["source_series"] = e["series"]
             events.append(e)
 
