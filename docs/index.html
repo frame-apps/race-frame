@@ -460,7 +460,7 @@
     <div id="controls">
     <div id="bar">
       <div id="tabs"></div>
-      <div class="seg"><button id="vList">List</button><button id="vWeek">Week</button><button id="vNews">News</button></div>
+      <div class="seg"><button id="vList">List</button><button id="vWeek">This week</button><button id="vNews">News</button></div>
       <div class="seg"><button id="btnSeries">Series</button></div>
     </div>
     <div id="subtabs"></div>
@@ -1283,7 +1283,7 @@
         (timed.length ? '<div class="wm-strip">' + nights + segs + nowM + '</div>' + ticks : '') +
         (rows || '<div class="wm-empty">Nothing on</div>') + '</div>';
     }
-    $('view').innerHTML = html ? '<div class="wm-grid">' + html + '</div>' : '<div class="empty">Nothing on in the next 7 days in this view.<br>Switch to List to see further ahead.</div>';
+    $('view').innerHTML = html ? '<div class="wm-grid">' + html + '</div>' : '<div class="empty">Nothing on this week in this view.<br>Switch to List to see further ahead.</div>';
   }
 
   function renderWeek(vis, now) {
