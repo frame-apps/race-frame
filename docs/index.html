@@ -199,6 +199,32 @@
     .ev .m { font-size: 12px; white-space: normal; }
     .badge { font-size: 10px; padding: 1px 5px; }
     .empty { font-size: 15px; }
+    /* phone week view: stacked day cards */
+    .wm-day { margin-top: 12px; background: var(--panel); border-radius: 12px; padding: 12px 12px 6px; }
+    .wm-day.today { box-shadow: inset 0 0 0 1px var(--accent); }
+    .wm-head { display: flex; align-items: baseline; font-size: 13px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); }
+    .wm-day.today .wm-head { color: var(--accent); }
+    .wm-head b { font-size: 22px; color: var(--text); letter-spacing: 0; margin-right: 8px; font-weight: 600; }
+    .wm-day.today .wm-head b { color: var(--accent); }
+    .wm-head .cnt { margin-left: auto; font-weight: 500; letter-spacing: 0; text-transform: none; font-size: 12px; }
+    .wm-strip { position: relative; height: 16px; border-radius: 4px; background: var(--panel2); margin: 10px 0 4px; overflow: hidden; }
+    .wm-strip .nt { position: absolute; top: 0; bottom: 0; background: rgba(90,110,180,0.22); }
+    .wm-strip .sg { position: absolute; top: 2px; bottom: 2px; border-radius: 3px; min-width: 4px; opacity: 0.95; }
+    .wm-strip .nw { position: absolute; top: -2px; bottom: -2px; width: 2px; background: var(--live); }
+    .wm-ticks { position: relative; height: 12px; font-size: 9px; color: var(--muted); margin-bottom: 4px; }
+    .wm-ticks span { position: absolute; transform: translateX(-50%); }
+    .wm-ticks span:first-child { transform: none; }
+    .wm-ticks span:last-child { transform: translateX(-100%); }
+    .wm-row { display: flex; align-items: flex-start; padding: 8px 0; border-top: 1px solid var(--line); font-size: 14px; cursor: pointer; }
+    .wm-row .tm { width: 66px; flex: none; font-weight: 600; font-variant-numeric: tabular-nums; }
+    .wm-row .tm small { display: block; font-size: 10px; color: var(--muted); font-weight: 500; }
+    .wm-row .dt { width: 8px; height: 8px; border-radius: 50%; flex: none; margin: 6px 10px 0 0; }
+    .wm-row .tx { flex: 1; min-width: 0; line-height: 1.3; }
+    .wm-row .tx b { font-size: 11px; letter-spacing: 0.05em; text-transform: uppercase; display: block; }
+    .wm-row.practice { opacity: 0.6; }
+    .wm-row.live .tm { color: var(--live); }
+    .wm-row.pinned { background: linear-gradient(90deg, rgba(255,204,0,0.10), transparent 70%); }
+    .wm-empty { color: var(--muted); font-size: 13px; padding: 6px 0 8px; }
     .week { min-height: 640px; height: 640px; }
     .wk-hours { width: 26px; }
     .wk-hours span { font-size: 10px; }
@@ -903,7 +929,43 @@
     var v = $('view'), scroll = v.scrollTop; v.innerHTML = html; v.scrollTop = scroll;
   }
 
+  function renderWeekPhone(vis, now) {
+    var html = '', todayKey = todayKeyCache, a = +cfg.dimStart, b = +cfg.dimEnd, nights = '';
+    if (a !== b) nights = a < b ? '<i class="nt" style="left:' + (a / 24 * 100) + '%;width:' + ((b - a) / 24 * 100) + '%"></i>'
+      : '<i class="nt" style="left:0;width:' + (b / 24 * 100) + '%"></i><i class="nt" style="left:' + (a / 24 * 100) + '%;right:0"></i>';
+    var ticks = '<div class="wm-ticks"><span style="left:0">12a</span><span style="left:25%">6a</span><span style="left:50%">12p</span><span style="left:75%">6p</span><span style="left:100%">12a</span></div>';
+    for (var i = 0; i < 7; i++) {
+      var key = addDaysKey(todayKey, i);
+      var timed = vis.filter(function (e) { return !e.tbc && dateKeyOf(e.start) === key; });
+      var dated = vis.filter(function (e) { return e.tbc && e.dateKey <= key && (e.endKey || e.dateKey) >= key; });
+      var segs = timed.map(function (e) {
+        var top = minuteOfDay(e.start), dur = Math.max(30, Math.min(1440 - top, (e.end - e.start) / 60000));
+        return '<i class="sg" style="left:' + (top / 1440 * 100) + '%;width:' + (dur / 1440 * 100) + '%;background:' + colorFor(e.series) + '"></i>';
+      }).join('');
+      var nowM = key === todayKey ? '<i class="nw" style="left:' + (minuteOfDay(now) / 1440 * 100) + '%"></i>' : '';
+      var rows = timed.map(function (e) {
+        var live = e.start <= now && e.end > now, pin = cfg.pinned && evId(e) === cfg.pinned;
+        return '<div class="wm-row' + (e.practice ? ' practice' : '') + (live ? ' live' : '') + (pin ? ' pinned' : '') + '" data-id="' + esc(evId(e)) + '">' +
+          '<div class="tm">' + fmtTime(e.start) + (isNightHour(partsOf(e.start).h) ? ' <span class="moon">☾</span>' : '') + (live ? '<small style="color:var(--live)">LIVE</small>' : '') + '</div>' +
+          '<i class="dt" style="background:' + colorFor(e.series) + '"></i><div class="tx"><b style="color:' + colorFor(e.series) + '">' + esc(e.series) + (pin ? ' 📌' : '') + '</b>' + esc(e.title) + '</div></div>';
+      }).join('') + dated.map(function (e) {
+        var pin = cfg.pinned && evId(e) === cfg.pinned, multi = e.endKey && e.endKey > e.dateKey;
+        var lbl = multi ? (key === e.dateKey ? 'Starts' : key === e.endKey ? 'Final day' : 'Day ' + (daysBetween(e.dateKey, key) + 1)) : 'All day';
+        return '<div class="wm-row' + (pin ? ' pinned' : '') + '" data-id="' + esc(evId(e)) + '"><div class="tm" style="color:var(--muted)">' + lbl + '<small>times TBC</small></div>' +
+          '<i class="dt" style="background:' + colorFor(e.series) + '"></i><div class="tx"><b style="color:' + colorFor(e.series) + '">' + esc(e.series) + (pin ? ' 📌' : '') + '</b>' + esc(e.title) + '</div></div>';
+      }).join('');
+      var n = timed.length + dated.length;
+      html += '<div class="wm-day' + (key === todayKey ? ' today' : '') + '"><div class="wm-head"><b>' + esc(keyFmt(key, { day: 'numeric' })) + '</b>' +
+        esc(key === todayKey ? 'Today' : i === 1 ? 'Tomorrow' : keyFmt(key, { weekday: 'long' })) +
+        '<span class="cnt">' + (n ? n + (n === 1 ? ' event' : ' events') : '') + '</span></div>' +
+        (timed.length ? '<div class="wm-strip">' + nights + segs + nowM + '</div>' + ticks : '') +
+        (rows || '<div class="wm-empty">Nothing on</div>') + '</div>';
+    }
+    $('view').innerHTML = html;
+  }
+
   function renderWeek(vis, now) {
+    if (window.innerWidth <= 700) return renderWeekPhone(vis, now);
     var todayKey = todayKeyCache, days = [];
     for (var i = 0; i < 7; i++) days.push(addDaysKey(todayKey, i));
     var hours = '';
@@ -1083,6 +1145,8 @@
     if (window.innerWidth <= 700) window.scrollTo({ top: 0, behavior: 'smooth' });
   }
   $('view').addEventListener('click', pinFrom);
+  var wasPhone = window.innerWidth <= 700;
+  window.addEventListener('resize', function () { var ph = window.innerWidth <= 700; if (ph !== wasPhone) { wasPhone = ph; render(); } });
   $('later').addEventListener('click', pinFrom);
   $('hero').addEventListener('click', function (e) {
     if (e.target.id === 'btnUnpin') { cfg.pinned = ''; saveCfg(); render(); }
