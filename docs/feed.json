@@ -1,6 +1,6 @@
 {
-"generated":"2026-12-02T10:30:53Z",
-"count":299,
+"generated":"2026-12-02T11:26:35Z",
+"count":298,
 "sources":[
 {
 "series":"Formula 1",
@@ -370,19 +370,6 @@
 "Cars"
 ],
 "disc":"Open-wheel"
-},
-{
-"series":"Moto2",
-"title":"Valencia GP – Race",
-"start":"2026-11-29T11:15:00Z",
-"end":"2026-11-29T11:15:00Z",
-"location":"Circuit Ricardo Tormo, Spain",
-"session":"race",
-"source_series":"MotoGP",
-"groups":[
-"Bikes"
-],
-"disc":"Circuit"
 },
 {
 "series":"MotoGP",
