@@ -1,0 +1,1028 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="theme-color" content="#0b0d10">
+<title>Race Frame</title>
+<style>
+  :root {
+    --bg: #0b0d10; --panel: #14181d; --panel2: #1b2027; --line: #262c35;
+    --text: #eef1f5; --muted: #8b95a3; --accent: #ffcc00; --live: #ff3b3b; --ok: #3ddc84; --night: rgba(90,110,180,0.10);
+  }
+  * { box-sizing: border-box; min-width: 0; }
+  html, body { margin: 0; height: 100%; background: var(--bg); color: var(--text);
+    font-family: -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    -webkit-font-smoothing: antialiased; overflow: hidden; }
+  body.dim #app { filter: brightness(0.35); }
+  #app { display: flex; height: 100%; transition: filter 1s; }
+  #side { width: 34%; min-width: 290px; padding: 3vh 2.2vw; display: flex; flex-direction: column; border-right: 1px solid var(--line); overflow: hidden; }
+  #main { flex: 1; display: flex; flex-direction: column; }
+  @media (orientation: portrait) {
+    #app { flex-direction: column; }
+    #side { width: 100%; min-width: 0; border-right: 0; border-bottom: 1px solid var(--line); padding: 2vh 4vw; flex: none; }
+    #later { display: none; }
+  }
+
+  #clock { font-size: 11vmin; font-weight: 300; letter-spacing: -0.02em; line-height: 1; }
+  #date { font-size: 2.4vmin; color: var(--muted); margin-top: 0.8vmin; text-transform: uppercase; letter-spacing: 0.12em; }
+
+  #hero { margin-top: 3vmin; background: var(--panel); border-radius: 2vmin; padding: 2.8vmin 3vmin; position: relative; overflow: hidden; flex: none; }
+  #hero .label { font-size: 1.9vmin; letter-spacing: 0.18em; text-transform: uppercase; color: var(--muted); }
+  #hero .label.live { color: var(--live); }
+  #hero .series { font-size: 2.5vmin; font-weight: 700; margin-top: 1.2vmin; }
+  #hero .title { font-size: 4vmin; font-weight: 600; line-height: 1.15; margin-top: 0.5vmin; }
+  #hero .when { font-size: 2.8vmin; margin-top: 1.2vmin; }
+  #hero .count { font-size: 5.6vmin; font-weight: 300; color: var(--accent); margin-top: 0.8vmin; font-variant-numeric: tabular-nums; }
+  #hero .where, #hero .watch { font-size: 2.2vmin; color: var(--muted); margin-top: 0.9vmin; }
+  #hero .watch { color: var(--text); }
+  #hero .bar { position: absolute; left: 0; top: 0; bottom: 0; width: 0.8vmin; }
+  #hero .more { font-size: 2vmin; color: var(--muted); margin-top: 1vmin; }
+
+  #later { margin-top: 2.5vmin; overflow: hidden; }
+  #later h4 { margin: 0 0 1vmin; font-size: 1.8vmin; letter-spacing: 0.16em; text-transform: uppercase; color: var(--muted); font-weight: 700; }
+  #later .li { display: flex; font-size: 2.1vmin; padding: 0.8vmin 0; border-bottom: 1px solid var(--line); }
+  #later .li .tt { width: 17vmin; flex: none; white-space: nowrap; font-variant-numeric: tabular-nums; color: var(--muted); }
+  #later .li .nn { flex: 1; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+
+  /* tab bar */
+  #bar { display: flex; align-items: center; padding: 1.2vmin 2vw 0; border-bottom: 1px solid var(--line); }
+  #tabs { flex: 1; display: flex; overflow-x: auto; scrollbar-width: none; }
+  #tabs::-webkit-scrollbar { display: none; }
+  .tab { flex: none; background: none; border: 0; border-bottom: 0.4vmin solid transparent; color: var(--muted); font: inherit;
+    font-size: 2vmin; font-weight: 600; padding: 1vmin 1.4vmin 1.2vmin; margin-right: 0.4vmin; white-space: nowrap; border-radius: 0; }
+  .tab.on { color: var(--text); border-bottom-color: var(--accent); }
+  .tab .n { font-weight: 400; color: var(--muted); margin-left: 0.6vmin; font-size: 1.7vmin; }
+  .seg { display: flex; flex: none; margin-left: 1.2vmin; margin-bottom: 0.8vmin; }
+  .seg button { border-radius: 0; margin: 0; }
+  .seg button:first-child { border-radius: 1vmin 0 0 1vmin; }
+  .seg button:last-child { border-radius: 0 1vmin 1vmin 0; border-left: 0; }
+  .seg button.on { background: var(--text); color: var(--bg); }
+  #subtabs { display: flex; overflow-x: auto; scrollbar-width: none; padding: 1vmin 2vw 0.2vmin; }
+  #subtabs::-webkit-scrollbar { display: none; }
+  #subtabs:empty { display: none; }
+  .chip2 { flex: none; background: var(--panel2); border: 1px solid var(--line); color: var(--muted); border-radius: 99px;
+    font: inherit; font-size: 1.8vmin; font-weight: 600; padding: 0.7vmin 1.6vmin; margin-right: 0.8vmin; white-space: nowrap; }
+  .chip2.on { background: var(--accent); border-color: var(--accent); color: #111; }
+  .chip2 .n { font-weight: 400; margin-left: 0.5vmin; opacity: 0.75; }
+  .ev .t .rng { color: var(--muted); font-weight: 600; }
+  .ev .t .onnow { color: var(--ok); }
+  #rotDots { height: 0.3vmin; background: var(--line); position: relative; }
+  #rotDots i { position: absolute; left: 0; top: 0; bottom: 0; background: var(--accent); width: 0; }
+
+  /* list view */
+  #view { flex: 1; overflow-y: auto; padding: 0 2vw 2vh; -webkit-overflow-scrolling: touch; position: relative; }
+  .day { margin-top: 2vmin; }
+  .dayhead { font-size: 1.9vmin; font-weight: 700; letter-spacing: 0.16em; text-transform: uppercase; color: var(--muted);
+    padding: 0.8vmin 0; border-bottom: 1px solid var(--line); position: sticky; top: 0; background: var(--bg); z-index: 1; }
+  .dayhead.today { color: var(--accent); }
+  .ev { display: flex; align-items: stretch; padding: 1.1vmin 0; border-bottom: 1px solid var(--line); }
+  .ev .t { width: 14.5vmin; flex: none; font-size: 2.6vmin; font-weight: 600; font-variant-numeric: tabular-nums; padding-top: 0.2vmin; white-space: nowrap; }
+  .ev .t small { display: block; font-size: 1.7vmin; font-weight: 500; color: var(--accent); margin-top: 0.3vmin; }
+  .ev .t .moon { font-size: 1.7vmin; color: #8fa3e8; margin-left: 0.5vmin; font-weight: 400; }
+  .ev .chip { width: 0.6vmin; flex: none; border-radius: 0.3vmin; margin-right: 1.6vmin; }
+  .ev .body { flex: 1; }
+  .ev .s { font-size: 1.8vmin; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; }
+  .ev .s .fav { color: var(--accent); margin-left: 0.6vmin; }
+  .ev .n { font-size: 2.6vmin; margin-top: 0.2vmin; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .ev .m { font-size: 1.9vmin; color: var(--muted); margin-top: 0.3vmin; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .ev .m b { color: var(--text); font-weight: 500; }
+  .ev.live .t { color: var(--live); }
+  .ev.practice { opacity: 0.6; }
+  .ev.isfav .n { font-weight: 600; }
+  .badge { display: inline-block; font-size: 1.4vmin; font-weight: 800; letter-spacing: 0.1em; padding: 0.2vmin 0.8vmin;
+    border-radius: 0.6vmin; background: var(--live); color: #fff; margin-left: 1vmin; vertical-align: middle; }
+  .empty { color: var(--muted); font-size: 2.4vmin; padding: 6vmin 0; text-align: center; line-height: 1.5; }
+
+  /* week view */
+  .week { display: flex; height: 100%; min-height: 420px; padding-top: 1.2vmin; }
+  .wk-hours { width: 5vmin; flex: none; position: relative; margin-top: var(--wkhead); }
+  .wk-hours span { position: absolute; right: 0.8vmin; font-size: 1.5vmin; color: var(--muted); transform: translateY(-50%); }
+  .wk-days { flex: 1; display: flex; }
+  .wk-col { flex: 1; display: flex; flex-direction: column; border-left: 1px solid var(--line); }
+  .wk-head { height: var(--wkhead); flex: none; padding: 0 0.6vmin; font-size: 1.7vmin; color: var(--muted); font-weight: 700; text-transform: uppercase; letter-spacing: 0.08em; overflow: hidden; }
+  .wk-head b { display: block; font-size: 2.8vmin; color: var(--text); letter-spacing: 0; font-weight: 600; }
+  .wk-head .tbc { font-size: 1.4vmin; font-weight: 500; text-transform: none; letter-spacing: 0; margin-top: 0.3vmin; }
+  .wk-head .tbc div { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; line-height: 1.35; }
+  .wk-col.today .wk-head, .wk-col.today .wk-head b { color: var(--accent); }
+  .wk-body { flex: 1; position: relative; border-top: 1px solid var(--line); }
+  .wk-night { position: absolute; left: 0; right: 0; background: var(--night); }
+  .wk-grid { position: absolute; left: 0; right: 0; border-top: 1px dashed rgba(255,255,255,0.05); }
+  .wk-ev { position: absolute; border-radius: 0.6vmin; padding: 0.3vmin 0.5vmin; overflow: hidden; font-size: 1.45vmin; line-height: 1.2;
+    color: #0b0d10; font-weight: 600; border: 1px solid rgba(0,0,0,0.35); }
+  .wk-ev span { display: block; font-weight: 400; opacity: 0.85; }
+  .wk-ev.practice { opacity: 0.68; }
+  .wk-ev.live { box-shadow: 0 0 0 0.3vmin var(--live); }
+  .wk-now { position: absolute; left: -1px; right: 0; height: 0.3vmin; background: var(--live); z-index: 2; }
+  .wk-now::before { content: ""; position: absolute; left: -0.6vmin; top: -0.5vmin; width: 1.3vmin; height: 1.3vmin; border-radius: 50%; background: var(--live); }
+
+  #foot { display: flex; align-items: center; padding: 1vmin 2vw; border-top: 1px solid var(--line); font-size: 1.7vmin; color: var(--muted); }
+  #foot .src { flex: 1; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  #foot button { margin-left: 1vmin; }
+  button { background: var(--panel2); color: var(--text); border: 1px solid var(--line); border-radius: 1vmin;
+    padding: 0.9vmin 1.6vmin; font-size: 1.8vmin; font-family: inherit; cursor: pointer; }
+  button.primary { background: var(--accent); color: #111; border-color: var(--accent); font-weight: 700; }
+  .ok { color: var(--ok); } .bad { color: var(--live); }
+
+  /* overlays */
+  .overlay { position: fixed; left: 0; top: 0; right: 0; bottom: 0; background: rgba(0,0,0,0.85); z-index: 10; display: none; overflow-y: auto; }
+  .overlay.open { display: block; }
+  .box { max-width: 900px; margin: 3vh auto; background: var(--panel); border-radius: 12px; padding: 22px 24px; font-size: 15px; }
+  .box h2 { margin: 0 0 4px; font-size: 22px; }
+  .box h3 { margin: 22px 0 6px; font-size: 14px; text-transform: uppercase; letter-spacing: 0.1em; color: var(--accent); }
+  .box p.hint { color: var(--muted); margin: 4px 0 8px; font-size: 13px; line-height: 1.45; }
+  .box label { display: block; margin: 8px 0; }
+  .box input[type=text], .box input[type=number], .box textarea {
+    width: 100%; background: var(--bg); color: var(--text); border: 1px solid var(--line); border-radius: 6px; padding: 8px; font-size: 15px; font-family: inherit; }
+  .box input[type=number] { width: 80px; }
+  .box textarea { min-height: 110px; font-family: Menlo, Consolas, monospace; font-size: 13px; }
+  .box .row { display: flex; flex-wrap: wrap; align-items: center; }
+  .box .row > label { margin-right: 22px; }
+  .box .actions { margin-top: 20px; text-align: right; }
+  .box .actions button, .box .tools button { font-size: 15px; padding: 9px 16px; margin-left: 8px; }
+  .box .tools { float: right; margin-top: -2px; }
+  code { background: var(--bg); padding: 1px 5px; border-radius: 4px; }
+
+  .srow { display: flex; align-items: center; padding: 9px 0; border-bottom: 1px solid var(--line); }
+  .srow .dot { width: 14px; height: 14px; border-radius: 50%; flex: none; margin-right: 12px; }
+  .srow .nm { flex: 1; font-size: 16px; }
+  .srow .nm small { color: var(--muted); margin-left: 8px; font-size: 13px; }
+  .srow button { min-width: 44px; min-height: 40px; margin-left: 8px; font-size: 18px; padding: 4px 10px; }
+  .srow button.star.on { color: var(--accent); }
+  .srow button.show { font-size: 14px; min-width: 76px; }
+  .srow button.show.on { background: var(--ok); color: #071; border-color: var(--ok); font-weight: 700; }
+  .srow.off .nm { color: var(--muted); }
+</style>
+</head>
+<body>
+<div id="app">
+  <section id="side">
+    <div id="clock">--:--</div>
+    <div id="date"></div>
+    <div id="hero"></div>
+    <div id="later"></div>
+  </section>
+  <section id="main">
+    <div id="bar">
+      <div id="tabs"></div>
+      <div class="seg"><button id="vList">List</button><button id="vWeek">Week</button></div>
+      <div class="seg"><button id="btnSeries">Series</button></div>
+    </div>
+    <div id="subtabs"></div>
+    <div id="rotDots"><i></i></div>
+    <div id="view"><div class="empty">Loading schedule…</div></div>
+    <div id="foot">
+      <div class="src" id="status">Starting…</div>
+      <button id="btnRefresh" title="Refresh now">↻</button>
+      <button id="btnFull" title="Full screen">⛶</button>
+      <button id="btnSettings" title="Settings">⚙</button>
+    </div>
+  </section>
+</div>
+
+<div id="series" class="overlay">
+  <div class="box">
+    <div class="tools"><button id="sAll">Show all</button><button id="sNone">Hide all</button><button id="sDone" class="primary">Done</button></div>
+    <h2>Series</h2>
+    <p class="hint">Show or hide each series, and ★ your favourites. Favourites get their own tab and are listed first in “Coming up”.</p>
+    <div id="seriesList"></div>
+  </div>
+</div>
+
+<div id="settings" class="overlay">
+  <div class="box">
+    <h2>Race Frame settings</h2>
+    <p class="hint">Saved on this tablet only. Tap Save to apply.</p>
+
+    <h3>Display</h3>
+    <div class="row">
+      <label>Time zone <input type="text" id="s_tz" placeholder="blank = tablet's own (e.g. Australia/Brisbane)" style="width:300px"></label>
+      <label>Days ahead <input type="number" id="s_days" min="1" max="365"></label>
+      <label>Refresh every (min) <input type="number" id="s_refresh" min="10" max="1440"></label>
+    </div>
+    <div class="row">
+      <label><input type="checkbox" id="s_practice"> Show practice sessions</label>
+      <label>Auto-rotate tabs every <input type="number" id="s_rotate" min="0" max="3600"> s (0 = off)</label>
+    </div>
+    <div class="row">
+      <label>Night hours from <input type="number" id="s_dimStart" min="0" max="23"> to <input type="number" id="s_dimEnd" min="0" max="23"></label>
+      <label><input type="checkbox" id="s_dim"> Dim the screen during night hours</label>
+    </div>
+    <p class="hint">Sessions starting in night hours get a ☾ so you know which ones to record or catch on replay. The week view shades them.</p>
+
+    <h3>Combined feed</h3>
+    <p class="hint">The nightly-built schedule from your GitHub repo (every series, tagged by discipline). Leave as is unless you move it.</p>
+    <label>Feed URL <input type="text" id="s_feed"></label>
+
+    <h3>Direct sources (backup)</h3>
+    <p class="hint">Used automatically if the feed can't be reached. Tick to always load them as well.</p>
+    <label><input type="checkbox" id="s_direct"> Always load direct sources too</label>
+    <label><input type="checkbox" id="s_f1"> Formula 1 from the free Jolpica F1 API</label>
+    <h3>TheSportsDB (backup)</h3>
+    <p class="hint">One per line: <code>league-id  Name</code>. Find IDs in the address on thesportsdb.com (e.g. thesportsdb.com/league/<b>4407</b>-MotoGP).
+      The free key <code>123</code> only gives the <b>next event</b> per series; a premium key gives the next 20.</p>
+    <label>API key <input type="text" id="s_tsdbKey" style="width:200px"></label>
+    <textarea id="s_leagues"></textarea>
+
+    <h3>Calendar feeds (.ics) — optional</h3>
+    <p class="hint">One per line: <code>Series name | https://…/calendar.ics</code>. Most .ics hosts block direct browser access, so these usually need the CORS proxy below.</p>
+    <textarea id="s_ics" placeholder="Dakar Rally | https://example.com/dakar.ics"></textarea>
+    <label>CORS proxy (optional) <input type="text" id="s_proxy" placeholder="https://your-worker.workers.dev/?url={url}"></label>
+
+    <h3>Manual events — optional</h3>
+    <p class="hint">One per line, in your display time zone: <code>2027-01-03 18:30 | Dakar Rally | Stage 1 | Saudi Arabia</code>. Use <code>TBC</code> instead of a time if unknown.</p>
+    <textarea id="s_manual"></textarea>
+
+    <h3>Disciplines (for events not from the feed)</h3>
+    <p class="hint">Feed events are already tagged. For manual, calendar-feed and backup events: <code>word in series name = Group / Discipline</code>, e.g. <code>Dakar = Bikes / Rally-raid</code>. The longest match wins.</p>
+    <textarea id="s_disc" style="min-height:200px"></textarea>
+
+    <h3>Where to watch</h3>
+    <p class="hint"><code>Series = text</code> matches the series name. <code>Series @ word|word = text</code> adds extra text when the event or venue contains a word.
+      <code>* = text</code> is the fallback. Rights change, so check this each season.</p>
+    <textarea id="s_watch" style="min-height:200px"></textarea>
+
+    <div class="actions">
+      <button id="btnReset">Reset to defaults</button>
+      <button id="btnCancel">Cancel</button>
+      <button id="btnSave" class="primary">Save</button>
+    </div>
+  </div>
+</div>
+
+<script>
+(function () {
+  'use strict';
+
+  // ---------- defaults ----------
+  var DEFAULTS = {
+    tz: '', daysAhead: 45, refreshMins: 60, showPractice: false, rotateSecs: 0,
+    dimEnabled: true, dimStart: 23, dimEnd: 6,
+    view: 'list', tab: 'all', hidden: [], favs: [],
+    feedUrl: 'https://liampwylie-wq.github.io/race-frame/feed.json', useDirect: false,
+    useF1: true, tsdbKey: '123',
+    leagues: ['4407  MotoGP', '4489  Supercars', '4373  IndyCar', '4393  NASCAR Cup', '4371  Formula E',
+      '4413  WEC', '4409  WRC', '4372  BTCC', '4730  World Rallycross', '5873  WorldSSP'].join('\n'),
+    ics: '', proxy: '', manual: '',
+    disc: [
+      'Formula 1 = Cars / Open-wheel', 'Formula 2 = Cars / Open-wheel', 'Formula 3 = Cars / Open-wheel', 'Formula E = Cars / Open-wheel',
+      'IndyCar = Cars / Open-wheel', 'Super Formula = Cars / Open-wheel',
+      'WEC = Cars / Endurance & GT', 'IMSA = Cars / Endurance & GT', 'GT World = Cars / Endurance & GT', 'Endurance = Cars / Endurance & GT',
+      'Supercars = Cars / Tin-tops', 'NASCAR = Cars / Tin-tops', 'BTCC = Cars / Tin-tops', 'DTM = Cars / Tin-tops',
+      'WRC = Cars / Rally', 'Rallycross = Cars / Rally',
+      'MotoGP = Bikes / Circuit', 'Moto2 = Bikes / Circuit', 'Moto3 = Bikes / Circuit', 'Superbike = Bikes / Circuit', 'WorldSBK = Bikes / Circuit',
+      'WorldSSP = Bikes / Circuit', 'ASBK = Bikes / Circuit', 'Isle of Man = Bikes / Road racing', 'North West 200 = Bikes / Road racing',
+      'Supercross = Bikes / SX', 'MXGP = Bikes / MX', 'Motocross = Bikes / MX', 'ProMX = Bikes / MX', 'EnduroCross = Bikes / EnduroCross',
+      'SuperEnduro = Bikes / EnduroCross', 'Enduro = Bikes / Enduro', 'Speedway = Bikes / Speedway', 'Trial = Bikes / Trials',
+      'Flat Track = Bikes / Flat track', 'Dakar = Bikes / Rally-raid', 'Rally-Raid = Bikes / Rally-raid'
+    ].join('\n'),
+    watch: [
+      'Formula 1 = Kayo · Foxtel (Fox Sports)',
+      'Formula 1 @ Australian|Melbourne = + Network 10 (free-to-air partner)',
+      'MotoGP = Kayo · Foxtel',
+      'Supercars = Kayo · Foxtel',
+      'Supercars @ Sydney|Townsville|Bathurst|Gold Coast|Adelaide = + free on Seven / 7plus',
+      'NASCAR = Kayo · Foxtel',
+      'Superbike = Kayo · Foxtel',
+      'WorldSSP = Kayo · Foxtel (with WorldSBK) – check',
+      'GT World Challenge = Kayo · Foxtel',
+      'IndyCar = Stan Sport',
+      'Formula E = Stan Sport',
+      'WEC = Stan Sport',
+      'WRC = Stan Sport',
+      'MXGP = Stan Sport',
+      'Moto2 = Kayo · Foxtel',
+      'Moto3 = Kayo · Foxtel',
+      'WorldSBK = Kayo · Foxtel',
+      'WorldSPB = Kayo · Foxtel (WorldSBK weekends) – check',
+      'WorldWCR = Kayo · Foxtel (WorldSBK weekends) – check',
+      'ASBK = Stan Sport – check',
+      'ProMX = Stan Sport · SBS On Demand – check',
+      'Dakar = SBS On Demand (daily highlights)',
+      'World Rally-Raid = SBS On Demand (highlights)',
+      '* = Check your TV guide / series website'
+    ].join('\n')
+  };
+
+  var SERIES_COLORS = {
+    'formula 1': '#e10600', 'motogp': '#ff7a00', 'supercars': '#ffd400', 'indycar': '#3d8bff',
+    'nascar': '#f5c400', 'formula e': '#14b8ff', 'wec': '#00c2a8', 'wrc': '#a855f7',
+    'btcc': '#22c55e', 'rallycross': '#f472b6', 'worldssp': '#fdba74', 'worldsbk': '#fb923c', 'superbike': '#fb923c', 'dakar': '#d6a35c',
+    'moto2': '#f59e0b', 'moto3': '#fcd34d', 'asbk': '#22d3ee', 'supercross': '#e11d48', 'mxgp': '#84cc16', 'motocross': '#a3e635',
+    'speedway': '#f43f5e', 'trial': '#2dd4bf', 'enduro': '#bef264', 'isle of man': '#facc15'
+  };
+  var PALETTE = ['#60a5fa', '#34d399', '#f472b6', '#facc15', '#a78bfa', '#fb7185', '#2dd4bf', '#fdba74'];
+
+  var CFG_KEY = 'raceframe.config.v1', CACHE_KEY = 'raceframe.cache.v1';
+
+  function load(key) { try { var v = localStorage.getItem(key); return v ? JSON.parse(v) : null; } catch (e) { return null; } }
+  function save(key, v) { try { localStorage.setItem(key, JSON.stringify(v)); } catch (e) {} }
+
+  var cfg = Object.assign({}, DEFAULTS, load(CFG_KEY) || {});
+  if (!cfg.disc || cfg.disc.indexOf('/') < 0) cfg.disc = DEFAULTS.disc;  // upgrade old format
+  if (!cfg.feedUrl && cfg.feedUrl !== '') cfg.feedUrl = DEFAULTS.feedUrl;
+  var feedInfo = null;
+  var events = [], status = {}, lastUpdated = null;
+
+  // ---------- helpers ----------
+  function $(id) { return document.getElementById(id); }
+  function esc(s) { return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); }
+  function tzOpt() { return cfg.tz ? cfg.tz : undefined; }
+  function validTz(tz) { if (!tz) return true; try { new Intl.DateTimeFormat('en-AU', { timeZone: tz }); return true; } catch (e) { return false; } }
+  function saveCfg() { save(CFG_KEY, cfg); }
+
+  var fmtCache = {};
+  function formatter(locale, opts) {
+    var o = Object.assign({}, opts); if (tzOpt()) o.timeZone = tzOpt();
+    var k = locale + JSON.stringify(o);
+    return fmtCache[k] || (fmtCache[k] = new Intl.DateTimeFormat(locale, o));
+  }
+  function fmt(ms, opts) { return formatter('en-AU', opts).format(new Date(ms)); }
+  function fmtTime(ms) { return fmt(ms, { hour: 'numeric', minute: '2-digit' }).replace(' ', ' '); }
+  function fmtDay(ms) { return fmt(ms, { weekday: 'short', day: 'numeric', month: 'short' }); }
+  function partsOf(ms) {
+    var p = {}; formatter('en-CA', { year: 'numeric', month: '2-digit', day: '2-digit', hour: '2-digit', minute: '2-digit', hour12: false })
+      .formatToParts(new Date(ms)).forEach(function (x) { p[x.type] = x.value; });
+    p.h = (+p.hour) % 24; p.mi = +p.minute; return p;
+  }
+  function dateKeyOf(ms) { var p = partsOf(ms); return p.year + '-' + p.month + '-' + p.day; }
+  function minuteOfDay(ms) { var p = partsOf(ms); return p.h * 60 + p.mi; }
+  function addDaysKey(key, n) { var d = new Date(key + 'T12:00:00Z'); d.setUTCDate(d.getUTCDate() + n); return d.toISOString().slice(0, 10); }
+  function keyFmt(key, opts) { return new Intl.DateTimeFormat('en-AU', Object.assign({ timeZone: 'UTC' }, opts)).format(new Date(key + 'T12:00:00Z')); }
+  function dayLabel(key) {
+    var today = dateKeyOf(Date.now());
+    if (key === today) return 'Today';
+    if (key === addDaysKey(today, 1)) return 'Tomorrow';
+    return keyFmt(key, { weekday: 'long', day: 'numeric', month: 'long' });
+  }
+  function isNightHour(h) { var a = +cfg.dimStart, b = +cfg.dimEnd; return a === b ? false : (a < b ? (h >= a && h < b) : (h >= a || h < b)); }
+
+  function tzOffset(ms, tz) {
+    var p = {};
+    new Intl.DateTimeFormat('en-US', { timeZone: tz, hour12: false, year: 'numeric', month: '2-digit', day: '2-digit',
+      hour: '2-digit', minute: '2-digit', second: '2-digit' }).formatToParts(new Date(ms)).forEach(function (x) { p[x.type] = x.value; });
+    return Date.UTC(+p.year, +p.month - 1, +p.day, (+p.hour) % 24, +p.minute, +p.second) - Math.floor(ms / 1000) * 1000;
+  }
+  function zonedToUtc(y, mo, d, h, mi, s, tz) {
+    if (!tz) return new Date(y, mo - 1, d, h, mi, s || 0).getTime();
+    var guess = Date.UTC(y, mo - 1, d, h, mi, s || 0);
+    return guess - tzOffset(guess - tzOffset(guess, tz), tz);
+  }
+
+  function isPractice(title) { return /practice|\bFP\d\b|shakedown|warm[- ]?up|test(ing)?\b|prologue/i.test(title); }
+  function durationFor(title) {
+    var m = /(\d+)\s*h(ou)?rs?\b/i.exec(title);
+    if (m && +m[1] <= 24) return +m[1] * 3600e3;
+    if (/1000/.test(title)) return 6.5 * 3600e3;
+    if (/qualif|shootout|practice|\bFP\d\b|sprint/i.test(title)) return 3600e3;
+    if (/rall(y|ye)/i.test(title)) return 10 * 3600e3;
+    return 2 * 3600e3;
+  }
+  function colorFor(series) {
+    var s = series.toLowerCase(), best = null, len = 0;
+    Object.keys(SERIES_COLORS).forEach(function (k) { if (s.indexOf(k) >= 0 && k.length > len) { best = SERIES_COLORS[k]; len = k.length; } });
+    if (best) return best;
+    var h = 0; for (var i = 0; i < s.length; i++) h = (h * 31 + s.charCodeAt(i)) >>> 0;
+    return PALETTE[h % PALETTE.length];
+  }
+
+  // ---------- groups & disciplines ----------
+  var GROUP_ORDER = ['Bikes', 'Cars'];
+  var DISC_ORDER = ['Circuit', 'Road racing', 'MX', 'SX', 'EnduroCross', 'Enduro', 'Rally-raid', 'Speedway', 'Trials', 'Flat track',
+    'Open-wheel', 'Endurance & GT', 'Tin-tops', 'Rally'];
+  var discRules = [];
+  function parseDisc() {
+    discRules = [];
+    String(cfg.disc || '').split(/\r?\n/).forEach(function (line) {
+      var i = line.indexOf('='); if (i < 0) return;
+      var k = line.slice(0, i).trim().toLowerCase(), rhs = line.slice(i + 1).trim(); if (!k || !rhs) return;
+      var sl = rhs.indexOf('/');
+      discRules.push({ key: k, group: sl >= 0 ? rhs.slice(0, sl).trim() : 'Other', disc: sl >= 0 ? rhs.slice(sl + 1).trim() : rhs });
+    });
+  }
+  // {groups:[...], disc} for an event (feed events carry their own tags)
+  function catOf(e) {
+    if (e.disc) return { groups: e.groups && e.groups.length ? e.groups : ['Other'], disc: e.disc };
+    return catOfSeries(e.series);
+  }
+  function catOfSeries(series) {
+    var s = series.toLowerCase(), best = null, len = 0;
+    discRules.forEach(function (r) { if (s.indexOf(r.key) >= 0 && r.key.length > len) { best = r; len = r.key.length; } });
+    return best ? { groups: [best.group], disc: best.disc } : { groups: ['Other'], disc: 'Other' };
+  }
+  function orderIdx(list, v) { var i = list.indexOf(v); return i < 0 ? 999 : i; }
+  function sortBy(list) { return function (a, b) { return orderIdx(list, a) - orderIdx(list, b) || (a < b ? -1 : a > b ? 1 : 0); }; }
+
+  // ---------- where to watch ----------
+  function parseWatch() {
+    var base = [], extra = [], fallback = '';
+    String(cfg.watch || '').split(/\r?\n/).forEach(function (line) {
+      var i = line.indexOf('='); if (i < 0) return;
+      var lhs = line.slice(0, i).trim(), text = line.slice(i + 1).trim(); if (!lhs) return;
+      if (lhs === '*') { fallback = text; return; }
+      var at = lhs.indexOf('@');
+      if (at >= 0) extra.push({ key: lhs.slice(0, at).trim().toLowerCase(), words: lhs.slice(at + 1).split('|').map(function (w) { return w.trim().toLowerCase(); }).filter(Boolean), text: text });
+      else base.push({ key: lhs.toLowerCase(), text: text });
+    });
+    return { base: base, extra: extra, fallback: fallback };
+  }
+  function watchFor(ev, rules) {
+    var s = ev.series.toLowerCase(), hay = (ev.title + ' ' + (ev.location || '')).toLowerCase(), best = null, len = 0;
+    rules.base.forEach(function (r) { if (s.indexOf(r.key) >= 0 && r.key.length > len) { best = r; len = r.key.length; } });
+    var out = best ? best.text : rules.fallback;
+    rules.extra.forEach(function (r) { if (s.indexOf(r.key) >= 0 && r.words.some(function (w) { return hay.indexOf(w) >= 0; })) out += ' ' + r.text; });
+    return out;
+  }
+
+  // ---------- networking ----------
+  function withProxy(url) {
+    var p = (cfg.proxy || '').trim(); if (!p) return null;
+    return p.indexOf('{url}') >= 0 ? p.replace('{url}', encodeURIComponent(url)) : p + encodeURIComponent(url);
+  }
+  function fetchWithTimeout(url, ms) {
+    var ctrl = typeof AbortController !== 'undefined' ? new AbortController() : null;
+    var timer = ctrl ? setTimeout(function () { ctrl.abort(); }, ms || 20000) : null;
+    return fetch(url, ctrl ? { signal: ctrl.signal } : {}).then(function (r) {
+      if (timer) clearTimeout(timer);
+      if (!r.ok) throw new Error('HTTP ' + r.status);
+      return r.text();
+    }, function (e) { if (timer) clearTimeout(timer); throw e; });
+  }
+  function getText(url) {
+    var prox = withProxy(url);
+    return fetchWithTimeout(url).catch(function (e) {
+      if (prox && !/HTTP 4/.test(e.message)) return fetchWithTimeout(prox);
+      throw e;
+    });
+  }
+  function getJSON(url) { return getText(url).then(function (t) { return JSON.parse(t); }); }
+  function sleep(ms) { return new Promise(function (r) { setTimeout(r, ms); }); }
+
+  function mk(series, title, startMs, opts) {
+    opts = opts || {};
+    var ev = { series: series, title: title, start: startMs, location: opts.location || '', tbc: !!opts.tbc, practice: isPractice(title) };
+    ev.end = opts.end || (startMs + durationFor(title));
+    ev.dateKey = opts.dateKey || (ev.tbc ? null : dateKeyOf(startMs));
+    ev.endKey = opts.endKey || ev.dateKey;
+    if (opts.disc) { ev.disc = opts.disc; ev.groups = opts.groups; }
+    return ev;
+  }
+
+  // ---------- source: combined nightly feed ----------
+  function loadFeed(st) {
+    var url = (cfg.feedUrl || '').trim();
+    return getJSON(url + (url.indexOf('?') < 0 ? '?' : '&') + 't=' + Math.floor(Date.now() / 600e3)).then(function (j) {
+      var out = [];
+      (j.events || []).forEach(function (e) {
+        var o = { location: e.location || '', groups: e.groups, disc: e.disc }, ev;
+        if (e.start) { o.end = e.end ? Date.parse(e.end) : null; ev = mk(e.series, e.title, Date.parse(e.start), o); }
+        else if (e.date) { o.tbc = true; o.dateKey = e.date; o.endKey = e.endDate || e.date; ev = mk(e.series, e.title, Date.parse(e.date + 'T12:00:00Z'), o); }
+        if (!ev || isNaN(ev.start)) return;
+        if (e.session) ev.practice = e.session === 'practice';
+        out.push(ev);
+      });
+      feedInfo = { generated: j.generated, sources: j.sources || [] };
+      var bad = feedInfo.sources.filter(function (x) { return x.status === 'none'; }).length;
+      st.text = '<span class="ok">✓</span> Feed ' + out.length + (j.generated ? ' (built ' + fmtDay(Date.parse(j.generated)) + ')' : '') + (bad ? ' · ' + bad + ' series no data' : '');
+      return out;
+    });
+  }
+
+  // ---------- sources ----------
+  function loadF1() {
+    var y = new Date().getFullYear(), out = [];
+    var SESS = [['FirstPractice', 'Practice 1'], ['SecondPractice', 'Practice 2'], ['ThirdPractice', 'Practice 3'],
+      ['SprintQualifying', 'Sprint Qualifying'], ['SprintShootout', 'Sprint Shootout'], ['Sprint', 'Sprint'], ['Qualifying', 'Qualifying']];
+    return Promise.all([y, y + 1].map(function (yr) {
+      return getJSON('https://api.jolpi.ca/ergast/f1/' + yr + '.json?limit=100').then(function (j) {
+        return (j && j.MRData && j.MRData.RaceTable && j.MRData.RaceTable.Races) || [];
+      }, function () { return null; });
+    })).then(function (results) {
+      if (results[0] === null && results[1] === null) throw new Error('unreachable');
+      results.forEach(function (races) {
+        (races || []).forEach(function (race) {
+          var gp = race.raceName.replace(/ Grand Prix$/, ' GP');
+          var loc = race.Circuit ? (race.Circuit.circuitName + (race.Circuit.Location ? ', ' + race.Circuit.Location.country : '')) : '';
+          function add(label, obj) {
+            if (!obj || !obj.date) return;
+            var tbc = !obj.time;
+            out.push(mk('Formula 1', gp + ' – ' + label, Date.parse(obj.date + 'T' + (obj.time || '12:00:00Z')), { location: loc, tbc: tbc, dateKey: tbc ? obj.date : null }));
+          }
+          SESS.forEach(function (s) { add(s[1], race[s[0]]); });
+          add('Race', { date: race.date, time: race.time });
+        });
+      });
+      return out;
+    });
+  }
+  function parseLeagues() {
+    return String(cfg.leagues || '').split(/\r?\n/).map(function (l) {
+      var m = /^\s*(\d+)\s*(.*)$/.exec(l); return m ? { id: m[1], name: m[2].trim() } : null;
+    }).filter(Boolean);
+  }
+  function loadTSDB(leagues, st) {
+    var key = (cfg.tsdbKey || '123').trim(), out = [], ok = 0, chain = Promise.resolve();
+    leagues.forEach(function (lg, i) {
+      chain = chain.then(function () { return i ? sleep(400) : null; }).then(function () {
+        return getJSON('https://www.thesportsdb.com/api/v1/json/' + encodeURIComponent(key) + '/eventsnextleague.php?id=' + lg.id);
+      }).then(function (j) {
+        ok++;
+        (j && j.events || []).forEach(function (e) {
+          var t = e.strTime || '', tbc = !t || t === '00:00:00', ms;
+          if (e.strTimestamp && !tbc) ms = Date.parse(/[zZ]|[+-]\d\d:?\d\d$/.test(e.strTimestamp) ? e.strTimestamp : e.strTimestamp + 'Z');
+          else ms = Date.parse((e.dateEvent || '1970-01-01') + 'T12:00:00Z');
+          if (isNaN(ms)) return;
+          var ev = mk(lg.name || e.strLeague || 'Motorsport', e.strEvent || 'Event', ms,
+            { location: [e.strVenue, e.strCountry].filter(Boolean).join(', '), tbc: tbc, dateKey: tbc ? e.dateEvent : null });
+          // the free key only returns one session per series; if it's practice, show it as the start of the round
+          if (ev.practice) { ev.practice = false; ev.title = ev.title.replace(/\s*(free\s+)?practice\s*\d*|\s*official\s+prologue|\s*prologue/i, '') + ' – round starts'; }
+          out.push(ev);
+        });
+      }, function () {});
+    });
+    return chain.then(function () {
+      st.text = (ok ? '<span class="ok">✓</span>' : '<span class="bad">✗</span>') + ' Series ' + ok + '/' + leagues.length;
+      return out;
+    });
+  }
+  function icsUnescape(s) { return s.replace(/\\n/gi, ' ').replace(/\\([,;\\])/g, '$1'); }
+  function parseIcsDate(val, params) {
+    var m = /^(\d{4})(\d{2})(\d{2})(?:T(\d{2})(\d{2})(\d{2})?(Z)?)?$/.exec(val.trim());
+    if (!m) return null;
+    var y = +m[1], mo = +m[2], d = +m[3];
+    if (!m[4] || /VALUE=DATE(?!-)/i.test(params)) return { allDay: true, key: m[1] + '-' + m[2] + '-' + m[3], ms: Date.UTC(y, mo - 1, d, 12) };
+    var h = +m[4], mi = +m[5], s = +(m[6] || 0);
+    if (m[7]) return { ms: Date.UTC(y, mo - 1, d, h, mi, s) };
+    var tzm = /TZID=("?)([^;:"]+)\1/i.exec(params || '');
+    if (tzm) { try { return { ms: zonedToUtc(y, mo, d, h, mi, s, tzm[2]) }; } catch (e) { return { ms: Date.UTC(y, mo - 1, d, h, mi, s) }; } }
+    return { ms: new Date(y, mo - 1, d, h, mi, s).getTime() };
+  }
+  function parseIcs(text, series) {
+    var lines = text.replace(/\r?\n[ \t]/g, '').split(/\r?\n/), out = [], cur = null;
+    lines.forEach(function (line) {
+      if (line === 'BEGIN:VEVENT') { cur = {}; return; }
+      if (line === 'END:VEVENT') {
+        if (cur && cur.DTSTART) {
+          var st = cur.DTSTART, en = cur.DTEND;
+          out.push(mk(series, cur.SUMMARY || 'Event', st.ms, { location: cur.LOCATION || '', tbc: !!st.allDay, dateKey: st.allDay ? st.key : null,
+            end: (en && !st.allDay) ? en.ms : null }));
+        }
+        cur = null; return;
+      }
+      if (!cur) return;
+      var c = line.indexOf(':'); if (c < 0) return;
+      var head = line.slice(0, c), val = line.slice(c + 1), sc = head.indexOf(';');
+      var name = (sc >= 0 ? head.slice(0, sc) : head).toUpperCase(), params = sc >= 0 ? head.slice(sc + 1) : '';
+      if (name === 'DTSTART' || name === 'DTEND') { var d = parseIcsDate(val, params); if (d) cur[name] = d; }
+      else if (name === 'SUMMARY' || name === 'LOCATION') cur[name] = icsUnescape(val);
+    });
+    return out;
+  }
+  function parseFeeds() {
+    return String(cfg.ics || '').split(/\r?\n/).map(function (l) {
+      var i = l.indexOf('|'); if (i < 0) return null;
+      var url = l.slice(i + 1).trim(); return url ? { name: l.slice(0, i).trim() || 'Calendar', url: url } : null;
+    }).filter(Boolean);
+  }
+  function loadIcs(feeds, st) {
+    var out = [], ok = 0;
+    return Promise.all(feeds.map(function (f) {
+      return getText(f.url).then(function (t) { ok++; out = out.concat(parseIcs(t, f.name)); }, function () {});
+    })).then(function () {
+      st.text = (ok === feeds.length ? '<span class="ok">✓</span>' : '<span class="bad">✗</span>') + ' Feeds ' + ok + '/' + feeds.length;
+      return out;
+    });
+  }
+  function loadManual() {
+    var out = [];
+    String(cfg.manual || '').split(/\r?\n/).forEach(function (l) {
+      var p = l.split('|').map(function (x) { return x.trim(); }); if (p.length < 3) return;
+      var m = /^(\d{4})-(\d{2})-(\d{2})(?:\s+(\d{1,2}):(\d{2})|\s+TBC)?$/i.exec(p[0]); if (!m) return;
+      if (m[4] == null) out.push(mk(p[1], p[2], Date.UTC(+m[1], +m[2] - 1, +m[3], 12), { tbc: true, dateKey: m[1] + '-' + m[2] + '-' + m[3], location: p[3] || '' }));
+      else out.push(mk(p[1], p[2], zonedToUtc(+m[1], +m[2], +m[3], +m[4], +m[5], 0, cfg.tz || null), { location: p[3] || '' }));
+    });
+    return out;
+  }
+
+  // ---------- refresh ----------
+  var refreshing = false;
+  function refresh() {
+    if (refreshing) return; refreshing = true;
+    $('status').innerHTML = 'Updating…';
+    var all = [], fs = { text: '' }, f1s = { text: '' }, tss = { text: '' }, icss = { text: '' }, feedOk = false;
+    var p = cfg.feedUrl ? loadFeed(fs).then(function (ev) { feedOk = true; all = all.concat(ev); },
+      function () { fs.text = '<span class="bad">✗</span> Feed (using backup)'; }) : Promise.resolve();
+    p.then(function () {
+      if (feedOk && !cfg.useDirect) return;
+      var leagues = parseLeagues(), f1ok = false;
+      var q = Promise.resolve();
+      if (cfg.useF1) q = loadF1().then(function (ev) { f1ok = true; all = all.concat(ev); f1s.text = '<span class="ok">✓</span> F1'; },
+        function () { f1s.text = '<span class="bad">✗</span> F1'; });
+      return q.then(function () {
+        var lg = leagues.slice();
+        if (cfg.useF1 && !f1ok && !lg.some(function (l) { return l.id === '4370'; })) lg.unshift({ id: '4370', name: 'Formula 1' });
+        if (lg.length) return loadTSDB(lg, tss).then(function (ev) { all = all.concat(ev); });
+      });
+    }).then(function () {
+      var feeds = parseFeeds();
+      if (feeds.length) return loadIcs(feeds, icss).then(function (ev) { all = all.concat(ev); });
+    }).then(function () {
+      all = all.concat(loadManual());
+      var seen = {};
+      all = all.filter(function (e) { var k = e.series + '|' + e.title + '|' + (e.tbc ? e.dateKey : e.start); if (seen[k]) return false; seen[k] = 1; return true; });
+      if (/ok/.test(fs.text + f1s.text + tss.text + icss.text) || all.length) {
+        events = all; lastUpdated = Date.now(); save(CACHE_KEY, { t: lastUpdated, events: events });
+      }
+      status.text = [fs.text, f1s.text, tss.text, icss.text].filter(Boolean).join(' &nbsp;·&nbsp; ');
+    }).then(function () { refreshing = false; render(); }, function () { refreshing = false; render(); });
+  }
+
+  // ---------- filtering ----------
+  function isHidden(series) { return cfg.hidden.indexOf(series) >= 0; }
+  function isFav(series) { return cfg.favs.indexOf(series) >= 0; }
+  var todayKeyCache = '';
+  // the day an event is listed under: its start, or today if a multi-day event is already under way
+  function sortKey(e) {
+    if (!e.tbc) return dateKeyOf(e.start);
+    return (e.dateKey < todayKeyCache && e.endKey >= todayKeyCache) ? todayKeyCache : e.dateKey;
+  }
+  function ongoingDated(e) { return e.tbc && e.dateKey <= todayKeyCache && e.endKey >= todayKeyCache && e.endKey > e.dateKey; }
+
+  function windowed() { // practice / hidden / date window applied; not tab-filtered
+    var now = Date.now(), todayKey = dateKeyOf(now), lastKey = addDaysKey(todayKey, +cfg.daysAhead || 45);
+    todayKeyCache = todayKey;
+    return events.filter(function (e) {
+      if (!cfg.showPractice && e.practice) return false;
+      if (isHidden(e.series)) return false;
+      if (e.tbc) return (e.endKey || e.dateKey) >= todayKey && e.dateKey <= lastKey;
+      return e.end > now && e.dateKey <= lastKey;
+    }).sort(function (a, b) {
+      var ka = sortKey(a), kb = sortKey(b);
+      if (ka !== kb) return ka < kb ? -1 : 1;
+      if (a.tbc !== b.tbc) return a.tbc ? 1 : -1;
+      return a.tbc ? (a.series < b.series ? -1 : 1) : a.start - b.start;
+    });
+  }
+
+  // tab ids: all | fav | g:<group> | d:<group>|<disc>
+  function counts(base) {
+    var g = {}, d = {};
+    base.forEach(function (e) {
+      var c = catOf(e);
+      c.groups.forEach(function (gr) { g[gr] = (g[gr] || 0) + 1; var k = gr + '|' + c.disc; d[k] = (d[k] || 0) + 1; });
+    });
+    return { g: g, d: d };
+  }
+  function topTabs(base, c) {
+    var tabs = [{ id: 'all', label: 'All', n: base.length }];
+    if (cfg.favs.length) tabs.push({ id: 'fav', label: '★ Favourites', n: base.filter(function (e) { return isFav(e.series); }).length });
+    Object.keys(c.g).sort(sortBy(GROUP_ORDER)).forEach(function (g) { tabs.push({ id: 'g:' + g, label: g, n: c.g[g] }); });
+    return tabs;
+  }
+  function subTabs(group, c) {
+    var discs = Object.keys(c.d).filter(function (k) { return k.split('|')[0] === group; }).map(function (k) { return k.split('|')[1]; });
+    return discs.sort(sortBy(DISC_ORDER)).map(function (d) { return { id: 'd:' + group + '|' + d, label: d, n: c.d[group + '|' + d] }; });
+  }
+  function tabGroup(tab) { return tab.indexOf('g:') === 0 ? tab.slice(2) : tab.indexOf('d:') === 0 ? tab.slice(2).split('|')[0] : null; }
+  function applyTab(base, tab) {
+    if (tab === 'all') return base;
+    if (tab === 'fav') return base.filter(function (e) { return isFav(e.series); });
+    if (tab.indexOf('g:') === 0) { var g = tab.slice(2); return base.filter(function (e) { return catOf(e).groups.indexOf(g) >= 0; }); }
+    var p = tab.slice(2).split('|');
+    return base.filter(function (e) { var c = catOf(e); return c.groups.indexOf(p[0]) >= 0 && c.disc === p[1]; });
+  }
+  function validTab(tab, c) {
+    if (tab === 'all') return true;
+    if (tab === 'fav') return cfg.favs.length > 0;
+    if (tab.indexOf('g:') === 0) return !!c.g[tab.slice(2)];
+    return !!c.d[tab.slice(2)];
+  }
+
+  // ---------- render ----------
+  function countdown(ms) {
+    var s = Math.max(0, Math.round(ms / 1000)), d = Math.floor(s / 86400), h = Math.floor(s % 86400 / 3600), m = Math.floor(s % 3600 / 60);
+    if (d > 0) return d + 'd ' + h + 'h ' + m + 'm';
+    if (h > 0) return h + 'h ' + m + 'm';
+    return m + ' min';
+  }
+  function short(ms) { var m = Math.round(ms / 60000); return m < 60 ? m + ' min' : Math.floor(m / 60) + 'h ' + (m % 60) + 'm'; }
+  function rangeLabel(e) {
+    if (!e.endKey || e.endKey === e.dateKey) return keyFmt(e.dateKey, { weekday: 'short', day: 'numeric', month: 'short' });
+    var sameMonth = e.dateKey.slice(0, 7) === e.endKey.slice(0, 7);
+    return keyFmt(e.dateKey, sameMonth ? { day: 'numeric' } : { day: 'numeric', month: 'short' }) + '–' + keyFmt(e.endKey, { day: 'numeric', month: 'short' });
+  }
+  function daysBetween(a, b) { return Math.round((Date.parse(b + 'T12:00:00Z') - Date.parse(a + 'T12:00:00Z')) / 864e5); }
+
+  function render() {
+    var now = Date.now(), rules = parseWatch(), base = windowed(), c = counts(base);
+    // fall back for display only, so a saved tab survives while data is still loading
+    var tab = validTab(cfg.tab, c) ? cfg.tab : (tabGroup(cfg.tab) && c.g[tabGroup(cfg.tab)] ? 'g:' + tabGroup(cfg.tab) : 'all');
+    var vis = applyTab(base, tab), grp = tabGroup(tab);
+
+    $('tabs').innerHTML = topTabs(base, c).map(function (t) {
+      var on = t.id === tab || (grp && t.id === 'g:' + grp);
+      return '<button class="tab' + (on ? ' on' : '') + '" data-tab="' + esc(t.id) + '">' + esc(t.label) + '<span class="n">' + t.n + '</span></button>';
+    }).join('');
+    $('subtabs').innerHTML = grp ? ['<button class="chip2' + (tab === 'g:' + grp ? ' on' : '') + '" data-tab="g:' + esc(grp) + '">All ' + esc(grp.toLowerCase()) + '<span class="n">' + c.g[grp] + '</span></button>']
+      .concat(subTabs(grp, c).map(function (t) {
+        return '<button class="chip2' + (t.id === tab ? ' on' : '') + '" data-tab="' + esc(t.id) + '">' + esc(t.label) + '<span class="n">' + t.n + '</span></button>';
+      })).join('') : '';
+    $('vList').className = cfg.view === 'list' ? 'on' : '';
+    $('vWeek').className = cfg.view === 'week' ? 'on' : '';
+
+    renderHero(vis, now, rules);
+    renderLater(vis, now);
+    if (cfg.view === 'week') renderWeek(vis, now); else renderList(vis, now, rules);
+
+    var upd = lastUpdated ? 'updated ' + fmtTime(lastUpdated) + (dateKeyOf(lastUpdated) !== dateKeyOf(now) ? ' ' + fmtDay(lastUpdated) : '') : 'not yet updated';
+    $('status').innerHTML = (status.text ? status.text + ' &nbsp;·&nbsp; ' : '') + upd;
+  }
+
+  function heroBlock(e, label, labelClass, lines, rules) {
+    return '<div class="bar" style="background:' + colorFor(e.series) + '"></div><div class="label' + (labelClass ? ' ' + labelClass : '') + '">' + label + '</div>' +
+      '<div class="series" style="color:' + colorFor(e.series) + '">' + esc(e.series) + (isFav(e.series) ? ' ★' : '') + '</div><div class="title">' + esc(e.title) + '</div>' +
+      lines + '<div class="where">' + esc(e.location) + '</div><div class="watch">📺 ' + esc(watchFor(e, rules)) + '</div>';
+  }
+
+  function renderHero(vis, now, rules) {
+    var live = vis.filter(function (e) { return !e.tbc && e.start <= now && e.end > now; });
+    var nextT = vis.filter(function (e) { return !e.tbc && e.start > now; });
+    var onNow = vis.filter(ongoingDated);
+    var nextD = vis.filter(function (e) { return e.tbc && e.dateKey > todayKeyCache; });
+    var nextFav = nextT.filter(function (e) { return isFav(e.series) && !e.practice; })[0];
+    var h;
+    if (live.length) {
+      var L = live.filter(function (e) { return isFav(e.series); })[0] || live[0];
+      h = heroBlock(L, '● Live now', 'live', '<div class="when">Started ' + fmtTime(L.start) + ' · ends ~' + fmtTime(L.end) + '</div>', rules) +
+        (live.length > 1 ? '<div class="more">+ ' + (live.length - 1) + ' more live</div>' : '');
+    } else if (nextT.length && (nextT[0].start - now < 48 * 3600e3 || !onNow.length)) {
+      var N = nextT[0];
+      h = heroBlock(N, 'Up next', '', '<div class="when">' + fmtDay(N.start) + ' · ' + fmtTime(N.start) + (isNightHour(partsOf(N.start).h) ? ' ☾' : '') + '</div>' +
+        '<div class="count">in ' + countdown(N.start - now) + '</div>', rules) +
+        (nextFav && nextFav !== N ? '<div class="more">★ Next favourite: ' + esc(nextFav.series) + ' – ' + esc(nextFav.title) + ', ' + fmtDay(nextFav.start) + ' ' + fmtTime(nextFav.start) + '</div>' : '');
+    } else if (onNow.length) {
+      var O = onNow.filter(function (e) { return isFav(e.series); })[0] || onNow[0];
+      var dayN = daysBetween(O.dateKey, todayKeyCache) + 1, tot = daysBetween(O.dateKey, O.endKey) + 1;
+      h = heroBlock(O, '● On now', 'live', '<div class="when">Day ' + dayN + ' of ' + tot + ' · until ' + keyFmt(O.endKey, { weekday: 'short', day: 'numeric', month: 'short' }) + '</div>', rules) +
+        (onNow.length > 1 ? '<div class="more">+ ' + (onNow.length - 1) + ' more on now</div>' : '');
+    } else if (nextD.length) {
+      var D = nextD[0];
+      h = heroBlock(D, 'Up next', '', '<div class="when">' + rangeLabel(D) + ' · times TBC</div><div class="count">in ' + daysBetween(todayKeyCache, D.dateKey) + ' days</div>', rules);
+    } else {
+      h = '<div class="label">Up next</div><div class="title" style="color:var(--muted)">Nothing in the next ' + cfg.daysAhead + ' days</div>';
+    }
+    $('hero').innerHTML = h;
+  }
+
+  function renderLater(vis, now) {
+    var heroShown = vis.filter(function (e) { return !e.tbc && e.end > now; })[0];
+    var rest = vis.filter(function (e) { return e !== heroShown && (e.tbc ? e.dateKey > todayKeyCache : e.start > now); });
+    var favs = rest.filter(function (e) { return isFav(e.series); }), others = rest.filter(function (e) { return !isFav(e.series); });
+    var pick = favs.slice(0, 3).concat(others).slice(0, 7);
+    pick.sort(function (a, b) { var ka = sortKey(a), kb = sortKey(b); return ka !== kb ? (ka < kb ? -1 : 1) : (a.tbc ? 1 : 0) - (b.tbc ? 1 : 0) || a.start - b.start; });
+    if (!pick.length) { $('later').innerHTML = ''; return; }
+    $('later').innerHTML = '<h4>Coming up</h4>' + pick.map(function (e) {
+      var tt = e.tbc ? rangeLabel(e) : ((dateKeyOf(e.start) === todayKeyCache ? '' : fmt(e.start, { weekday: 'short' }) + ' ') + fmtTime(e.start));
+      return '<div class="li"><div class="tt">' + tt + '</div>' +
+        '<div class="nn"><span style="color:' + colorFor(e.series) + ';font-weight:700">' + esc(e.series) + '</span> ' + esc(e.title) + '</div></div>';
+    }).join('');
+  }
+
+  function renderList(vis, now, rules) {
+    var todayKey = todayKeyCache, html = '', curKey = null;
+    vis.forEach(function (e) {
+      var key = sortKey(e);
+      if (key !== curKey) {
+        if (curKey) html += '</div>';
+        html += '<div class="day"><div class="dayhead' + (key === todayKey ? ' today' : '') + '">' + esc(dayLabel(key)) + '</div>';
+        curKey = key;
+      }
+      var live = !e.tbc && e.start <= now && e.end > now, fav = isFav(e.series), c = catOf(e), t;
+      if (e.tbc) {
+        if (ongoingDated(e)) t = '<span class="onnow">On now</span><small style="color:var(--muted)">until ' + keyFmt(e.endKey, { weekday: 'short' }) + '</small>';
+        else if (e.endKey && e.endKey > e.dateKey) t = '<span class="rng">' + rangeLabel(e) + '</span><small style="color:var(--muted)">times TBC</small>';
+        else t = '<span class="rng">TBC</span>';
+      } else {
+        t = fmtTime(e.start) + (isNightHour(partsOf(e.start).h) ? '<span class="moon" title="Night hours">☾</span>' : '');
+        if (!live && e.start - now < 6 * 3600e3) t += '<small>in ' + short(e.start - now) + '</small>';
+        if (live) t += '<small style="color:var(--live)">ends ~' + fmtTime(e.end) + '</small>';
+      }
+      html += '<div class="ev' + (live ? ' live' : '') + (e.practice ? ' practice' : '') + (fav ? ' isfav' : '') + '">' +
+        '<div class="t">' + t + '</div><div class="chip" style="background:' + colorFor(e.series) + '"></div>' +
+        '<div class="body"><div class="s" style="color:' + colorFor(e.series) + '">' + esc(e.series) + (fav ? '<span class="fav">★</span>' : '') +
+        '<span style="color:var(--muted);font-weight:500;letter-spacing:0.04em"> · ' + esc(c.disc) + '</span>' +
+        (live ? '<span class="badge">LIVE</span>' : '') + '</div>' +
+        '<div class="n">' + esc(e.title) + '</div>' +
+        '<div class="m">' + (e.location ? esc(e.location) + ' &nbsp;·&nbsp; ' : '') + '<b>' + esc(watchFor(e, rules)) + '</b></div></div></div>';
+    });
+    if (curKey) html += '</div>';
+    if (!vis.length) html = '<div class="empty">Nothing in this view for the next ' + cfg.daysAhead + ' days.<br>Try another tab, or tap <b>Series</b> to show more.</div>';
+    var v = $('view'), scroll = v.scrollTop; v.innerHTML = html; v.scrollTop = scroll;
+  }
+
+  function renderWeek(vis, now) {
+    var todayKey = todayKeyCache, days = [];
+    for (var i = 0; i < 7; i++) days.push(addDaysKey(todayKey, i));
+    var hours = '';
+    for (var h = 0; h <= 24; h += 3) hours += '<span style="top:' + (h / 24 * 100) + '%">' + (h === 0 || h === 24 ? '12a' : h === 12 ? '12p' : (h < 12 ? h + 'a' : (h - 12) + 'p')) + '</span>';
+    var nights = '', a = +cfg.dimStart, b = +cfg.dimEnd;
+    if (a !== b) {
+      if (a < b) nights = '<div class="wk-night" style="top:' + (a / 24 * 100) + '%;height:' + ((b - a) / 24 * 100) + '%"></div>';
+      else nights = '<div class="wk-night" style="top:0;height:' + (b / 24 * 100) + '%"></div><div class="wk-night" style="top:' + (a / 24 * 100) + '%;bottom:0"></div>';
+    }
+    var grid = ''; for (var g = 3; g < 24; g += 3) grid += '<div class="wk-grid" style="top:' + (g / 24 * 100) + '%"></div>';
+    var any = false;
+    var cols = days.map(function (key) {
+      var dayEv = vis.filter(function (e) { return !e.tbc && dateKeyOf(e.start) === key; });
+      var tbc = vis.filter(function (e) { return e.tbc && e.dateKey <= key && (e.endKey || e.dateKey) >= key; });
+      if (dayEv.length || tbc.length) any = true;
+      var lanes = [], cluster = [], clusterEnd = -1;
+      function closeCluster() { cluster.forEach(function (c) { c._nl = Math.max(1, lanes.length); }); cluster = []; lanes = []; }
+      dayEv.forEach(function (e) {
+        e._top = minuteOfDay(e.start);
+        e._bot = Math.min(1440, e._top + Math.max(80, (e.end - e.start) / 60000));
+        if (e._top >= clusterEnd) closeCluster();
+        for (var l = 0; l < lanes.length; l++) if (lanes[l] <= e._top) break;
+        lanes[l] = e._bot; e._lane = l; cluster.push(e); clusterEnd = Math.max(clusterEnd, e._bot);
+      });
+      closeCluster();
+      var blocks = dayEv.map(function (e) {
+        var nl = e._nl, live = e.start <= now && e.end > now;
+        return '<div class="wk-ev' + (e.practice ? ' practice' : '') + (live ? ' live' : '') + '" style="top:' + (e._top / 1440 * 100) + '%;height:' +
+          ((e._bot - e._top) / 1440 * 100) + '%;left:' + (e._lane / nl * 100) + '%;width:calc(' + (100 / nl) + '% - 2px);background:' + colorFor(e.series) + '">' +
+          fmtTime(e.start) + ' ' + esc(e.series) + '<span>' + esc(e.title) + '</span></div>';
+      }).join('');
+      var nowLine = key === todayKey ? '<div class="wk-now" style="top:' + (minuteOfDay(now) / 1440 * 100) + '%"></div>' : '';
+      var seenS = {}, tbcNames = tbc.filter(function (e) { if (seenS[e.series]) return false; seenS[e.series] = 1; return true; });
+      var tbcTxt = tbcNames.length ? '<div class="tbc">' + tbcNames.slice(0, 3).map(function (e) { return '<div><span style="color:' + colorFor(e.series) + '">●</span> ' + esc(e.series) + '</div>'; }).join('') +
+        (tbcNames.length > 3 ? '<div>+' + (tbcNames.length - 3) + ' more</div>' : '') + '</div>' : '';
+      return '<div class="wk-col' + (key === todayKey ? ' today' : '') + '"><div class="wk-head">' + esc(key === todayKey ? 'Today' : keyFmt(key, { weekday: 'short' })) +
+        '<b>' + keyFmt(key, { day: 'numeric' }) + '</b>' + tbcTxt + '</div><div class="wk-body">' + nights + grid + blocks + nowLine + '</div></div>';
+    }).join('');
+    $('view').innerHTML = '<div class="week" style="--wkhead:15vmin"><div class="wk-hours">' + hours + '</div><div class="wk-days">' + cols + '</div></div>' +
+      (any ? '' : '<div class="empty" style="position:absolute;left:0;right:0;top:40%">Nothing this week in this view.</div>');
+  }
+
+  function tickClock() {
+    var now = Date.now();
+    $('clock').textContent = fmt(now, { hour: 'numeric', minute: '2-digit' });
+    $('date').textContent = fmt(now, { weekday: 'long', day: 'numeric', month: 'long' }) + (cfg.tz ? ' · ' + cfg.tz.split('/').pop().replace(/_/g, ' ') : '');
+    document.body.classList.toggle('dim', !!cfg.dimEnabled && isNightHour(partsOf(now).h));
+  }
+
+  // ---------- auto-rotate ----------
+  var rotTimer = null, rotStart = 0, pausedUntil = 0;
+  function rotationTabs() {
+    var base = windowed(), c = counts(base), out = ['all'];
+    Object.keys(c.g).sort(sortBy(GROUP_ORDER)).forEach(function (g) { subTabs(g, c).forEach(function (t) { out.push(t.id); }); });
+    return out;
+  }
+  function rotateStep() {
+    var secs = +cfg.rotateSecs || 0; if (!secs) return;
+    var now = Date.now();
+    if (now < pausedUntil) { $('rotDots').firstChild.style.width = '0'; return; }
+    var elapsed = (now - rotStart) / 1000;
+    $('rotDots').firstChild.style.width = Math.min(100, elapsed / secs * 100) + '%';
+    if (elapsed >= secs) {
+      var tabs = rotationTabs();
+      if (tabs.length > 1) { cfg.tab = tabs[(tabs.indexOf(cfg.tab) + 1) % tabs.length]; $('view').scrollTop = 0; render(); }
+      rotStart = now;
+    }
+  }
+  function setupRotate() {
+    if (rotTimer) clearInterval(rotTimer);
+    $('rotDots').style.display = +cfg.rotateSecs ? 'block' : 'none';
+    rotStart = Date.now();
+    if (+cfg.rotateSecs) rotTimer = setInterval(rotateStep, 500);
+  }
+  function userTouched() { pausedUntil = Date.now() + 5 * 60e3; rotStart = pausedUntil; }
+
+  // ---------- series picker ----------
+  function allSeries() {
+    var names = {}, todayKey = dateKeyOf(Date.now()), now = Date.now();
+    events.forEach(function (e) {
+      if (!names[e.series]) names[e.series] = { n: 0, cat: catOf(e) };
+      if (e.tbc ? (e.endKey || e.dateKey) >= todayKey : e.end > now) names[e.series].n++;
+    });
+    cfg.hidden.concat(cfg.favs).forEach(function (n) { if (!names[n]) names[n] = { n: 0, cat: catOfSeries(n) }; });
+    return names;
+  }
+  function renderSeries() {
+    var names = allSeries(), groups = {};
+    Object.keys(names).forEach(function (n) {
+      var c = names[n].cat, k = c.groups.join(' & ') + ' · ' + c.disc;
+      (groups[k] = groups[k] || { g: c.groups[0], d: c.disc, list: [] }).list.push(n);
+    });
+    var keys = Object.keys(groups).sort(function (a, b) {
+      var A = groups[a], B = groups[b];
+      return orderIdx(GROUP_ORDER, A.g) - orderIdx(GROUP_ORDER, B.g) || orderIdx(DISC_ORDER, A.d) - orderIdx(DISC_ORDER, B.d) || (a < b ? -1 : 1);
+    });
+    var html = '';
+    keys.forEach(function (k) {
+      html += '<h3>' + esc(k) + '</h3>';
+      groups[k].list.sort().forEach(function (n) {
+        var on = !isHidden(n), fav = isFav(n);
+        html += '<div class="srow' + (on ? '' : ' off') + '"><div class="dot" style="background:' + colorFor(n) + '"></div>' +
+          '<div class="nm">' + esc(n) + '<small>' + names[n].n + ' upcoming</small></div>' +
+          '<button class="star' + (fav ? ' on' : '') + '" data-star="' + esc(n) + '" title="Favourite">' + (fav ? '★' : '☆') + '</button>' +
+          '<button class="show' + (on ? ' on' : '') + '" data-show="' + esc(n) + '">' + (on ? 'Shown' : 'Hidden') + '</button></div>';
+      });
+    });
+    if (feedInfo && feedInfo.generated) html += '<p class="hint" style="margin-top:16px">Feed built ' + esc(fmtDay(Date.parse(feedInfo.generated)) + ' ' + fmtTime(Date.parse(feedInfo.generated))) +
+      '. Series with no data this season: ' + esc(feedInfo.sources.filter(function (x) { return x.status === 'none'; }).map(function (x) { return x.series; }).join(', ') || 'none') + '.</p>';
+    $('seriesList').innerHTML = html;
+  }
+  function toggleIn(arr, v) { var i = arr.indexOf(v); if (i >= 0) arr.splice(i, 1); else arr.push(v); }
+
+  // ---------- settings ----------
+  function openSettings() {
+    $('s_tz').value = cfg.tz; $('s_days').value = cfg.daysAhead; $('s_refresh').value = cfg.refreshMins;
+    $('s_practice').checked = !!cfg.showPractice; $('s_rotate').value = cfg.rotateSecs;
+    $('s_dim').checked = !!cfg.dimEnabled; $('s_dimStart').value = cfg.dimStart; $('s_dimEnd').value = cfg.dimEnd;
+    $('s_feed').value = cfg.feedUrl || ''; $('s_direct').checked = !!cfg.useDirect;
+    $('s_f1').checked = !!cfg.useF1; $('s_tsdbKey').value = cfg.tsdbKey; $('s_leagues').value = cfg.leagues;
+    $('s_ics').value = cfg.ics; $('s_proxy').value = cfg.proxy; $('s_manual').value = cfg.manual;
+    $('s_disc').value = cfg.disc; $('s_watch').value = cfg.watch;
+    $('settings').classList.add('open');
+  }
+  function saveSettings() {
+    var tz = $('s_tz').value.trim();
+    if (!validTz(tz)) { toast('Unknown time zone "' + tz + '". Use a name like Australia/Brisbane, or leave blank.'); return; }
+    cfg = Object.assign({}, cfg, {
+      tz: tz, daysAhead: Math.max(1, +$('s_days').value || 45), refreshMins: Math.max(10, +$('s_refresh').value || 60),
+      showPractice: $('s_practice').checked, rotateSecs: Math.max(0, +$('s_rotate').value || 0),
+      dimEnabled: $('s_dim').checked, dimStart: (+$('s_dimStart').value || 0) % 24, dimEnd: (+$('s_dimEnd').value || 0) % 24,
+      feedUrl: $('s_feed').value.trim(), useDirect: $('s_direct').checked,
+      useF1: $('s_f1').checked, tsdbKey: $('s_tsdbKey').value.trim() || '123', leagues: $('s_leagues').value,
+      ics: $('s_ics').value, proxy: $('s_proxy').value.trim(), manual: $('s_manual').value,
+      disc: $('s_disc').value, watch: $('s_watch').value
+    });
+    fmtCache = {}; saveCfg(); parseDisc(); $('settings').classList.remove('open');
+    scheduleRefresh(); setupRotate(); tickClock(); refresh();
+  }
+  function toast(msg) {
+    var b = document.createElement('div'); b.textContent = msg;
+    b.style.cssText = 'position:fixed;left:50%;top:20px;transform:translateX(-50%);background:#ff3b3b;color:#fff;padding:12px 18px;border-radius:8px;z-index:20;font-size:15px';
+    document.body.appendChild(b); setTimeout(function () { b.parentNode && b.parentNode.removeChild(b); }, 4000);
+  }
+
+  // ---------- screen ----------
+  function requestWake() { if ('wakeLock' in navigator) navigator.wakeLock.request('screen').then(function () {}, function () {}); }
+  document.addEventListener('visibilitychange', function () { if (document.visibilityState === 'visible') { requestWake(); tickClock(); render(); } });
+  function goFull() {
+    var el = document.documentElement, f = el.requestFullscreen || el.webkitRequestFullscreen;
+    if (f) { try { var r = f.call(el); if (r && r.catch) r.catch(function () {}); } catch (e) {} }
+    requestWake();
+  }
+
+  var refreshTimer = null;
+  function scheduleRefresh() {
+    if (refreshTimer) clearInterval(refreshTimer);
+    refreshTimer = setInterval(refresh, Math.max(10, +cfg.refreshMins || 60) * 60e3);
+  }
+
+  // ---------- events ----------
+  $('tabs').addEventListener('click', function (e) {
+    var b = e.target.closest ? e.target.closest('[data-tab]') : null; if (!b) return;
+    cfg.tab = b.getAttribute('data-tab'); saveCfg(); userTouched(); $('view').scrollTop = 0; render();
+  });
+  $('subtabs').addEventListener('click', function (e) {
+    var b = e.target.closest ? e.target.closest('[data-tab]') : null; if (!b) return;
+    cfg.tab = b.getAttribute('data-tab'); saveCfg(); userTouched(); $('view').scrollTop = 0; render();
+  });
+  $('vList').onclick = function () { cfg.view = 'list'; saveCfg(); userTouched(); render(); };
+  $('vWeek').onclick = function () { cfg.view = 'week'; saveCfg(); userTouched(); render(); };
+  $('btnSeries').onclick = function () { renderSeries(); $('series').classList.add('open'); };
+  $('sDone').onclick = function () { $('series').classList.remove('open'); render(); };
+  $('sAll').onclick = function () { cfg.hidden = []; saveCfg(); renderSeries(); };
+  $('sNone').onclick = function () { cfg.hidden = Object.keys(allSeries()); saveCfg(); renderSeries(); };
+  $('seriesList').addEventListener('click', function (e) {
+    var t = e.target, n;
+    if ((n = t.getAttribute('data-star')) != null) { toggleIn(cfg.favs, n); saveCfg(); renderSeries(); }
+    else if ((n = t.getAttribute('data-show')) != null) { toggleIn(cfg.hidden, n); saveCfg(); renderSeries(); }
+  });
+  $('btnSettings').onclick = openSettings;
+  $('btnCancel').onclick = function () { $('settings').classList.remove('open'); };
+  $('btnSave').onclick = saveSettings;
+  $('btnReset').onclick = function () { var keep = { hidden: cfg.hidden, favs: cfg.favs }; cfg = Object.assign({}, DEFAULTS, keep); openSettings(); };
+  $('btnRefresh').onclick = refresh;
+  $('btnFull').onclick = goFull;
+  $('view').addEventListener('touchstart', userTouched, { passive: true });
+  $('view').addEventListener('wheel', userTouched, { passive: true });
+  document.body.addEventListener('click', function once() { requestWake(); document.body.removeEventListener('click', once); });
+
+  // ---------- boot ----------
+  parseDisc();
+  var cached = load(CACHE_KEY);
+  if (cached && cached.events) { events = cached.events; lastUpdated = cached.t; status.text = 'cached'; }
+  tickClock(); render();
+  setInterval(tickClock, 5000);
+  setInterval(render, 30000);
+  scheduleRefresh(); setupRotate(); requestWake(); refresh();
+
+  window.__raceframe = { parseIcs: parseIcs, zonedToUtc: zonedToUtc, refresh: refresh, cfg: function () { return cfg; } };
+})();
+</script>
+</body>
+</html>

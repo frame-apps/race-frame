@@ -1,0 +1,7 @@
+date,end_date,time,timezone,series,title,location
+# Add events no automatic source covers. time is optional (24h HH:MM) in the given IANA timezone; leave blank if unknown.
+# Lines starting with # are ignored. Duplicates of automatic events (same series + date) are dropped.
+2026-12-04,2026-12-06,,Australia/Sydney,ASBK,Round 3 – One Raceway,"One Raceway, NSW"
+2027-01-15,2027-01-17,,Australia/Brisbane,ASBK,Round 4 – Queensland Raceway,"Queensland Raceway, Ipswich QLD"
+2027-02-19,2027-02-21,,Australia/Melbourne,ASBK,Round 5 – Phillip Island (with WorldSBK),"Phillip Island, VIC"
+2027-03-19,2027-03-20,,Australia/Sydney,ASBK,Grand Finale – Sydney Motorsport Park,"Sydney Motorsport Park, NSW"

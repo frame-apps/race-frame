@@ -1,0 +1,50 @@
+name: Build race feed
+
+on:
+  schedule:
+    - cron: "17 15 * * *"   # 01:17 Brisbane time, every night
+  workflow_dispatch: {}      # "Run workflow" button on the Actions tab
+  push:
+    branches: [main]
+    paths:
+      - "builder/**"
+      - "series.json"
+      - "data/**"
+      - ".github/workflows/build-feed.yml"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: build-feed
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install
+        run: pip install beautifulsoup4==4.12.3
+
+      - name: Build feed
+        run: python builder/build.py
+
+      - name: Commit feed
+        run: |
+          git config user.name "race-frame-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add docs/feed.json
+          if git diff --staged --quiet; then
+            echo "No changes"
+          else
+            git commit -m "Update feed $(date -u +%Y-%m-%d)"
+            git pull --rebase
+            git push
+          fi

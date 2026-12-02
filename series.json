@@ -1,0 +1,68 @@
+{
+  "_help": "Each series: name, group (Bikes/Cars, or a list), disc (discipline filter), source. Sources: jolpica, motogp, wiki (Wikipedia season page found by search; {y} = year, {y2} = 2-digit next year, {yn} = next year), tsdb (TheSportsDB league id, next event only). A series can list several sources; the first that returns events wins.",
+  "series": [
+    {"name": "Formula 1", "group": "Cars", "disc": "Open-wheel", "sources": [{"type": "jolpica"}]},
+    {"name": "MotoGP", "group": "Bikes", "disc": "Circuit", "sources": [{"type": "motogp"}], "_note": "also produces Moto2, Moto3 and any other classes in the MotoGP timetable"},
+
+    {"name": "WorldSBK", "group": "Bikes", "disc": "Circuit", "sources": [{"type": "wiki", "q": ["{y} Superbike World Championship"]}]},
+    {"name": "WorldSSP", "group": "Bikes", "disc": "Circuit", "sources": [{"type": "wiki", "q": ["{y} Supersport World Championship"]}]},
+    {"name": "WorldSPB", "group": "Bikes", "disc": "Circuit", "sources": [{"type": "wiki", "q": ["{y} Sportbike World Championship"]}]},
+    {"name": "WorldWCR", "group": "Bikes", "disc": "Circuit", "sources": [{"type": "wiki", "q": ["{y} FIM Women's Circuit Racing World Championship", "{y} Women's Circuit Racing World Championship"]}]},
+    {"name": "ASBK", "group": "Bikes", "disc": "Circuit", "sources": [{"type": "wiki", "q": ["{y} Australian Superbike Championship"]}]},
+    {"name": "British Superbikes", "group": "Bikes", "disc": "Circuit", "sources": [{"type": "wiki", "q": ["{y} British Superbike Championship"]}]},
+    {"name": "MotoAmerica", "group": "Bikes", "disc": "Circuit", "sources": [{"type": "wiki", "q": ["{y} MotoAmerica season", "{y} MotoAmerica Superbike Championship"]}]},
+    {"name": "All Japan Road Race", "group": "Bikes", "disc": "Circuit", "sources": [{"type": "wiki", "q": ["{y} All Japan Road Race Championship"]}]},
+
+    {"name": "Isle of Man TT", "group": "Bikes", "disc": "Road racing", "sources": [{"type": "wiki", "q": ["{y} Isle of Man TT"]}]},
+    {"name": "North West 200", "group": "Bikes", "disc": "Road racing", "sources": [{"type": "wiki", "q": ["{y} North West 200"]}]},
+    {"name": "Ulster Grand Prix", "group": "Bikes", "disc": "Road racing", "sources": [{"type": "wiki", "q": ["{y} Ulster Grand Prix"]}]},
+    {"name": "Macau Grand Prix", "group": ["Bikes", "Cars"], "disc": "Road racing", "sources": [{"type": "wiki", "q": ["{y} Macau Grand Prix"]}]},
+
+    {"name": "AMA Supercross", "group": "Bikes", "disc": "SX", "sources": [{"type": "wiki", "q": ["{y} AMA Supercross Championship", "{y} Monster Energy AMA Supercross Championship"]}]},
+    {"name": "World Supercross", "group": "Bikes", "disc": "SX", "sources": [{"type": "wiki", "q": ["{y} FIM World Supercross Championship", "{y} World Supercross Championship"]}]},
+    {"name": "Australian Supercross", "group": "Bikes", "disc": "SX", "sources": [{"type": "wiki", "q": ["{y} Australian Supercross Championship"]}]},
+
+    {"name": "AMA Pro Motocross", "group": "Bikes", "disc": "MX", "sources": [{"type": "wiki", "q": ["{y} AMA Pro Motocross Championship", "{y} AMA Motocross Championship"]}]},
+    {"name": "MXGP", "group": "Bikes", "disc": "MX", "sources": [{"type": "wiki", "q": ["{y} FIM Motocross World Championship"]}]},
+    {"name": "ProMX", "group": "Bikes", "disc": "MX", "sources": [{"type": "wiki", "q": ["{y} ProMX Championship", "{y} Australian Motocross Championship"]}]},
+    {"name": "Motocross des Nations", "group": "Bikes", "disc": "MX", "sources": [{"type": "wiki", "q": ["{y} Motocross des Nations"]}]},
+    {"name": "SMX World Championship", "group": "Bikes", "disc": "MX", "sources": [{"type": "wiki", "q": ["{y} SuperMotocross World Championship"]}]},
+
+    {"name": "Dakar Rally", "group": ["Bikes", "Cars"], "disc": "Rally-raid", "sources": [{"type": "wiki", "q": ["{y} Dakar Rally"]}]},
+    {"name": "World Rally-Raid", "group": ["Bikes", "Cars"], "disc": "Rally-raid", "sources": [{"type": "wiki", "q": ["{y} World Rally-Raid Championship"]}]},
+
+    {"name": "EnduroGP", "group": "Bikes", "disc": "Enduro", "sources": [{"type": "wiki", "q": ["{y} Enduro World Championship", "{y} FIM Enduro World Championship"]}]},
+    {"name": "Hard Enduro", "group": "Bikes", "disc": "Enduro", "sources": [{"type": "wiki", "q": ["{y} FIM Hard Enduro World Championship", "{y} Hard Enduro World Championship"]}]},
+    {"name": "ISDE", "group": "Bikes", "disc": "Enduro", "sources": [{"type": "wiki", "q": ["{y} International Six Days Enduro"]}]},
+
+    {"name": "AMA EnduroCross", "group": "Bikes", "disc": "EnduroCross", "sources": [{"type": "wiki", "q": ["{y} AMA EnduroCross Championship", "{y} EnduroCross"]}]},
+    {"name": "SuperEnduro", "group": "Bikes", "disc": "EnduroCross", "sources": [{"type": "wiki", "q": ["{y}–{y2} FIM SuperEnduro World Championship", "{y} FIM SuperEnduro World Championship", "{y} SuperEnduro World Championship"]}]},
+
+    {"name": "Speedway GP", "group": "Bikes", "disc": "Speedway", "sources": [{"type": "wiki", "q": ["{y} Speedway Grand Prix"]}]},
+    {"name": "Speedway of Nations", "group": "Bikes", "disc": "Speedway", "sources": [{"type": "wiki", "q": ["{y} Speedway of Nations"]}]},
+
+    {"name": "TrialGP", "group": "Bikes", "disc": "Trials", "sources": [{"type": "wiki", "q": ["{y} FIM Trial World Championship", "{y} Trial World Championship"]}]},
+    {"name": "X-Trial", "group": "Bikes", "disc": "Trials", "sources": [{"type": "wiki", "q": ["{y} FIM X-Trial World Championship", "{y} X-Trial World Championship"]}]},
+
+    {"name": "American Flat Track", "group": "Bikes", "disc": "Flat track", "sources": [{"type": "wiki", "q": ["{y} American Flat Track season", "{y} AMA Grand National Championship"]}]},
+
+    {"name": "Formula 2", "group": "Cars", "disc": "Open-wheel", "sources": [{"type": "wiki", "q": ["{y} FIA Formula 2 Championship"]}]},
+    {"name": "Formula 3", "group": "Cars", "disc": "Open-wheel", "sources": [{"type": "wiki", "q": ["{y} FIA Formula 3 Championship"]}]},
+    {"name": "Formula E", "group": "Cars", "disc": "Open-wheel", "sources": [{"type": "wiki", "q": ["{y}–{y2} Formula E World Championship"]}, {"type": "tsdb", "id": "4371"}]},
+    {"name": "IndyCar", "group": "Cars", "disc": "Open-wheel", "sources": [{"type": "wiki", "q": ["{y} IndyCar Series"]}, {"type": "tsdb", "id": "4373"}]},
+    {"name": "Super Formula", "group": "Cars", "disc": "Open-wheel", "sources": [{"type": "wiki", "q": ["{y} Super Formula Championship"]}]},
+
+    {"name": "WEC", "group": "Cars", "disc": "Endurance & GT", "sources": [{"type": "wiki", "q": ["{y} FIA World Endurance Championship"]}, {"type": "tsdb", "id": "4413"}]},
+    {"name": "IMSA", "group": "Cars", "disc": "Endurance & GT", "sources": [{"type": "wiki", "q": ["{y} IMSA SportsCar Championship"]}]},
+    {"name": "GT World Challenge Europe", "group": "Cars", "disc": "Endurance & GT", "sources": [{"type": "wiki", "q": ["{y} GT World Challenge Europe"]}]},
+    {"name": "Super GT", "group": "Cars", "disc": "Endurance & GT", "sources": [{"type": "wiki", "q": ["{y} Super GT Series"]}]},
+
+    {"name": "Supercars", "group": "Cars", "disc": "Tin-tops", "sources": [{"type": "wiki", "q": ["{y} Supercars Championship"]}, {"type": "tsdb", "id": "4489"}]},
+    {"name": "NASCAR Cup", "group": "Cars", "disc": "Tin-tops", "sources": [{"type": "wiki", "q": ["{y} NASCAR Cup Series"]}, {"type": "tsdb", "id": "4393"}]},
+    {"name": "BTCC", "group": "Cars", "disc": "Tin-tops", "sources": [{"type": "wiki", "q": ["{y} British Touring Car Championship"]}]},
+    {"name": "DTM", "group": "Cars", "disc": "Tin-tops", "sources": [{"type": "wiki", "q": ["{y} Deutsche Tourenwagen Masters"]}]},
+
+    {"name": "WRC", "group": "Cars", "disc": "Rally", "sources": [{"type": "wiki", "q": ["{y} World Rally Championship"]}, {"type": "tsdb", "id": "4409"}]},
+    {"name": "World Rallycross", "group": "Cars", "disc": "Rally", "sources": [{"type": "wiki", "q": ["{y} FIA World Rallycross Championship"]}]}
+  ]
+}
