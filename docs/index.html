@@ -12,13 +12,13 @@
     --text: #eef1f5; --muted: #8b95a3; --accent: #ffcc00; --live: #ff3b3b; --ok: #3ddc84; --night: rgba(90,110,180,0.10);
   }
   * { box-sizing: border-box; min-width: 0; }
-  html, body { margin: 0; height: 100%; background: var(--bg); color: var(--text);
+  html, body { margin: 0; height: 100%; height: 100dvh; background: var(--bg); color: var(--text);
     font-family: -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
     -webkit-font-smoothing: antialiased; overflow: hidden; }
   body.dim #app { filter: brightness(0.35); }
   #app { display: flex; height: 100%; transition: filter 1s; }
   #side { width: 34%; min-width: 290px; padding: 3vh 2.2vw; display: flex; flex-direction: column; border-right: 1px solid var(--line); overflow: hidden; }
-  #main { flex: 1; display: flex; flex-direction: column; }
+  #main { flex: 1; display: flex; flex-direction: column; min-height: 0; }
   @media (orientation: portrait) {
     #app { flex-direction: column; }
     #side { width: 100%; min-width: 0; border-right: 0; border-bottom: 1px solid var(--line); padding: 2vh 4vw; flex: none; }
@@ -72,7 +72,7 @@
   #rotDots i { position: absolute; left: 0; top: 0; bottom: 0; background: var(--accent); width: 0; }
 
   /* list view */
-  #view { flex: 1; overflow-y: auto; padding: 0 2vw 2vh; -webkit-overflow-scrolling: touch; position: relative; }
+  #view { flex: 1; min-height: 0; overflow-y: auto; padding: 0 2vw 2vh; -webkit-overflow-scrolling: touch; position: relative; }
   .day { margin-top: 2vmin; }
   .dayhead { font-size: 1.9vmin; font-weight: 700; letter-spacing: 0.16em; text-transform: uppercase; color: var(--muted);
     padding: 0.8vmin 0; border-bottom: 1px solid var(--line); position: sticky; top: 0; background: var(--bg); z-index: 1; }
@@ -153,6 +153,65 @@
   .srow button.show { font-size: 14px; min-width: 76px; }
   .srow button.show.on { background: var(--ok); color: #071; border-color: var(--ok); font-weight: 700; }
   .srow.off .nm { color: var(--muted); }
+  .ev, .wk-ev, #later .li { cursor: pointer; }
+  .ev.pinned { background: linear-gradient(90deg, rgba(255,204,0,0.10), transparent 60%); }
+  .pin { color: var(--accent); margin-left: 0.6vmin; }
+  #hero .unpin { margin-top: 1.4vmin; font-size: 1.7vmin; padding: 0.6vmin 1.4vmin; }
+  #hint { color: var(--muted); font-size: 1.6vmin; margin-top: 1vmin; }
+
+  /* ---------- phones: normal page scrolling, readable sizes, footer always visible ---------- */
+  @media (max-width: 700px) {
+    html, body { height: auto; overflow: visible; }
+    #app { display: block; height: auto; }
+    #side { width: 100%; min-width: 0; padding: 14px 16px; border-right: 0; border-bottom: 1px solid var(--line); }
+    #clock { font-size: 52px; }
+    #date { font-size: 12px; margin-top: 4px; }
+    #hero { margin-top: 12px; padding: 14px 16px; border-radius: 12px; }
+    #hero .bar { width: 4px; }
+    #hero .label { font-size: 11px; }
+    #hero .series { font-size: 13px; margin-top: 6px; }
+    #hero .title { font-size: 20px; }
+    #hero .when { font-size: 15px; margin-top: 6px; }
+    #hero .count { font-size: 28px; margin-top: 4px; }
+    #hero .where, #hero .watch, #hero .more { font-size: 13px; margin-top: 5px; }
+    #hero .unpin { font-size: 13px; padding: 6px 12px; margin-top: 10px; }
+    #hint { font-size: 12px; margin-top: 8px; }
+    #later { display: none; }
+    #main { display: block; }
+    #controls { position: sticky; top: 0; z-index: 5; background: var(--bg); }
+    #bar { padding: 8px 10px 0; flex-wrap: wrap; }
+    #tabs { flex: 1 1 100%; order: 2; margin-top: 6px; }
+    .seg { margin-left: 0; margin-right: 8px; margin-bottom: 0; }
+    .tab { font-size: 15px; padding: 8px 10px 10px; border-bottom-width: 3px; }
+    .tab .n { font-size: 12px; }
+    #subtabs { padding: 8px 10px 6px; }
+    .chip2 { font-size: 13px; padding: 6px 12px; margin-right: 6px; }
+    button { font-size: 14px; padding: 7px 12px; border-radius: 8px; }
+    #view { overflow: visible; padding: 0 12px 90px; }
+    .day { margin-top: 14px; }
+    .dayhead { position: static; font-size: 12px; padding: 6px 0; }
+    .ev { padding: 10px 0; }
+    .ev .t { width: 88px; font-size: 15px; white-space: normal; }
+    .ev .t small, .ev .t .moon { font-size: 11px; }
+    .ev .chip { width: 4px; margin-right: 10px; }
+    .ev .s { font-size: 11px; }
+    .ev .n { font-size: 16px; white-space: normal; }
+    .ev .m { font-size: 12px; white-space: normal; }
+    .badge { font-size: 10px; padding: 1px 5px; }
+    .empty { font-size: 15px; }
+    .week { min-height: 640px; height: 640px; }
+    .wk-hours { width: 26px; }
+    .wk-hours span { font-size: 10px; }
+    .wk-head { font-size: 10px; }
+    .wk-head b { font-size: 16px; }
+    .wk-head .tbc { font-size: 9px; }
+    .wk-ev { font-size: 9px; }
+    #foot { position: fixed; left: 0; right: 0; bottom: 0; z-index: 6; background: var(--panel); font-size: 11px;
+      padding: 8px 10px calc(8px + env(safe-area-inset-bottom)); }
+    .box { margin: 0; border-radius: 0; min-height: 100%; padding: 18px 16px 40px; }
+    .box .tools { float: none; margin: 0 0 10px; }
+    .box .tools button { margin: 0 8px 0 0; }
+  }
 </style>
 </head>
 <body>
@@ -164,6 +223,7 @@
     <div id="later"></div>
   </section>
   <section id="main">
+    <div id="controls">
     <div id="bar">
       <div id="tabs"></div>
       <div class="seg"><button id="vList">List</button><button id="vWeek">Week</button></div>
@@ -171,6 +231,7 @@
     </div>
     <div id="subtabs"></div>
     <div id="rotDots"><i></i></div>
+    </div>
     <div id="view"><div class="empty">Loading schedule…</div></div>
     <div id="foot">
       <div class="src" id="status">Starting…</div>
@@ -259,7 +320,7 @@
   var DEFAULTS = {
     tz: '', daysAhead: 45, refreshMins: 60, showPractice: false, rotateSecs: 0,
     dimEnabled: true, dimStart: 23, dimEnd: 6,
-    view: 'list', tab: 'all', hidden: [], favs: [],
+    view: 'list', tab: 'all', hidden: [], favs: [], pinned: '',
     feedUrl: 'https://liampwylie-wq.github.io/race-frame/feed.json', useDirect: false,
     useF1: true, tsdbKey: '123',
     leagues: ['4407  MotoGP', '4489  Supercars', '4373  IndyCar', '4393  NASCAR Cup', '4371  Formula E',
@@ -739,6 +800,10 @@
     $('status').innerHTML = (status.text ? status.text + ' &nbsp;·&nbsp; ' : '') + upd;
   }
 
+  function evId(e) { return e.series + '|' + e.title + '|' + (e.tbc ? e.dateKey : new Date(e.start).toISOString()); }
+  function evById(id) { for (var i = 0; i < events.length; i++) if (evId(events[i]) === id) return events[i]; return null; }
+  function evFinished(e, now) { return e.tbc ? (e.endKey || e.dateKey) < todayKeyCache : e.end <= now; }
+
   function heroBlock(e, label, labelClass, lines, rules) {
     return '<div class="bar" style="background:' + colorFor(e.series) + '"></div><div class="label' + (labelClass ? ' ' + labelClass : '') + '">' + label + '</div>' +
       '<div class="series" style="color:' + colorFor(e.series) + '">' + esc(e.series) + (isFav(e.series) ? ' ★' : '') + '</div><div class="title">' + esc(e.title) + '</div>' +
@@ -751,7 +816,23 @@
     var onNow = vis.filter(ongoingDated);
     var nextD = vis.filter(function (e) { return e.tbc && e.dateKey > todayKeyCache; });
     var nextFav = nextT.filter(function (e) { return isFav(e.series) && !e.practice; })[0];
-    var h;
+    var h, P = cfg.pinned ? evById(cfg.pinned) : null;
+    if (cfg.pinned && events.length && (!P || evFinished(P, now))) { cfg.pinned = ''; saveCfg(); P = null; }  // pinned event is over
+    if (P) {
+      var lines;
+      if (P.tbc) {
+        var dd = daysBetween(todayKeyCache, P.dateKey);
+        lines = '<div class="when">' + rangeLabel(P) + ' · times TBC</div>' +
+          (ongoingDated(P) || dd <= 0 ? '<div class="count" style="color:var(--ok)">On now</div>' : '<div class="count">in ' + dd + (dd === 1 ? ' day' : ' days') + '</div>');
+      } else if (P.start <= now) {
+        lines = '<div class="when">Started ' + fmtTime(P.start) + ' · ends ~' + fmtTime(P.end) + '</div><div class="count" style="color:var(--live)">Live now</div>';
+      } else {
+        lines = '<div class="when">' + fmtDay(P.start) + ' · ' + fmtTime(P.start) + (isNightHour(partsOf(P.start).h) ? ' ☾' : '') + '</div>' +
+          '<div class="count">in ' + countdown(P.start - now) + '</div>';
+      }
+      $('hero').innerHTML = heroBlock(P, '📌 Your countdown', '', lines, rules) + '<button class="unpin" id="btnUnpin">Unpin</button>';
+      return;
+    }
     if (live.length) {
       var L = live.filter(function (e) { return isFav(e.series); })[0] || live[0];
       h = heroBlock(L, '● Live now', 'live', '<div class="when">Started ' + fmtTime(L.start) + ' · ends ~' + fmtTime(L.end) + '</div>', rules) +
@@ -772,7 +853,7 @@
     } else {
       h = '<div class="label">Up next</div><div class="title" style="color:var(--muted)">Nothing in the next ' + cfg.daysAhead + ' days</div>';
     }
-    $('hero').innerHTML = h;
+    $('hero').innerHTML = h + '<div id="hint">Tap any event to pin its countdown here.</div>';
   }
 
   function renderLater(vis, now) {
@@ -784,7 +865,7 @@
     if (!pick.length) { $('later').innerHTML = ''; return; }
     $('later').innerHTML = '<h4>Coming up</h4>' + pick.map(function (e) {
       var tt = e.tbc ? rangeLabel(e) : ((dateKeyOf(e.start) === todayKeyCache ? '' : fmt(e.start, { weekday: 'short' }) + ' ') + fmtTime(e.start));
-      return '<div class="li"><div class="tt">' + tt + '</div>' +
+      return '<div class="li" data-id="' + esc(evId(e)) + '"><div class="tt">' + tt + '</div>' +
         '<div class="nn"><span style="color:' + colorFor(e.series) + ';font-weight:700">' + esc(e.series) + '</span> ' + esc(e.title) + '</div></div>';
     }).join('');
   }
@@ -808,9 +889,10 @@
         if (!live && e.start - now < 6 * 3600e3) t += '<small>in ' + short(e.start - now) + '</small>';
         if (live) t += '<small style="color:var(--live)">ends ~' + fmtTime(e.end) + '</small>';
       }
-      html += '<div class="ev' + (live ? ' live' : '') + (e.practice ? ' practice' : '') + (fav ? ' isfav' : '') + '">' +
+      var pinned = cfg.pinned && evId(e) === cfg.pinned;
+      html += '<div class="ev' + (live ? ' live' : '') + (e.practice ? ' practice' : '') + (fav ? ' isfav' : '') + (pinned ? ' pinned' : '') + '" data-id="' + esc(evId(e)) + '">' +
         '<div class="t">' + t + '</div><div class="chip" style="background:' + colorFor(e.series) + '"></div>' +
-        '<div class="body"><div class="s" style="color:' + colorFor(e.series) + '">' + esc(e.series) + (fav ? '<span class="fav">★</span>' : '') +
+        '<div class="body"><div class="s" style="color:' + colorFor(e.series) + '">' + esc(e.series) + (fav ? '<span class="fav">★</span>' : '') + (pinned ? '<span class="pin">📌</span>' : '') +
         '<span style="color:var(--muted);font-weight:500;letter-spacing:0.04em"> · ' + esc(c.disc) + '</span>' +
         (live ? '<span class="badge">LIVE</span>' : '') + '</div>' +
         '<div class="n">' + esc(e.title) + '</div>' +
@@ -849,7 +931,7 @@
       closeCluster();
       var blocks = dayEv.map(function (e) {
         var nl = e._nl, live = e.start <= now && e.end > now;
-        return '<div class="wk-ev' + (e.practice ? ' practice' : '') + (live ? ' live' : '') + '" style="top:' + (e._top / 1440 * 100) + '%;height:' +
+        return '<div class="wk-ev' + (e.practice ? ' practice' : '') + (live ? ' live' : '') + '" data-id="' + esc(evId(e)) + '" style="top:' + (e._top / 1440 * 100) + '%;height:' +
           ((e._bot - e._top) / 1440 * 100) + '%;left:' + (e._lane / nl * 100) + '%;width:calc(' + (100 / nl) + '% - 2px);background:' + colorFor(e.series) + '">' +
           fmtTime(e.start) + ' ' + esc(e.series) + '<span>' + esc(e.title) + '</span></div>';
       }).join('');
@@ -961,10 +1043,11 @@
     fmtCache = {}; saveCfg(); parseDisc(); $('settings').classList.remove('open');
     scheduleRefresh(); setupRotate(); tickClock(); refresh();
   }
-  function toast(msg) {
+  function toast(msg, ok) {
     var b = document.createElement('div'); b.textContent = msg;
-    b.style.cssText = 'position:fixed;left:50%;top:20px;transform:translateX(-50%);background:#ff3b3b;color:#fff;padding:12px 18px;border-radius:8px;z-index:20;font-size:15px';
-    document.body.appendChild(b); setTimeout(function () { b.parentNode && b.parentNode.removeChild(b); }, 4000);
+    b.style.cssText = 'position:fixed;left:50%;top:20px;transform:translateX(-50%);max-width:90vw;background:' + (ok ? '#ffcc00;color:#111' : '#ff3b3b;color:#fff') +
+      ';padding:12px 18px;border-radius:8px;z-index:20;font-size:15px;font-weight:600;box-shadow:0 6px 20px rgba(0,0,0,.5)';
+    document.body.appendChild(b); setTimeout(function () { b.parentNode && b.parentNode.removeChild(b); }, ok ? 2500 : 4000);
   }
 
   // ---------- screen ----------
@@ -990,6 +1073,19 @@
   $('subtabs').addEventListener('click', function (e) {
     var b = e.target.closest ? e.target.closest('[data-tab]') : null; if (!b) return;
     cfg.tab = b.getAttribute('data-tab'); saveCfg(); userTouched(); $('view').scrollTop = 0; render();
+  });
+  function pinFrom(e) {
+    var el = e.target.closest ? e.target.closest('[data-id]') : null; if (!el) return;
+    var id = el.getAttribute('data-id'), ev = evById(id); if (!ev) return;
+    if (cfg.pinned === id) { cfg.pinned = ''; toast('Countdown unpinned', true); }
+    else { cfg.pinned = id; toast('Countdown set: ' + ev.series + ' – ' + ev.title, true); }
+    saveCfg(); render();
+    if (window.innerWidth <= 700) window.scrollTo({ top: 0, behavior: 'smooth' });
+  }
+  $('view').addEventListener('click', pinFrom);
+  $('later').addEventListener('click', pinFrom);
+  $('hero').addEventListener('click', function (e) {
+    if (e.target.id === 'btnUnpin') { cfg.pinned = ''; saveCfg(); render(); }
   });
   $('vList').onclick = function () { cfg.view = 'list'; saveCfg(); userTouched(); render(); };
   $('vWeek').onclick = function () { cfg.view = 'week'; saveCfg(); userTouched(); render(); };
