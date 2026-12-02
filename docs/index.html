@@ -6,6 +6,9 @@
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="theme-color" content="#0b0d10">
 <title>Race Frame</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@400;500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
   :root {
     --bg: #0b0d10; --panel: #14181d; --panel2: #1b2027; --line: #262c35;
@@ -263,6 +266,120 @@
     .box .tools { float: none; margin: 0 0 10px; }
     .box .tools button { margin: 0 8px 0 0; }
   }
+
+  /* =====================  THEME: timing-screen look  ===================== */
+  :root { --bg: #07090c; --panel: #11151b; --panel2: #181d25; --line: rgba(255,255,255,0.07); --text: #f1f4f8; --muted: #8a94a3;
+    --cond: "Barlow Condensed", "Roboto Condensed", sans-serif-condensed, "Arial Narrow", sans-serif; }
+  html, body { font-family: "Inter", -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+    background: radial-gradient(1200px 700px at 12% -10%, #141a24 0%, rgba(7,9,12,0) 60%), radial-gradient(900px 600px at 110% 120%, #11161f 0%, rgba(7,9,12,0) 55%), var(--bg); }
+  #app { background: transparent; }
+  #side { background: linear-gradient(180deg, rgba(255,255,255,0.025), rgba(255,255,255,0) 40%); }
+
+  /* clock */
+  #clock { font-family: var(--cond); font-weight: 500; letter-spacing: 0.01em; font-size: 13vmin; line-height: 0.95; white-space: nowrap;
+    background: linear-gradient(180deg, #ffffff 0%, #b9c2cf 100%); -webkit-background-clip: text; background-clip: text; color: transparent; }
+  #date { font-weight: 600; letter-spacing: 0.22em; font-size: 1.9vmin; }
+  #clock small { font-size: 0.38em; letter-spacing: 0.06em; margin-left: 0.15em; text-transform: uppercase; -webkit-text-fill-color: var(--muted); }
+
+  /* hero: glowing in the series colour, checkered flag corner */
+  #hero { background: radial-gradient(120% 140% at 0% 0%, var(--scg, rgba(255,204,0,.25)) 0%, rgba(0,0,0,0) 55%), linear-gradient(160deg, #151a22, #0d1016);
+    border: 1px solid rgba(255,255,255,0.08); box-shadow: 0 18px 40px -28px var(--scg, rgba(0,0,0,.6)), inset 0 1px 0 rgba(255,255,255,0.06); border-radius: 2.2vmin; }
+  #hero .bar { width: 0.7vmin; background: var(--sc) !important; box-shadow: 0 0 2vmin var(--sc); }
+  #hero .label { font-weight: 700; letter-spacing: 0.24em; }
+  #hero .label.live { color: var(--live); animation: pulse 1.6s ease-in-out infinite; }
+  #hero .series { font-family: var(--cond); text-transform: uppercase; letter-spacing: 0.08em; font-size: 2.8vmin; color: var(--sc) !important; }
+  #hero .title { font-family: var(--cond); font-weight: 700; font-size: 5vmin; line-height: 1.02; letter-spacing: 0.005em; }
+  #hero .when { font-family: var(--cond); font-size: 3vmin; font-weight: 500; color: #d7dde6; }
+  #hero .count { margin-top: 1.4vmin; color: var(--text); }
+  #hero .watch { display: inline-block; margin-top: 1.4vmin; padding: 0.5vmin 1.2vmin; border-radius: 99px; background: rgba(255,255,255,0.06); font-size: 1.9vmin; }
+  #hero .flag { position: absolute; right: 0; top: 0; width: 16vmin; height: 16vmin; pointer-events: none; opacity: 0.10;
+    background: conic-gradient(#fff 25%, transparent 0 50%, #fff 0 75%, transparent 0) 0 0 / 2vmin 2vmin;
+    -webkit-mask-image: linear-gradient(225deg, #000 0%, transparent 70%); mask-image: linear-gradient(225deg, #000 0%, transparent 70%); }
+  .cd { display: inline-flex; align-items: flex-end; gap: 0; }
+  .cd-seg { display: inline-flex; align-items: baseline; margin-right: 1.6vmin; }
+  .cd-seg b { font-family: var(--cond); font-weight: 600; font-size: 7.5vmin; line-height: 0.9; color: var(--accent); font-variant-numeric: tabular-nums;
+    text-shadow: 0 0 3vmin rgba(255,204,0,0.25); }
+  .cd-seg i { font-style: normal; font-family: var(--cond); font-weight: 600; font-size: 2.4vmin; color: var(--muted); margin-left: 0.4vmin; text-transform: uppercase; letter-spacing: 0.08em; }
+  #hero .unpin { background: rgba(255,255,255,0.06); border-color: rgba(255,255,255,0.12); border-radius: 99px; }
+  #hint { opacity: 0.7; }
+  @keyframes pulse { 0%, 100% { opacity: 1; } 50% { opacity: 0.45; } }
+
+  /* coming up */
+  #later h4 { letter-spacing: 0.22em; }
+  #later .li { border-bottom-color: var(--line); }
+  #later .li .tt { font-family: var(--cond); font-weight: 600; font-size: 2.3vmin; color: #aeb7c4; }
+
+  /* tabs & controls */
+  #bar { border-bottom-color: var(--line); }
+  .tab { font-family: var(--cond); text-transform: uppercase; letter-spacing: 0.08em; font-size: 2.3vmin; font-weight: 600; }
+  .tab.on { border-bottom-color: var(--accent); text-shadow: 0 0 2vmin rgba(255,204,0,0.25); }
+  .seg button, #btnSeries { font-weight: 600; background: rgba(255,255,255,0.04); border-color: rgba(255,255,255,0.10); }
+  .seg button.on { background: var(--text); color: #0a0c10; border-color: var(--text); }
+  .chip2 { background: rgba(255,255,255,0.04); border-color: rgba(255,255,255,0.10); font-family: var(--cond); text-transform: uppercase; letter-spacing: 0.06em; }
+  .chip2.on { box-shadow: 0 0 2vmin rgba(255,204,0,0.35); }
+  #rotDots i { box-shadow: 0 0 1vmin var(--accent); }
+
+  /* list rows */
+  .dayhead { font-family: var(--cond); font-size: 2.2vmin; letter-spacing: 0.2em; background: linear-gradient(180deg, var(--bg) 70%, rgba(7,9,12,0.85)); border-bottom-color: var(--line); }
+  .ev { border-bottom-color: var(--line); border-radius: 1vmin; transition: background 0.15s; padding-left: 0.6vmin; }
+  .ev:hover { background: rgba(255,255,255,0.025); }
+  .ev .t { font-family: var(--cond); font-weight: 600; font-size: 3vmin; letter-spacing: 0.01em; }
+  .ev .t small { font-family: "Inter", sans-serif; }
+  .ev .chip { background: var(--sc) !important; box-shadow: 0 0 1.4vmin var(--scg); }
+  .ev .s { color: var(--sc) !important; }
+  .ev .n { font-weight: 500; }
+  .ev .m b { font-weight: 500; color: #cdd4de; }
+  .ev.live { background: linear-gradient(90deg, rgba(255,59,59,0.10), rgba(255,59,59,0) 70%); }
+  .ev.pinned { background: linear-gradient(90deg, var(--sct), rgba(0,0,0,0) 70%); }
+  .badge { box-shadow: 0 0 1.4vmin rgba(255,59,59,0.6); animation: pulse 1.6s ease-in-out infinite; }
+
+  /* week day cards */
+  .wm-day { background: linear-gradient(170deg, #141922, #0e1218); border: 1px solid rgba(255,255,255,0.06); box-shadow: 0 14px 30px -18px rgba(0,0,0,0.8); }
+  .wm-day.today { box-shadow: inset 0 0 0 1px var(--accent), 0 0 30px -12px rgba(255,204,0,0.45); }
+  .wm-head b { font-family: var(--cond); font-size: 30px; font-weight: 600; }
+  .wm-head { font-family: var(--cond); letter-spacing: 0.14em; }
+  .wm-strip { background: rgba(255,255,255,0.05); }
+  .wm-strip .sg { box-shadow: 0 0 8px rgba(0,0,0,0.4); }
+  .wm-row { border-top-color: var(--line); }
+  .wm-row .tm { font-family: var(--cond); font-size: 17px; }
+  .wm-row .tm small { font-family: "Inter", sans-serif; }
+  .wm-row .dt { background: var(--sc) !important; box-shadow: 0 0 8px var(--scg); }
+  .wm-row .tx b { color: var(--sc) !important; }
+  .wm-row.pinned { background: linear-gradient(90deg, var(--sct), rgba(0,0,0,0) 70%); }
+
+  /* news */
+  #news { background: linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0) 30%); border-left-color: var(--line); }
+  #news .nhead b { font-family: var(--cond); font-size: 2.6vmin; letter-spacing: 0.22em; }
+  .nw-item { border-bottom-color: var(--line); padding-left: 1.2vmin; position: relative; transition: background 0.15s; }
+  .nw-item::before { content: ""; position: absolute; left: 0; top: 1.6vmin; bottom: 1.6vmin; width: 0.35vmin; border-radius: 1vmin; background: var(--sc); }
+  .nw-item:hover { background: rgba(255,255,255,0.025); }
+  .nw-tags span { color: var(--sc); }
+  .nw-title { font-weight: 500; }
+
+  /* footer & overlays */
+  #foot { border-top-color: var(--line); background: rgba(7,9,12,0.6); }
+  #foot button { border-radius: 99px; background: rgba(255,255,255,0.05); border-color: rgba(255,255,255,0.10); }
+  .box { background: linear-gradient(170deg, #151a22, #0f1318); border: 1px solid rgba(255,255,255,0.08); box-shadow: 0 30px 80px rgba(0,0,0,0.6); }
+  .overlay { background: rgba(3,4,6,0.82); }
+
+  @media (max-width: 700px) {
+    #clock { font-size: 64px; }
+    #date { font-size: 11px; }
+    #hero .series { font-size: 14px; }
+    #hero .title { font-size: 26px; }
+    #hero .when { font-size: 17px; }
+    #hero .watch { font-size: 13px; padding: 4px 10px; }
+    #hero .flag { width: 90px; height: 90px; background-size: 12px 12px; }
+    .cd-seg { margin-right: 10px; }
+    .cd-seg b { font-size: 44px; }
+    .cd-seg i { font-size: 14px; }
+    .tab { font-size: 16px; }
+    .dayhead { font-size: 13px; }
+    .ev .t { font-size: 18px; }
+    #controls { background: rgba(7,9,12,0.96); }
+    #foot { background: #0c0f14; box-shadow: 0 -10px 24px rgba(0,0,0,0.6); }
+  }
+  @media (prefers-reduced-motion: reduce) { .badge, #hero .label.live { animation: none; } }
 </style>
 </head>
 <body>
@@ -759,7 +876,8 @@
     if (!list.length) return newsErr ? '<div class="empty">Couldn’t load news.</div>' : '<div class="empty">No news yet.</div>';
     return note + list.slice(0, limit || 60).map(function (it) {
       var tags = (it.tags || []).filter(function (t) { return t.series; }).slice(0, 3).map(function (t) { return '<span style="color:' + colorFor(t.series) + '">' + esc(t.series) + '</span>'; }).join(' · ');
-      return '<a class="nw-item" href="' + esc(it.url) + '" target="_blank" rel="noopener">' + (tags ? '<div class="nw-tags">' + tags + '</div>' : '') +
+      var t0 = (it.tags || []).filter(function (t) { return t.series; })[0];
+      return '<a class="nw-item" style="' + (t0 ? scVars(t0.series) : '--sc:#3a4250;') + '" href="' + esc(it.url) + '" target="_blank" rel="noopener">' + (tags ? '<div class="nw-tags">' + tags + '</div>' : '') +
         '<div class="nw-title">' + esc(it.title) + '</div><div class="nw-meta">' + esc(it.source) + ' · ' + ago(Date.parse(it.time)) + '</div></a>';
     }).join('');
   }
@@ -866,6 +984,24 @@
   }
 
   // ---------- render ----------
+  function cdHtml(ms) {
+    var s = Math.max(0, Math.round(ms / 1000)), d = Math.floor(s / 86400), h = Math.floor(s % 86400 / 3600), m = Math.floor(s % 3600 / 60);
+    function seg(v, u) { return '<span class="cd-seg"><b>' + (v < 10 && u !== 'd' ? '0' + v : v) + '</b><i>' + u + '</i></span>'; }
+    return '<span class="cd">' + (d > 0 ? seg(d, 'd') : '') + seg(h, 'h') + seg(m, 'm') + '</span>';
+  }
+  function daysHtml(n) { return '<span class="cd"><span class="cd-seg"><b>' + n + '</b><i>' + (n === 1 ? 'day' : 'days') + '</i></span></span>'; }
+  function rgba(hex, a) {
+    var m = /^#?([0-9a-f]{2})([0-9a-f]{2})([0-9a-f]{2})$/i.exec(hex || ''); if (!m) return 'rgba(255,204,0,' + a + ')';
+    return 'rgba(' + parseInt(m[1], 16) + ',' + parseInt(m[2], 16) + ',' + parseInt(m[3], 16) + ',' + a + ')';
+  }
+  function scVars(series) { var c = colorFor(series); return '--sc:' + c + ';--sct:' + rgba(c, 0.14) + ';--scg:' + rgba(c, 0.28) + ';'; }
+  var heroColor = null;
+  function setHero(html) {
+    var el = $('hero'); el.innerHTML = html;
+    var c = heroColor || '#ffcc00';
+    el.style.setProperty('--sc', c); el.style.setProperty('--scg', rgba(c, 0.30)); el.style.setProperty('--sct', rgba(c, 0.10));
+    heroColor = null;
+  }
   function countdown(ms) {
     var s = Math.max(0, Math.round(ms / 1000)), d = Math.floor(s / 86400), h = Math.floor(s % 86400 / 3600), m = Math.floor(s % 3600 / 60);
     if (d > 0) return d + 'd ' + h + 'h ' + m + 'm';
@@ -921,6 +1057,7 @@
   }
 
   function heroBlock(e, label, labelClass, lines, rules) {
+    heroColor = heroColor || colorFor(e.series);
     return '<div class="bar" style="background:' + colorFor(e.series) + '"></div><div class="label' + (labelClass ? ' ' + labelClass : '') + '">' + label + '</div>' +
       '<div class="series" style="color:' + colorFor(e.series) + '">' + esc(e.series) + (isFav(e.series) ? ' ★' : '') + '</div><div class="title">' + esc(e.title) + '</div>' +
       lines + '<div class="where">' + esc(e.location) + '</div><div class="watch">📺 ' + esc(watchFor(e, rules)) + '</div>';
@@ -939,14 +1076,14 @@
       if (P.tbc) {
         var dd = daysBetween(todayKeyCache, P.dateKey);
         lines = '<div class="when">' + rangeLabel(P) + ' · times TBC</div>' +
-          (ongoingDated(P) || dd <= 0 ? '<div class="count" style="color:var(--ok)">On now</div>' : '<div class="count">in ' + dd + (dd === 1 ? ' day' : ' days') + '</div>');
+          (ongoingDated(P) || dd <= 0 ? '<div class="count" style="color:var(--ok)">On now</div>' : '<div class="count">' + daysHtml(dd) + '</div>');
       } else if (P.start <= now) {
         lines = '<div class="when">Started ' + fmtTime(P.start) + ' · ends ~' + fmtTime(P.end) + '</div><div class="count" style="color:var(--live)">Live now</div>';
       } else {
         lines = '<div class="when">' + fmtDay(P.start) + ' · ' + fmtTime(P.start) + (isNightHour(partsOf(P.start).h) ? ' ☾' : '') + '</div>' +
-          '<div class="count">in ' + countdown(P.start - now) + '</div>';
+          '<div class="count">' + cdHtml(P.start - now) + '</div>';
       }
-      $('hero').innerHTML = heroBlock(P, '📌 Your countdown', '', lines, rules) + '<button class="unpin" id="btnUnpin">Unpin</button>';
+      setHero(heroBlock(P, '📌 Your countdown', '', lines, rules) + '<button class="unpin" id="btnUnpin">Unpin</button><div class="flag"></div>');
       return;
     }
     if (live.length) {
@@ -956,7 +1093,7 @@
     } else if (nextT.length && (nextT[0].start - now < 48 * 3600e3 || !onNow.length)) {
       var N = nextT[0];
       h = heroBlock(N, 'Up next', '', '<div class="when">' + fmtDay(N.start) + ' · ' + fmtTime(N.start) + (isNightHour(partsOf(N.start).h) ? ' ☾' : '') + '</div>' +
-        '<div class="count">in ' + countdown(N.start - now) + '</div>', rules) +
+        '<div class="count">' + cdHtml(N.start - now) + '</div>', rules) +
         (nextFav && nextFav !== N ? '<div class="more">★ Next favourite: ' + esc(nextFav.series) + ' – ' + esc(nextFav.title) + ', ' + fmtDay(nextFav.start) + ' ' + fmtTime(nextFav.start) + '</div>' : '');
     } else if (onNow.length) {
       var O = onNow.filter(function (e) { return isFav(e.series); })[0] || onNow[0];
@@ -965,11 +1102,11 @@
         (onNow.length > 1 ? '<div class="more">+ ' + (onNow.length - 1) + ' more on now</div>' : '');
     } else if (nextD.length) {
       var D = nextD[0];
-      h = heroBlock(D, 'Up next', '', '<div class="when">' + rangeLabel(D) + ' · times TBC</div><div class="count">in ' + daysBetween(todayKeyCache, D.dateKey) + ' days</div>', rules);
+      h = heroBlock(D, 'Up next', '', '<div class="when">' + rangeLabel(D) + ' · times TBC</div><div class="count">' + daysHtml(daysBetween(todayKeyCache, D.dateKey)) + '</div>', rules);
     } else {
       h = '<div class="label">Up next</div><div class="title" style="color:var(--muted)">Nothing in the next ' + cfg.daysAhead + ' days</div>';
     }
-    $('hero').innerHTML = h + '<div id="hint">Tap any event to pin its countdown here.</div>';
+    setHero(h + '<div id="hint">Tap any event to pin its countdown here.</div><div class="flag"></div>');
   }
 
   function renderLater(vis, now) {
@@ -1006,7 +1143,7 @@
         if (live) t += '<small style="color:var(--live)">ends ~' + fmtTime(e.end) + '</small>';
       }
       var pinned = cfg.pinned && evId(e) === cfg.pinned;
-      html += '<div class="ev' + (live ? ' live' : '') + (e.practice ? ' practice' : '') + (fav ? ' isfav' : '') + (pinned ? ' pinned' : '') + '" data-id="' + esc(evId(e)) + '">' +
+      html += '<div class="ev' + (live ? ' live' : '') + (e.practice ? ' practice' : '') + (fav ? ' isfav' : '') + (pinned ? ' pinned' : '') + '" style="' + scVars(e.series) + '" data-id="' + esc(evId(e)) + '">' +
         '<div class="t">' + t + '</div><div class="chip" style="background:' + colorFor(e.series) + '"></div>' +
         '<div class="body"><div class="s" style="color:' + colorFor(e.series) + '">' + esc(e.series) + (fav ? '<span class="fav">★</span>' : '') + (pinned ? '<span class="pin">📌</span>' : '') +
         '<span style="color:var(--muted);font-weight:500;letter-spacing:0.04em"> · ' + esc(c.disc) + '</span>' +
@@ -1035,13 +1172,13 @@
       var nowM = key === todayKey ? '<i class="nw" style="left:' + (minuteOfDay(now) / 1440 * 100) + '%"></i>' : '';
       var rows = timed.map(function (e) {
         var live = e.start <= now && e.end > now, pin = cfg.pinned && evId(e) === cfg.pinned;
-        return '<div class="wm-row' + (e.practice ? ' practice' : '') + (live ? ' live' : '') + (pin ? ' pinned' : '') + '" data-id="' + esc(evId(e)) + '">' +
+        return '<div class="wm-row' + (e.practice ? ' practice' : '') + (live ? ' live' : '') + (pin ? ' pinned' : '') + '" style="' + scVars(e.series) + '" data-id="' + esc(evId(e)) + '">' +
           '<div class="tm">' + fmtTime(e.start) + (isNightHour(partsOf(e.start).h) ? ' <span class="moon">☾</span>' : '') + (live ? '<small style="color:var(--live)">LIVE</small>' : '') + '</div>' +
           '<i class="dt" style="background:' + colorFor(e.series) + '"></i><div class="tx"><b style="color:' + colorFor(e.series) + '">' + esc(e.series) + (pin ? ' 📌' : '') + '</b>' + esc(e.title) + '</div></div>';
       }).join('') + dated.map(function (e) {
         var pin = cfg.pinned && evId(e) === cfg.pinned, multi = e.endKey && e.endKey > e.dateKey;
         var lbl = multi ? (key === e.dateKey ? 'Starts' : key === e.endKey ? 'Final day' : 'Day ' + (daysBetween(e.dateKey, key) + 1)) : 'All day';
-        return '<div class="wm-row' + (pin ? ' pinned' : '') + '" data-id="' + esc(evId(e)) + '"><div class="tm" style="color:var(--muted)">' + lbl + '<small>times TBC</small></div>' +
+        return '<div class="wm-row' + (pin ? ' pinned' : '') + '" style="' + scVars(e.series) + '" data-id="' + esc(evId(e)) + '"><div class="tm" style="color:var(--muted)">' + lbl + '<small>times TBC</small></div>' +
           '<i class="dt" style="background:' + colorFor(e.series) + '"></i><div class="tx"><b style="color:' + colorFor(e.series) + '">' + esc(e.series) + (pin ? ' 📌' : '') + '</b>' + esc(e.title) + '</div></div>';
       }).join('');
       var n = timed.length + dated.length;
@@ -1101,7 +1238,8 @@
 
   function tickClock() {
     var now = Date.now();
-    $('clock').textContent = fmt(now, { hour: 'numeric', minute: '2-digit' });
+    var ct = fmt(now, { hour: 'numeric', minute: '2-digit' }), am = /\s*([ap]\.?m\.?)$/i.exec(ct);
+    $('clock').innerHTML = am ? esc(ct.slice(0, am.index)) + '<small>' + esc(am[1].replace(/\./g, '')) + '</small>' : esc(ct);
     $('date').textContent = fmt(now, { weekday: 'long', day: 'numeric', month: 'long' }) + (cfg.tz ? ' · ' + cfg.tz.split('/').pop().replace(/_/g, ' ') : '');
     document.body.classList.toggle('dim', !!cfg.dimEnabled && isNightHour(partsOf(now).h));
   }
