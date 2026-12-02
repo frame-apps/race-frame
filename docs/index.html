@@ -17,7 +17,7 @@
     -webkit-font-smoothing: antialiased; overflow: hidden; }
   body.dim #app { filter: brightness(0.35); }
   #app { display: flex; height: 100%; transition: filter 1s; }
-  #side { width: 34%; min-width: 290px; padding: 3vh 2.2vw; display: flex; flex-direction: column; border-right: 1px solid var(--line); overflow: hidden; }
+  #side { width: 30%; min-width: 280px; padding: 3vh 2.2vw; display: flex; flex-direction: column; border-right: 1px solid var(--line); overflow: hidden; }
   #main { flex: 1; display: flex; flex-direction: column; min-height: 0; }
   @media (orientation: portrait) {
     #app { flex-direction: column; }
@@ -159,6 +159,29 @@
   #hero .unpin { margin-top: 1.4vmin; font-size: 1.7vmin; padding: 0.6vmin 1.4vmin; }
   #hint { color: var(--muted); font-size: 1.6vmin; margin-top: 1vmin; }
 
+  /* news panel */
+  #news { width: 25%; min-width: 280px; flex: none; display: flex; flex-direction: column; border-left: 1px solid var(--line); min-height: 0; }
+  #news .nhead { display: flex; align-items: baseline; padding: 2.2vmin 1.6vw 1.2vmin; border-bottom: 1px solid var(--line); }
+  #news .nhead b { font-size: 2.2vmin; letter-spacing: 0.16em; text-transform: uppercase; }
+  #news .nhead span { margin-left: auto; font-size: 1.7vmin; color: var(--muted); }
+  #newsList { flex: 1; min-height: 0; overflow-y: auto; padding: 0 1.6vw; }
+  #news .nfoot { padding: 1vmin 1.6vw; font-size: 1.5vmin; color: var(--muted); border-top: 1px solid var(--line); }
+  .nw-item { display: block; padding: 1.4vmin 0; border-bottom: 1px solid var(--line); color: inherit; text-decoration: none; }
+  .nw-item:active { background: var(--panel); }
+  .nw-tags { font-size: 1.5vmin; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; margin-bottom: 0.4vmin; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .nw-title { font-size: 2.05vmin; line-height: 1.3; display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
+  .nw-meta { font-size: 1.5vmin; color: var(--muted); margin-top: 0.5vmin; }
+  .nw-note { font-size: 1.6vmin; color: var(--muted); padding: 1.2vmin 0; }
+  #vNews { display: none; }
+  @media (max-width: 1099px) {
+    #news { display: none; }
+    #vNews { display: inline-block; }
+    .seg #vWeek { border-radius: 0; }
+  }
+  @media (min-width: 1100px) { .seg #vWeek { border-radius: 0 1vmin 1vmin 0; } }
+  #view .nw-item { padding: 12px 0; }
+  #view .nw-tags { font-size: 11px; } #view .nw-title { font-size: 16px; } #view .nw-meta, #view .nw-note { font-size: 12px; }
+
   /* week view: day cards (all screen sizes) */
   .wm-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 12px; padding: 12px 0 4px; align-items: start; }
   .wm-day { margin-top: 0; background: var(--panel); border-radius: 12px; padding: 12px 12px 6px; }
@@ -254,7 +277,7 @@
     <div id="controls">
     <div id="bar">
       <div id="tabs"></div>
-      <div class="seg"><button id="vList">List</button><button id="vWeek">Week</button></div>
+      <div class="seg"><button id="vList">List</button><button id="vWeek">Week</button><button id="vNews">News</button></div>
       <div class="seg"><button id="btnSeries">Series</button></div>
     </div>
     <div id="subtabs"></div>
@@ -268,6 +291,11 @@
       <button id="btnSettings" title="Settings">⚙</button>
     </div>
   </section>
+  <aside id="news">
+    <div class="nhead"><b>News</b><span id="newsFilter"></span></div>
+    <div id="newsList"><div class="empty">Loading news…</div></div>
+    <div class="nfoot" id="newsStatus"></div>
+  </aside>
 </div>
 
 <div id="series" class="overlay">
@@ -694,6 +722,55 @@
     return out;
   }
 
+  // ---------- news ----------
+  var news = (load('raceframe.news.v1') || {}).items || [], newsGenerated = (load('raceframe.news.v1') || {}).generated || null, newsErr = false;
+  function newsUrl() { return (cfg.feedUrl || DEFAULTS.feedUrl).replace(/feed\.json.*$/, 'news.json'); }
+  function loadNews() {
+    getJSON(newsUrl() + '?t=' + Math.floor(Date.now() / 300e3)).then(function (j) {
+      news = j.items || []; newsGenerated = j.generated; newsErr = false;
+      save('raceframe.news.v1', { generated: j.generated, items: news });
+      renderNews();
+    }, function () { newsErr = true; renderNews(); });
+  }
+  function ago(ms) {
+    var m = Math.max(0, Math.round((Date.now() - ms) / 60000));
+    if (m < 60) return m + 'm ago';
+    var h = Math.round(m / 60); if (h < 24) return h + 'h ago';
+    return Math.round(h / 24) + 'd ago';
+  }
+  function newsMatches(it, tab) {
+    var tags = (it.tags || []).filter(function (t) { return !isHidden(t.series); });
+    if ((it.tags || []).length && !tags.length) return false;          // only about hidden series
+    if (tab === 'all') return true;
+    if (tab === 'fav') return tags.some(function (t) { return isFav(t.series); });
+    if (tab.indexOf('g:') === 0) { var g = tab.slice(2); return tags.some(function (t) { return t.groups.indexOf(g) >= 0; }); }
+    var p = tab.slice(2).split('|');
+    return tags.some(function (t) { return t.groups.indexOf(p[0]) >= 0 && t.disc === p[1]; });
+  }
+  function tabLabel(tab) {
+    if (tab === 'all') return 'All';
+    if (tab === 'fav') return '★ Favourites';
+    if (tab.indexOf('g:') === 0) return tab.slice(2);
+    return tab.slice(2).replace('|', ' · ');
+  }
+  function newsHtml(tab, limit) {
+    var list = news.filter(function (it) { return newsMatches(it, tab); }), note = '';
+    if (!list.length && news.length && tab !== 'all') { note = '<div class="nw-note">No recent news for ' + esc(tabLabel(tab)) + ' – showing everything.</div>'; list = news.filter(function (it) { return newsMatches(it, 'all'); }); }
+    if (!list.length) return newsErr ? '<div class="empty">Couldn’t load news.</div>' : '<div class="empty">No news yet.</div>';
+    return note + list.slice(0, limit || 60).map(function (it) {
+      var tags = (it.tags || []).slice(0, 3).map(function (t) { return '<span style="color:' + colorFor(t.series) + '">' + esc(t.series) + '</span>'; }).join(' · ');
+      return '<a class="nw-item" href="' + esc(it.url) + '" target="_blank" rel="noopener">' + (tags ? '<div class="nw-tags">' + tags + '</div>' : '') +
+        '<div class="nw-title">' + esc(it.title) + '</div><div class="nw-meta">' + esc(it.source) + ' · ' + ago(Date.parse(it.time)) + '</div></a>';
+    }).join('');
+  }
+  var currentTab = 'all';
+  function renderNews() {
+    $('newsFilter').textContent = tabLabel(currentTab);
+    $('newsList').innerHTML = newsHtml(currentTab);
+    $('newsStatus').textContent = newsGenerated ? 'Headlines updated ' + ago(Date.parse(newsGenerated)) + ' · tap to read' : '';
+    if (cfg.view === 'news' && window.innerWidth < 1100) renderView();
+  }
+
   // ---------- refresh ----------
   var refreshing = false;
   function refresh() {
@@ -808,6 +885,7 @@
     // fall back for display only, so a saved tab survives while data is still loading
     var tab = validTab(cfg.tab, c) ? cfg.tab : (tabGroup(cfg.tab) && c.g[tabGroup(cfg.tab)] ? 'g:' + tabGroup(cfg.tab) : 'all');
     var vis = applyTab(base, tab), grp = tabGroup(tab);
+    var tabChanged = currentTab !== tab; currentTab = tab;
 
     $('tabs').innerHTML = topTabs(base, c).map(function (t) {
       var on = t.id === tab || (grp && t.id === 'g:' + grp);
@@ -819,10 +897,13 @@
       })).join('') : '';
     $('vList').className = cfg.view === 'list' ? 'on' : '';
     $('vWeek').className = cfg.view === 'week' ? 'on' : '';
+    $('vNews').className = cfg.view === 'news' ? 'on' : '';
+    lastVis = vis;
 
     renderHero(vis, now, rules);
     renderLater(vis, now);
-    if (cfg.view === 'week') renderWeek(vis, now); else renderList(vis, now, rules);
+    renderView();
+    if (tabChanged) renderNews(); else $('newsFilter').textContent = tabLabel(tab);
 
     var upd = lastUpdated ? 'updated ' + fmtTime(lastUpdated) + (dateKeyOf(lastUpdated) !== dateKeyOf(now) ? ' ' + fmtDay(lastUpdated) : '') : 'not yet updated';
     $('status').innerHTML = (status.text ? status.text + ' &nbsp;·&nbsp; ' : '') + upd;
@@ -831,6 +912,13 @@
   function evId(e) { return e.series + '|' + e.title + '|' + (e.tbc ? e.dateKey : new Date(e.start).toISOString()); }
   function evById(id) { for (var i = 0; i < events.length; i++) if (evId(events[i]) === id) return events[i]; return null; }
   function evFinished(e, now) { return e.tbc ? (e.endKey || e.dateKey) < todayKeyCache : e.end <= now; }
+
+  var lastVis = [];
+  function renderView() {
+    var now = Date.now();
+    if (cfg.view === 'news' && window.innerWidth < 1100) { var v = $('view'); v.innerHTML = '<div style="padding-top:4px">' + newsHtml(currentTab) + '</div>'; return; }
+    if (cfg.view === 'week') renderWeek(lastVis, now); else renderList(lastVis, now, parseWatch());
+  }
 
   function heroBlock(e, label, labelClass, lines, rules) {
     return '<div class="bar" style="background:' + colorFor(e.series) + '"></div><div class="label' + (labelClass ? ' ' + labelClass : '') + '">' + label + '</div>' +
@@ -1148,14 +1236,16 @@
     if (window.innerWidth <= 700) window.scrollTo({ top: 0, behavior: 'smooth' });
   }
   $('view').addEventListener('click', pinFrom);
-  var wasPhone = window.innerWidth <= 700;
-  window.addEventListener('resize', function () { var ph = window.innerWidth <= 700; if (ph !== wasPhone) { wasPhone = ph; render(); } });
+  function sizeBucket() { var w = window.innerWidth; return w <= 700 ? 0 : w < 1100 ? 1 : 2; }
+  var lastBucket = sizeBucket();
+  window.addEventListener('resize', function () { var b = sizeBucket(); if (b !== lastBucket) { lastBucket = b; render(); renderNews(); } });
   $('later').addEventListener('click', pinFrom);
   $('hero').addEventListener('click', function (e) {
     if (e.target.id === 'btnUnpin') { cfg.pinned = ''; saveCfg(); render(); }
   });
   $('vList').onclick = function () { cfg.view = 'list'; saveCfg(); userTouched(); render(); };
   $('vWeek').onclick = function () { cfg.view = 'week'; saveCfg(); userTouched(); render(); };
+  $('vNews').onclick = function () { cfg.view = 'news'; saveCfg(); userTouched(); render(); };
   $('btnSeries').onclick = function () { renderSeries(); $('series').classList.add('open'); };
   $('sDone').onclick = function () { $('series').classList.remove('open'); render(); };
   $('sAll').onclick = function () { cfg.hidden = []; saveCfg(); renderSeries(); };
@@ -1183,6 +1273,9 @@
   setInterval(tickClock, 5000);
   setInterval(render, 30000);
   scheduleRefresh(); setupRotate(); requestWake(); refresh();
+  renderNews(); loadNews();
+  setInterval(loadNews, 15 * 60e3);
+  setInterval(function () { $('newsStatus').textContent = newsGenerated ? 'Headlines updated ' + ago(Date.parse(newsGenerated)) + ' · tap to read' : ''; }, 60e3);
 
   window.__raceframe = { parseIcs: parseIcs, zonedToUtc: zonedToUtc, refresh: refresh, cfg: function () { return cfg; } };
 })();
