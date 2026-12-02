@@ -957,13 +957,14 @@
           '<i class="dt" style="background:' + colorFor(e.series) + '"></i><div class="tx"><b style="color:' + colorFor(e.series) + '">' + esc(e.series) + (pin ? ' 📌' : '') + '</b>' + esc(e.title) + '</div></div>';
       }).join('');
       var n = timed.length + dated.length;
+      if (!n) continue;  // only show days that have something on
       html += '<div class="wm-day' + (key === todayKey ? ' today' : '') + '"><div class="wm-head"><b>' + esc(keyFmt(key, { day: 'numeric' })) + '</b>' +
         esc(key === todayKey ? 'Today' : i === 1 ? 'Tomorrow' : keyFmt(key, { weekday: 'long' })) +
         '<span class="cnt">' + (n ? n + (n === 1 ? ' event' : ' events') : '') + '</span></div>' +
         (timed.length ? '<div class="wm-strip">' + nights + segs + nowM + '</div>' + ticks : '') +
         (rows || '<div class="wm-empty">Nothing on</div>') + '</div>';
     }
-    $('view').innerHTML = '<div class="wm-grid">' + html + '</div>';
+    $('view').innerHTML = html ? '<div class="wm-grid">' + html + '</div>' : '<div class="empty">Nothing on in the next 7 days in this view.<br>Switch to List to see further ahead.</div>';
   }
 
   function renderWeek(vis, now) {
