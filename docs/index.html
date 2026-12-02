@@ -376,10 +376,76 @@
     .tab { font-size: 16px; }
     .dayhead { font-size: 13px; }
     .ev .t { font-size: 18px; }
-    #controls { background: rgba(7,9,12,0.96); }
+    #controls { background: #07090c; z-index: 20; box-shadow: 0 8px 16px -8px rgba(0,0,0,0.8); }
+    #controls .seg button:not(.on), #controls #btnSeries { background: #11151b; }
     #foot { background: #0c0f14; box-shadow: 0 -10px 24px rgba(0,0,0,0.6); }
   }
   @media (prefers-reduced-motion: reduce) { .badge, #hero .label.live { animation: none; } }
+
+  /* ===== feedback round: list cards, news mini pane, scrollable coming-up, phone news ===== */
+  #btnFull svg { display: block; width: 2vmin; height: 2vmin; min-width: 14px; min-height: 14px; }
+
+  #side { overflow: hidden; }
+  #later { flex: 1; min-height: 0; overflow-y: auto; margin-top: 2.5vmin; padding-right: 0.6vmin; scrollbar-width: thin; scrollbar-color: #2a313c transparent;
+    -webkit-mask-image: linear-gradient(180deg, #000 85%, transparent); mask-image: linear-gradient(180deg, #000 85%, transparent); padding-bottom: 3vmin; }
+  #later h4 { position: sticky; top: 0; background: #0b0e13; padding: 0.4vmin 0 1vmin; z-index: 1; }
+  #later::-webkit-scrollbar { width: 5px; } #later::-webkit-scrollbar-thumb { background: #2a313c; border-radius: 4px; }
+
+  #news { transition: width 0.25s ease, min-width 0.25s ease; position: relative; }
+  #news .nhead button { margin-left: 1.2vmin; border-radius: 99px; width: 3.6vmin; height: 3.6vmin; min-width: 28px; min-height: 28px; padding: 0; font-size: 2.4vmin;
+    line-height: 1; background: rgba(255,255,255,0.05); border-color: rgba(255,255,255,0.10); }
+  #news .nmini { display: none; }
+  #news.collapsed { width: 6vmin; min-width: 48px; cursor: pointer; }
+  #news.collapsed .nhead, #news.collapsed #newsList, #news.collapsed .nfoot { display: none; }
+  #news.collapsed .nmini { display: flex; flex-direction: column; align-items: center; height: 100%; padding-top: 2.4vmin; }
+  #news.collapsed:hover { background: rgba(255,255,255,0.03); }
+  .nm-label { writing-mode: vertical-rl; transform: rotate(180deg); font-family: var(--cond); font-weight: 700; letter-spacing: 0.3em; text-transform: uppercase;
+    font-size: 2.2vmin; color: var(--muted); }
+  .nm-new { margin-top: 1.6vmin; min-width: 2.8vmin; padding: 0.3vmin 0.6vmin; border-radius: 99px; background: var(--accent); color: #111; font-weight: 800;
+    font-size: 1.5vmin; text-align: center; box-shadow: 0 0 1.6vmin rgba(255,204,0,0.5); }
+
+  .lc-wrap { padding: 1.2vmin 0 2vmin; }
+  .lc-day { background: linear-gradient(170deg, #141922, #0e1218); border: 1px solid rgba(255,255,255,0.06); border-radius: 1.6vmin;
+    padding: 1.6vmin 1.8vmin 0.4vmin; margin-bottom: 1.4vmin; box-shadow: 0 14px 30px -18px rgba(0,0,0,0.8); }
+  .lc-day.today { box-shadow: inset 0 0 0 1px var(--accent), 0 0 30px -12px rgba(255,204,0,0.45); }
+  .lc-head { display: flex; align-items: baseline; font-family: var(--cond); font-weight: 700; text-transform: uppercase; letter-spacing: 0.14em;
+    color: var(--muted); font-size: 2.1vmin; margin-bottom: 0.6vmin; }
+  .lc-head b { font-size: 4.4vmin; color: var(--text); letter-spacing: 0; margin-right: 1.2vmin; font-weight: 600; line-height: 1; }
+  .lc-day.today .lc-head, .lc-day.today .lc-head b { color: var(--accent); }
+  .lc-head em { font-style: normal; margin-left: 0.8vmin; opacity: 0.6; }
+  .lc-head .cnt { margin-left: auto; font-family: "Inter", sans-serif; text-transform: none; letter-spacing: 0; font-weight: 500; font-size: 1.6vmin; }
+  .lc-day .wm-strip { margin-top: 1.2vmin; }
+  .lc-day .ev { border-bottom: 0; border-top: 1px solid var(--line); border-radius: 0; padding: 1.4vmin 0.4vmin; margin: 0 -0.4vmin; }
+  .lc-day .ev.first { border-top-color: transparent; }
+  .lc-day .ev .chip { border-radius: 99px; }
+  .ev .s { display: flex; align-items: center; flex-wrap: wrap; text-transform: none; letter-spacing: 0; }
+  .ev .s .pill { display: inline-block; padding: 0.25vmin 1vmin; border-radius: 99px; background: var(--sct); color: var(--sc);
+    font-family: var(--cond); font-weight: 700; font-size: 1.8vmin; letter-spacing: 0.08em; text-transform: uppercase; }
+  .ev .s .disc { margin-left: 0.9vmin; color: var(--muted); font-size: 1.6vmin; font-weight: 500; letter-spacing: 0.06em; text-transform: uppercase; }
+  .ev .n { font-family: var(--cond); font-weight: 600; font-size: 3vmin; letter-spacing: 0.01em; margin-top: 0.5vmin; }
+  .ev .m { display: flex; flex-wrap: wrap; align-items: center; gap: 0.6vmin 1vmin; white-space: normal; margin-top: 0.5vmin; }
+  .ev .m .wp { display: inline-block; padding: 0.2vmin 1vmin; border-radius: 99px; background: rgba(255,255,255,0.06); color: #cdd4de; font-weight: 500; }
+
+  @media (max-width: 700px) {
+    .lc-wrap { padding: 10px 0 0; }
+    .lc-day { border-radius: 12px; padding: 12px 12px 2px; margin-bottom: 12px; }
+    .lc-head { font-size: 12px; }
+    .lc-head b { font-size: 28px; margin-right: 8px; }
+    .lc-head .cnt { font-size: 11px; }
+    .lc-day .ev { padding: 10px 0; margin: 0; }
+    .ev .s .pill { font-size: 11px; padding: 2px 8px; }
+    .ev .s .disc { font-size: 10px; margin-left: 6px; }
+    .ev .n { font-size: 19px; }
+    .ev .m { font-size: 12px; gap: 4px 8px; }
+    .ev .m .wp { padding: 2px 8px; }
+    #view .nw-item { background: linear-gradient(170deg, #141922, #0e1218); border: 1px solid rgba(255,255,255,0.06); border-radius: 12px;
+      padding: 12px 14px 12px 20px; margin-top: 10px; }
+    #view .nw-item::before { left: 9px; top: 14px; bottom: 14px; width: 3px; }
+    #view .nw-title { font-size: 16px; line-height: 1.35; }
+    #view .nw-tags { margin-bottom: 4px; }
+    #view .nw-meta { margin-top: 6px; }
+    #btnFull svg { width: 16px; height: 16px; }
+  }
 </style>
 </head>
 <body>
@@ -404,12 +470,13 @@
     <div id="foot">
       <div class="src" id="status">Starting…</div>
       <button id="btnRefresh" title="Refresh now">↻</button>
-      <button id="btnFull" title="Full screen">⛶</button>
+      <button id="btnFull" title="Full screen"></button>
       <button id="btnSettings" title="Settings">⚙</button>
     </div>
   </section>
   <aside id="news">
-    <div class="nhead"><b>News</b><span id="newsFilter"></span></div>
+    <div class="nhead"><b>News</b><span id="newsFilter"></span><button id="newsToggle" title="Minimise news">›</button></div>
+    <div class="nmini" id="newsMini"><span class="nm-label">News</span><span class="nm-new" id="newsNew"></span></div>
     <div id="newsList"><div class="empty">Loading news…</div></div>
     <div class="nfoot" id="newsStatus"></div>
   </aside>
@@ -493,7 +560,7 @@
   var DEFAULTS = {
     tz: '', daysAhead: 45, refreshMins: 60, showPractice: false, rotateSecs: 0,
     dimEnabled: true, dimStart: 23, dimEnd: 6,
-    view: 'list', tab: 'all', hidden: [], favs: [], pinned: '',
+    view: 'list', tab: 'all', hidden: [], favs: [], pinned: '', newsCollapsed: false, newsSeen: 0,
     feedUrl: 'https://liampwylie-wq.github.io/race-frame/feed.json', useDirect: false,
     useF1: true, tsdbKey: '123',
     leagues: ['4407  MotoGP', '4489  Supercars', '4373  IndyCar', '4393  NASCAR Cup', '4371  Formula E',
@@ -882,7 +949,15 @@
     }).join('');
   }
   var currentTab = 'all';
+  function applyNewsCollapsed() {
+    $('news').classList.toggle('collapsed', !!cfg.newsCollapsed);
+    var fresh = news.filter(function (it) { return Date.parse(it.time) > (cfg.newsSeen || 0) && newsMatches(it, currentTab); }).length;
+    $('newsNew').textContent = fresh ? (fresh > 99 ? '99+' : fresh) : '';
+    $('newsNew').style.display = fresh ? '' : 'none';
+  }
   function renderNews() {
+    if (!cfg.newsCollapsed) cfg.newsSeen = Date.now();
+    applyNewsCollapsed();
     $('newsFilter').textContent = tabLabel(currentTab);
     $('newsList').innerHTML = newsHtml(currentTab);
     $('newsStatus').textContent = newsGenerated ? 'Headlines updated ' + ago(Date.parse(newsGenerated)) + ' · tap to read' : '';
@@ -1113,7 +1188,7 @@
     var heroShown = vis.filter(function (e) { return !e.tbc && e.end > now; })[0];
     var rest = vis.filter(function (e) { return e !== heroShown && (e.tbc ? e.dateKey > todayKeyCache : e.start > now); });
     var favs = rest.filter(function (e) { return isFav(e.series); }), others = rest.filter(function (e) { return !isFav(e.series); });
-    var pick = favs.slice(0, 3).concat(others).slice(0, 7);
+    var pick = favs.slice(0, 3).concat(others).slice(0, 40);
     pick.sort(function (a, b) { var ka = sortKey(a), kb = sortKey(b); return ka !== kb ? (ka < kb ? -1 : 1) : (a.tbc ? 1 : 0) - (b.tbc ? 1 : 0) || a.start - b.start; });
     if (!pick.length) { $('later').innerHTML = ''; return; }
     $('later').innerHTML = '<h4>Coming up</h4>' + pick.map(function (e) {
@@ -1123,37 +1198,56 @@
     }).join('');
   }
 
+  function stripHtml(timed, key, now) {
+    if (!timed.length) return '';
+    var a = +cfg.dimStart, b = +cfg.dimEnd, nights = '';
+    if (a !== b) nights = a < b ? '<i class="nt" style="left:' + (a / 24 * 100) + '%;width:' + ((b - a) / 24 * 100) + '%"></i>'
+      : '<i class="nt" style="left:0;width:' + (b / 24 * 100) + '%"></i><i class="nt" style="left:' + (a / 24 * 100) + '%;right:0"></i>';
+    var segs = timed.map(function (e) {
+      var top = minuteOfDay(e.start), dur = Math.max(30, Math.min(1440 - top, (e.end - e.start) / 60000));
+      return '<i class="sg" style="left:' + (top / 1440 * 100) + '%;width:' + (dur / 1440 * 100) + '%;background:' + colorFor(e.series) + '"></i>';
+    }).join('');
+    var nowM = key === todayKeyCache ? '<i class="nw" style="left:' + (minuteOfDay(now) / 1440 * 100) + '%"></i>' : '';
+    return '<div class="wm-strip">' + nights + segs + nowM + '</div>' +
+      '<div class="wm-ticks"><span style="left:0">12a</span><span style="left:25%">6a</span><span style="left:50%">12p</span><span style="left:75%">6p</span><span style="left:100%">12a</span></div>';
+  }
+
   function renderList(vis, now, rules) {
-    var todayKey = todayKeyCache, html = '', curKey = null;
+    var todayKey = todayKeyCache, days = [], byKey = {};
     vis.forEach(function (e) {
       var key = sortKey(e);
-      if (key !== curKey) {
-        if (curKey) html += '</div>';
-        html += '<div class="day"><div class="dayhead' + (key === todayKey ? ' today' : '') + '">' + esc(dayLabel(key)) + '</div>';
-        curKey = key;
-      }
-      var live = !e.tbc && e.start <= now && e.end > now, fav = isFav(e.series), c = catOf(e), t;
-      if (e.tbc) {
-        if (ongoingDated(e)) t = '<span class="onnow">On now</span><small style="color:var(--muted)">until ' + keyFmt(e.endKey, { weekday: 'short' }) + '</small>';
-        else if (e.endKey && e.endKey > e.dateKey) t = '<span class="rng">' + rangeLabel(e) + '</span><small style="color:var(--muted)">times TBC</small>';
-        else t = '<span class="rng">TBC</span>';
-      } else {
-        t = fmtTime(e.start) + (isNightHour(partsOf(e.start).h) ? '<span class="moon" title="Night hours">☾</span>' : '');
-        if (!live && e.start - now < 6 * 3600e3) t += '<small>in ' + short(e.start - now) + '</small>';
-        if (live) t += '<small style="color:var(--live)">ends ~' + fmtTime(e.end) + '</small>';
-      }
-      var pinned = cfg.pinned && evId(e) === cfg.pinned;
-      html += '<div class="ev' + (live ? ' live' : '') + (e.practice ? ' practice' : '') + (fav ? ' isfav' : '') + (pinned ? ' pinned' : '') + '" style="' + scVars(e.series) + '" data-id="' + esc(evId(e)) + '">' +
-        '<div class="t">' + t + '</div><div class="chip" style="background:' + colorFor(e.series) + '"></div>' +
-        '<div class="body"><div class="s" style="color:' + colorFor(e.series) + '">' + esc(e.series) + (fav ? '<span class="fav">★</span>' : '') + (pinned ? '<span class="pin">📌</span>' : '') +
-        '<span style="color:var(--muted);font-weight:500;letter-spacing:0.04em"> · ' + esc(c.disc) + '</span>' +
-        (live ? '<span class="badge">LIVE</span>' : '') + '</div>' +
-        '<div class="n">' + esc(e.title) + '</div>' +
-        '<div class="m">' + (e.location ? esc(e.location) + ' &nbsp;·&nbsp; ' : '') + '<b>' + esc(watchFor(e, rules)) + '</b></div></div></div>';
+      if (!byKey[key]) { byKey[key] = []; days.push(key); }
+      byKey[key].push(e);
     });
-    if (curKey) html += '</div>';
+    var html = days.map(function (key) {
+      var list = byKey[key];
+      var timed = list.filter(function (e) { return !e.tbc && dateKeyOf(e.start) === key; });
+      var lbl = key === todayKey ? 'Today' : key === addDaysKey(todayKey, 1) ? 'Tomorrow' : keyFmt(key, { weekday: 'long' });
+      var rows = list.map(function (e, ri) {
+        var live = !e.tbc && e.start <= now && e.end > now, fav = isFav(e.series), c = catOf(e), t;
+        if (e.tbc) {
+          if (ongoingDated(e)) t = '<span class="onnow">On now</span><small style="color:var(--muted)">until ' + keyFmt(e.endKey, { weekday: 'short' }) + '</small>';
+          else if (e.endKey && e.endKey > e.dateKey) t = '<span class="rng">' + rangeLabel(e) + '</span><small style="color:var(--muted)">times TBC</small>';
+          else t = '<span class="rng">TBC</span>';
+        } else {
+          t = fmtTime(e.start) + (isNightHour(partsOf(e.start).h) ? '<span class="moon" title="Night hours">☾</span>' : '');
+          if (!live && e.start - now < 6 * 3600e3) t += '<small>in ' + short(e.start - now) + '</small>';
+          if (live) t += '<small style="color:var(--live)">ends ~' + fmtTime(e.end) + '</small>';
+        }
+        var pinned = cfg.pinned && evId(e) === cfg.pinned, watch = watchFor(e, rules);
+        return '<div class="ev' + (ri === 0 ? ' first' : '') + (live ? ' live' : '') + (e.practice ? ' practice' : '') + (fav ? ' isfav' : '') + (pinned ? ' pinned' : '') + '" style="' + scVars(e.series) + '" data-id="' + esc(evId(e)) + '">' +
+          '<div class="t">' + t + '</div><div class="chip"></div>' +
+          '<div class="body"><div class="s"><span class="pill">' + esc(e.series) + '</span><span class="disc">' + esc(c.disc) + '</span>' +
+          (fav ? '<span class="fav">★</span>' : '') + (pinned ? '<span class="pin">📌</span>' : '') + (live ? '<span class="badge">LIVE</span>' : '') + '</div>' +
+          '<div class="n">' + esc(e.title) + '</div>' +
+          '<div class="m">' + (e.location ? '<span class="loc">' + esc(e.location) + '</span>' : '') + (watch ? '<span class="wp">📺 ' + esc(watch) + '</span>' : '') + '</div></div></div>';
+      }).join('');
+      return '<div class="lc-day' + (key === todayKey ? ' today' : '') + '"><div class="lc-head"><b>' + esc(keyFmt(key, { day: 'numeric' })) + '</b>' + esc(lbl) +
+        '<em>' + esc(keyFmt(key, { month: 'short' })) + '</em><span class="cnt">' + list.length + (list.length === 1 ? ' event' : ' events') + '</span></div>' +
+        stripHtml(timed, key, now) + rows + '</div>';
+    }).join('');
     if (!vis.length) html = '<div class="empty">Nothing in this view for the next ' + cfg.daysAhead + ' days.<br>Try another tab, or tap <b>Series</b> to show more.</div>';
-    var v = $('view'), scroll = v.scrollTop; v.innerHTML = html; v.scrollTop = scroll;
+    var v = $('view'), scroll = v.scrollTop; v.innerHTML = '<div class="lc-wrap">' + html + '</div>'; v.scrollTop = scroll;
   }
 
   function renderWeekPhone(vis, now) {
@@ -1344,11 +1438,21 @@
   // ---------- screen ----------
   function requestWake() { if ('wakeLock' in navigator) navigator.wakeLock.request('screen').then(function () {}, function () {}); }
   document.addEventListener('visibilitychange', function () { if (document.visibilityState === 'visible') { requestWake(); tickClock(); render(); } });
+  var ICON_FULL = '<svg width="1em" height="1em" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg>';
+  var ICON_EXIT = '<svg width="1em" height="1em" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 4v5H4M15 4v5h5M9 20v-5H4M15 20v-5h5"/></svg>';
+  function isFull() { return !!(document.fullscreenElement || document.webkitFullscreenElement); }
+  function updateFullBtn() { var b = $('btnFull'); b.innerHTML = isFull() ? ICON_EXIT : ICON_FULL; b.title = isFull() ? 'Exit full screen' : 'Full screen'; }
   function goFull() {
-    var el = document.documentElement, f = el.requestFullscreen || el.webkitRequestFullscreen;
-    if (f) { try { var r = f.call(el); if (r && r.catch) r.catch(function () {}); } catch (e) {} }
-    requestWake();
+    var d = document, el = d.documentElement;
+    try {
+      if (isFull()) { var x = d.exitFullscreen || d.webkitExitFullscreen; if (x) { var r1 = x.call(d); if (r1 && r1.catch) r1.catch(function () {}); } }
+      else { var f = el.requestFullscreen || el.webkitRequestFullscreen; if (f) { var r2 = f.call(el); if (r2 && r2.catch) r2.catch(function () {}); } requestWake(); }
+    } catch (e) {}
   }
+  document.addEventListener('fullscreenchange', updateFullBtn);
+  document.addEventListener('webkitfullscreenchange', updateFullBtn);
+  updateFullBtn();
+
 
   var refreshTimer = null;
   function scheduleRefresh() {
@@ -1374,6 +1478,8 @@
     if (window.innerWidth <= 700) window.scrollTo({ top: 0, behavior: 'smooth' });
   }
   $('view').addEventListener('click', pinFrom);
+  $('newsToggle').onclick = function (e) { e.stopPropagation(); cfg.newsCollapsed = true; saveCfg(); applyNewsCollapsed(); };
+  $('newsMini').onclick = function () { cfg.newsCollapsed = false; cfg.newsSeen = Date.now(); saveCfg(); renderNews(); };
   function sizeBucket() { var w = window.innerWidth; return w <= 700 ? 0 : w < 1100 ? 1 : 2; }
   var lastBucket = sizeBucket();
   window.addEventListener('resize', function () { var b = sizeBucket(); if (b !== lastBucket) { lastBucket = b; render(); renderNews(); } });
