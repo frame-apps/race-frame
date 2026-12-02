@@ -381,10 +381,11 @@ def title_matches(query, title):
 def wiki_find(query, year_tokens):
     j = get("https://en.wikipedia.org/w/api.php?" + urllib.parse.urlencode(
         {"action": "query", "list": "search", "srsearch": query, "srlimit": 8, "format": "json", "formatversion": 2}))
-    for hit in j.get("query", {}).get("search", []):
-        t = hit["title"]
+    titles = [hit["title"] for hit in j.get("query", {}).get("search", [])]
+    for t in titles:
         if any(t.startswith(y) for y in year_tokens) and "(" not in t and title_matches(query, t):
             return t
+    log(f"  wiki search '{query}': no match in {titles[:5]}")
     return None
 
 
@@ -514,6 +515,8 @@ def main():
     for r in report:
         if r["status"] != "ok":
             log(f"  {r['status']:5} {r['series']}  {r['error'] or ''}")
+    with open(os.path.join(ROOT, "docs", "build-log.txt"), "w", encoding="utf-8") as f:
+        f.write("\n".join(LOG) + "\n")
 
 
 if __name__ == "__main__":
