@@ -446,6 +446,110 @@
     #view .nw-meta { margin-top: 6px; }
     #btnFull svg { width: 16px; height: 16px; }
   }
+
+  /* ===== Events view ===== */
+  .ev-wrap { padding: 0.6vmin 0 2vmin; }
+  .ev-month { font-family: var(--cond); font-weight: 700; font-size: 3.4vmin; letter-spacing: 0.06em; text-transform: uppercase; margin: 2.6vmin 0 1.2vmin;
+    display: flex; align-items: baseline; }
+  .ev-month em { font-style: normal; color: var(--muted); font-weight: 500; font-size: 2vmin; margin-left: 1vmin; letter-spacing: 0.1em; }
+  .ev-month::after { content: ""; flex: 1; height: 1px; background: linear-gradient(90deg, var(--line), transparent); margin-left: 1.6vmin; align-self: center; }
+  .er, .ec { position: relative; background: linear-gradient(170deg, #141922, #0e1218); border: 1px solid rgba(255,255,255,0.06); border-radius: 1.4vmin;
+    margin-bottom: 1.1vmin; overflow: hidden; cursor: pointer; }
+  .er::before, .ec::before { content: ""; position: absolute; left: 0; top: 0; bottom: 0; width: 0.5vmin; background: var(--sc); box-shadow: 0 0 1.6vmin var(--scg); }
+  .er { display: flex; align-items: stretch; padding: 1.3vmin 1.6vmin 1.3vmin 2vmin; }
+  .er.practice { opacity: 0.6; }
+  .er.pinned, .ec.pinned { box-shadow: inset 0 0 0 1px var(--sc); background: linear-gradient(100deg, var(--sct), #0e1218 60%); }
+  .er-d { width: 9vmin; flex: none; display: flex; flex-direction: column; justify-content: center; align-items: flex-start; }
+  .er-d b { font-family: var(--cond); font-weight: 600; font-size: 3.6vmin; line-height: 1; white-space: nowrap; }
+  .er-d span { font-family: var(--cond); text-transform: uppercase; letter-spacing: 0.12em; font-size: 1.6vmin; color: var(--muted); margin-top: 0.3vmin; }
+  .er-d.on b, .er-d.on span { color: var(--ok); }
+  .er-b { flex: 1; min-width: 0; }
+  .er-top { display: flex; align-items: center; flex-wrap: wrap; }
+  .er-top .pill { display: inline-block; padding: 0.25vmin 1vmin; border-radius: 99px; background: var(--sct); color: var(--sc);
+    font-family: var(--cond); font-weight: 700; font-size: 1.8vmin; letter-spacing: 0.08em; text-transform: uppercase; }
+  .er-top .disc { margin-left: 0.9vmin; color: var(--muted); font-size: 1.5vmin; font-weight: 500; letter-spacing: 0.06em; text-transform: uppercase; }
+  .er-top .fav, .er-top .pin { margin-left: 0.8vmin; color: var(--accent); font-size: 1.7vmin; }
+  .er-t { font-family: var(--cond); font-weight: 600; font-size: 2.8vmin; margin-top: 0.4vmin; line-height: 1.1; }
+  .er-t.big { font-size: 3.6vmin; font-weight: 700; }
+  .er-m { display: flex; flex-wrap: wrap; gap: 0.5vmin 1.4vmin; margin-top: 0.6vmin; font-size: 1.75vmin; color: var(--muted); align-items: center; }
+  .er-m .wp { padding: 0.2vmin 1vmin; border-radius: 99px; background: rgba(255,255,255,0.06); color: #cdd4de; }
+  .lv { display: inline-block; font-size: 1.4vmin; font-weight: 800; letter-spacing: 0.1em; padding: 0.15vmin 0.7vmin; border-radius: 0.5vmin; background: var(--live); color: #fff;
+    animation: pulse 1.6s ease-in-out infinite; }
+  .ec-cd { color: var(--accent); font-weight: 600; }
+  .ec-h { display: flex; align-items: stretch; padding: 1.6vmin 1.6vmin 1.2vmin 2vmin; }
+  .ec-s { border-top: 1px solid var(--line); padding: 0.4vmin 1.6vmin 0.8vmin 2vmin; display: grid; grid-template-columns: repeat(auto-fill, minmax(26vmin, 1fr)); column-gap: 2vmin; }
+  .es { display: flex; align-items: baseline; padding: 0.7vmin 0; border-bottom: 1px dashed rgba(255,255,255,0.05); font-size: 1.8vmin; cursor: pointer; }
+  .es-d { width: 4.6vmin; flex: none; font-family: var(--cond); text-transform: uppercase; letter-spacing: 0.08em; color: var(--muted); font-weight: 600; }
+  .es-t { width: 9vmin; flex: none; font-family: var(--cond); font-weight: 600; font-size: 2.1vmin; font-variant-numeric: tabular-nums; }
+  .es-t .moon { font-style: normal; color: #8fa3e8; font-size: 1.4vmin; margin-left: 0.4vmin; }
+  .es-n { flex: 1; min-width: 0; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .es-n .cls { font-family: var(--cond); font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; font-size: 1.5vmin; color: var(--muted); margin-right: 0.8vmin; }
+  .es.practice { opacity: 0.55; }
+  .es.main .es-n { color: var(--sc); font-weight: 700; }
+  .es.live .es-t { color: var(--live); }
+  .es.pinned { background: linear-gradient(90deg, var(--sct), transparent); }
+
+  /* ===== This week view ===== */
+  .tw-span { display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)); gap: 0.6vmin 0.4vmin; margin: 1.4vmin 0 0.4vmin; padding: 1.2vmin;
+    background: linear-gradient(170deg, #141922, #0e1218); border: 1px solid rgba(255,255,255,0.06); border-radius: 1.4vmin; }
+  .tw-days { display: contents; }
+  .tw-days span { text-align: center; font-family: var(--cond); text-transform: uppercase; letter-spacing: 0.1em; font-size: 1.5vmin; color: var(--muted); }
+  .tw-days span b { display: block; font-size: 2.6vmin; color: var(--text); letter-spacing: 0; font-weight: 600; }
+  .tw-days span.today, .tw-days span.today b { color: var(--accent); }
+  .tw-bar { height: 3.2vmin; min-height: 22px; border-radius: 99px; background: linear-gradient(90deg, var(--scg), var(--sct)); border: 1px solid var(--sc);
+    color: var(--text); font-family: var(--cond); font-weight: 700; font-size: 1.7vmin; letter-spacing: 0.04em; text-transform: uppercase; display: flex; align-items: center;
+    padding: 0 1.2vmin; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; cursor: pointer; }
+  .tw-bar span { font-weight: 500; text-transform: none; letter-spacing: 0; margin-left: 0.6vmin; color: #cdd4de; font-family: "Inter", sans-serif; font-size: 1.5vmin; }
+  .tw-bar.cont-l { border-top-left-radius: 0; border-bottom-left-radius: 0; border-left-style: dashed; }
+  .tw-bar.cont-r { border-top-right-radius: 0; border-bottom-right-radius: 0; border-right-style: dashed; }
+  .tw-bar.pinned { box-shadow: 0 0 0 2px var(--accent); }
+  .tw-day .wm-head .clash { margin-left: 1.2vmin; color: #ff9f43; font-family: "Inter", sans-serif; letter-spacing: 0; text-transform: none; font-size: 12px; font-weight: 600; }
+  .tl { position: relative; border-radius: 6px; background: rgba(255,255,255,0.04); margin: 10px 0 4px; overflow: hidden; }
+  .tl .nt { position: absolute; top: 0; bottom: 0; background: rgba(90,110,180,0.18); }
+  .tl .nw { position: absolute; top: 0; bottom: 0; width: 2px; background: var(--live); box-shadow: 0 0 8px var(--live); z-index: 2; }
+  .tl-b { position: absolute; height: 18px; border-radius: 4px; background: var(--sc); color: #07090c; font-style: normal; font-family: var(--cond); font-weight: 700;
+    font-size: 11px; letter-spacing: 0.04em; line-height: 18px; padding: 0 4px; white-space: nowrap; overflow: hidden; text-overflow: clip; min-width: 6px;
+    box-shadow: 0 0 10px var(--scg); cursor: pointer; text-transform: uppercase; }
+  .tl-b.practice { opacity: 0.55; }
+  .tl-b.live { box-shadow: 0 0 0 2px var(--live), 0 0 12px var(--live); }
+  .tl-b.pinned { box-shadow: 0 0 0 2px var(--accent); }
+  .tw-r { display: flex; align-items: center; padding: 6px 0; border-top: 1px solid var(--line); font-size: 13px; cursor: pointer; }
+  .tw-r .tm { width: 62px; flex: none; font-family: var(--cond); font-weight: 600; font-size: 15px; font-variant-numeric: tabular-nums; }
+  .tw-r .tm.muted { color: var(--muted); }
+  .tw-r .dt { width: 7px; height: 7px; border-radius: 50%; flex: none; margin-right: 8px; background: var(--sc); box-shadow: 0 0 6px var(--scg); }
+  .tw-r .tx { flex: 1; min-width: 0; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .tw-r .tx b { font-family: var(--cond); color: var(--sc); letter-spacing: 0.05em; text-transform: uppercase; margin-right: 2px; }
+  .tw-r .lv { margin-left: 6px; font-size: 9px; }
+  .tw-r.practice { opacity: 0.55; }
+  .tw-r.live .tm { color: var(--live); }
+  .tw-r.pinned { background: linear-gradient(90deg, var(--sct), transparent); }
+
+  @media (max-width: 700px) {
+    .ev-month { font-size: 20px; margin: 18px 0 8px; } .ev-month em { font-size: 12px; }
+    .er, .ec { border-radius: 12px; margin-bottom: 8px; } .er::before, .ec::before { width: 3px; }
+    .er { padding: 10px 12px 10px 14px; } .ec-h { padding: 12px 12px 8px 14px; } .ec-s { padding: 2px 12px 6px 14px; grid-template-columns: 1fr; }
+    .er-d { width: 56px; } .er-d b { font-size: 20px; } .er-d span { font-size: 10px; }
+    .er-top .pill { font-size: 11px; padding: 2px 8px; } .er-top .disc { font-size: 10px; margin-left: 6px; } .er-top .fav, .er-top .pin { font-size: 12px; }
+    .er-t { font-size: 17px; } .er-t.big { font-size: 21px; }
+    .er-m { font-size: 12px; gap: 4px 10px; } .er-m .wp { padding: 2px 8px; }
+    .lv { font-size: 9px; padding: 1px 5px; }
+    .es { font-size: 13px; padding: 6px 0; } .es-d { width: 36px; } .es-t { width: 66px; font-size: 15px; } .es-n .cls { font-size: 10px; } .es-t .moon { font-size: 10px; }
+    .tw-span { padding: 8px; border-radius: 12px; margin-top: 10px; gap: 6px 3px; }
+    .tw-days span { font-size: 10px; } .tw-days span b { font-size: 16px; }
+    .tw-bar { font-size: 11px; padding: 0 8px; } .tw-bar span { font-size: 10px; }
+  }
+
+  /* fit fixes */
+  .tl-b em { font-style: normal; font-family: "Inter", sans-serif; font-weight: 600; text-transform: none; letter-spacing: 0; opacity: 0.75; font-size: 10px; }
+  .tl-ticks span:first-child { transform: none; } .tl-ticks span:last-child { transform: translateX(-100%); }
+  .tw-r .tm { width: 74px; }
+  .es-d { width: 5.6vmin; } .es-t { width: 11.5vmin; white-space: nowrap; }
+  .er-d { width: 11vmin; padding-right: 1vmin; }
+  @media (max-width: 700px) {
+    .tw-r .tm { width: 76px; }
+    .es-d { width: 40px; } .es-t { width: 88px; }
+    .er-d { width: 70px; padding-right: 8px; } .er-d b { font-size: 19px; }
+  }
 </style>
 </head>
 <body>
@@ -460,7 +564,7 @@
     <div id="controls">
     <div id="bar">
       <div id="tabs"></div>
-      <div class="seg"><button id="vList">List</button><button id="vWeek">This week</button><button id="vNews">News</button></div>
+      <div class="seg"><button id="vList">Events</button><button id="vWeek">This week</button><button id="vNews">News</button></div>
       <div class="seg"><button id="btnSeries">Series</button></div>
     </div>
     <div id="subtabs"></div>
@@ -1198,92 +1302,174 @@
     }).join('');
   }
 
-  function stripHtml(timed, key, now) {
-    if (!timed.length) return '';
-    var a = +cfg.dimStart, b = +cfg.dimEnd, nights = '';
-    if (a !== b) nights = a < b ? '<i class="nt" style="left:' + (a / 24 * 100) + '%;width:' + ((b - a) / 24 * 100) + '%"></i>'
+  // ---------- shared helpers for Events / This week ----------
+  var SHORT = { 'Formula 1': 'F1', 'Formula 2': 'F2', 'Formula 3': 'F3', 'Formula E': 'FE', 'AMA Supercross': 'SX', 'World Supercross': 'WSX',
+    'Australian Supercross': 'AUS-X', 'AMA Pro Motocross': 'Pro MX', 'NASCAR Cup': 'NASCAR', 'GT World Challenge Europe': 'GTWC', 'British Superbikes': 'BSB',
+    'World Rally-Raid': 'W2RC', 'SMX World Championship': 'SMX', 'Isle of Man TT': 'IOM TT', 'North West 200': 'NW200', 'American Flat Track': 'AFT' };
+  function shortName(s) { return SHORT[s] || s; }
+  function familyOf(series) { return /^(moto2|moto3)$/i.test(series) || /bagger/i.test(series) ? 'MotoGP' : series; }
+  function roundOf(e) { if (e.tbc) return e.title; var i = e.title.indexOf(' – '); return i > 0 ? e.title.slice(0, i) : e.title; }
+  function sessionOf(e) { var i = e.title.indexOf(' – '); return (!e.tbc && i > 0) ? e.title.slice(i + 3) : e.title; }
+  function dayOf(e) { return e.tbc ? e.dateKey : dateKeyOf(e.start); }
+  function endDayOf(e) { return e.tbc ? (e.endKey || e.dateKey) : dateKeyOf(e.end - 1); }
+  function nightsHtml() {
+    var a = +cfg.dimStart, b = +cfg.dimEnd;
+    if (a === b) return '';
+    return a < b ? '<i class="nt" style="left:' + (a / 24 * 100) + '%;width:' + ((b - a) / 24 * 100) + '%"></i>'
       : '<i class="nt" style="left:0;width:' + (b / 24 * 100) + '%"></i><i class="nt" style="left:' + (a / 24 * 100) + '%;right:0"></i>';
-    var segs = timed.map(function (e) {
-      var top = minuteOfDay(e.start), dur = Math.max(30, Math.min(1440 - top, (e.end - e.start) / 60000));
-      return '<i class="sg" style="left:' + (top / 1440 * 100) + '%;width:' + (dur / 1440 * 100) + '%;background:' + colorFor(e.series) + '"></i>';
-    }).join('');
-    var nowM = key === todayKeyCache ? '<i class="nw" style="left:' + (minuteOfDay(now) / 1440 * 100) + '%"></i>' : '';
-    return '<div class="wm-strip">' + nights + segs + nowM + '</div>' +
-      '<div class="wm-ticks"><span style="left:0">12a</span><span style="left:25%">6a</span><span style="left:50%">12p</span><span style="left:75%">6p</span><span style="left:100%">12a</span></div>';
+  }
+  var TICKS = '<div class="wm-ticks"><span style="left:0">12a</span><span style="left:25%">6a</span><span style="left:50%">12p</span><span style="left:75%">6p</span><span style="left:100%">12a</span></div>';
+
+  // ---------- Events: one card per race weekend, grouped by month ----------
+  function renderList(vis, now, rules) {
+    var groups = [], open = {};
+    vis.forEach(function (e) {
+      var fam = familyOf(e.series), rk = fam + '|' + roundOf(e), d = dayOf(e), g = open[rk];
+      if (!g || daysBetween(g.last, d) > 5) { g = open[rk] = { fam: fam, round: roundOf(e), items: [], first: d, last: d }; groups.push(g); }
+      g.items.push(e);
+      if (d < g.first) g.first = d;
+      var ed = endDayOf(e); if (ed > g.last) g.last = ed;
+    });
+    groups.forEach(function (g) { g.sort = g.items.map(sortKey).sort()[0]; });
+    groups.sort(function (a, b) { return a.sort < b.sort ? -1 : a.sort > b.sort ? 1 : 0; });
+
+    var html = '', month = null;
+    groups.forEach(function (g) {
+      var m = g.sort.slice(0, 7);
+      if (m !== month) {
+        month = m;
+        html += '<div class="ev-month">' + esc(keyFmt(m + '-15', { month: 'long' })) + '<em>' + m.slice(0, 4) + '</em></div>';
+      }
+      html += (g.items.length === 1) ? eventRow(g.items[0], now, rules) : eventCard(g, now, rules);
+    });
+    if (!vis.length) html = '<div class="empty">Nothing in this view for the next ' + cfg.daysAhead + ' days.<br>Try another tab, or tap <b>Series</b> to show more.</div>';
+    var v = $('view'), scroll = v.scrollTop; v.innerHTML = '<div class="ev-wrap">' + html + '</div>'; v.scrollTop = scroll;
   }
 
-  function renderList(vis, now, rules) {
-    var todayKey = todayKeyCache, days = [], byKey = {};
-    vis.forEach(function (e) {
-      var key = sortKey(e);
-      if (!byKey[key]) { byKey[key] = []; days.push(key); }
-      byKey[key].push(e);
-    });
-    var html = days.map(function (key) {
-      var list = byKey[key];
-      var timed = list.filter(function (e) { return !e.tbc && dateKeyOf(e.start) === key; });
-      var lbl = key === todayKey ? 'Today' : key === addDaysKey(todayKey, 1) ? 'Tomorrow' : keyFmt(key, { weekday: 'long' });
-      var rows = list.map(function (e, ri) {
-        var live = !e.tbc && e.start <= now && e.end > now, fav = isFav(e.series), c = catOf(e), t;
-        if (e.tbc) {
-          if (ongoingDated(e)) t = '<span class="onnow">On now</span><small style="color:var(--muted)">until ' + keyFmt(e.endKey, { weekday: 'short' }) + '</small>';
-          else if (e.endKey && e.endKey > e.dateKey) t = '<span class="rng">' + rangeLabel(e) + '</span><small style="color:var(--muted)">times TBC</small>';
-          else t = '<span class="rng">TBC</span>';
-        } else {
-          t = fmtTime(e.start) + (isNightHour(partsOf(e.start).h) ? '<span class="moon" title="Night hours">☾</span>' : '');
-          if (!live && e.start - now < 6 * 3600e3) t += '<small>in ' + short(e.start - now) + '</small>';
-          if (live) t += '<small style="color:var(--live)">ends ~' + fmtTime(e.end) + '</small>';
-        }
-        var pinned = cfg.pinned && evId(e) === cfg.pinned, watch = watchFor(e, rules);
-        return '<div class="ev' + (ri === 0 ? ' first' : '') + (live ? ' live' : '') + (e.practice ? ' practice' : '') + (fav ? ' isfav' : '') + (pinned ? ' pinned' : '') + '" style="' + scVars(e.series) + '" data-id="' + esc(evId(e)) + '">' +
-          '<div class="t">' + t + '</div><div class="chip"></div>' +
-          '<div class="body"><div class="s"><span class="pill">' + esc(e.series) + '</span><span class="disc">' + esc(c.disc) + '</span>' +
-          (fav ? '<span class="fav">★</span>' : '') + (pinned ? '<span class="pin">📌</span>' : '') + (live ? '<span class="badge">LIVE</span>' : '') + '</div>' +
-          '<div class="n">' + esc(e.title) + '</div>' +
-          '<div class="m">' + (e.location ? '<span class="loc">' + esc(e.location) + '</span>' : '') + (watch ? '<span class="wp">📺 ' + esc(watch) + '</span>' : '') + '</div></div></div>';
-      }).join('');
-      return '<div class="lc-day' + (key === todayKey ? ' today' : '') + '"><div class="lc-head"><b>' + esc(keyFmt(key, { day: 'numeric' })) + '</b>' + esc(lbl) +
-        '<em>' + esc(keyFmt(key, { month: 'short' })) + '</em><span class="cnt">' + list.length + (list.length === 1 ? ' event' : ' events') + '</span></div>' +
-        stripHtml(timed, key, now) + rows + '</div>';
+  function dateBlock(first, last, ongoing) {
+    if (ongoing) return '<div class="er-d on"><b>On</b><span>now</span></div>';
+    if (last && last !== first) {
+      var sm = first.slice(0, 7) === last.slice(0, 7);
+      return '<div class="er-d"><b>' + esc(keyFmt(first, { day: 'numeric' }) + '–' + keyFmt(last, { day: 'numeric' })) + '</b><span>' +
+        esc(sm ? keyFmt(first, { month: 'short' }) : keyFmt(first, { month: 'short' }) + '–' + keyFmt(last, { month: 'short' })) + '</span></div>';
+    }
+    return '<div class="er-d"><b>' + esc(keyFmt(first, { day: 'numeric' })) + '</b><span>' + esc(keyFmt(first, { weekday: 'short' })) + '</span></div>';
+  }
+
+  function eventRow(e, now, rules) {   // a round with a single entry (most date-only series)
+    var live = !e.tbc && e.start <= now && e.end > now, pin = cfg.pinned && evId(e) === cfg.pinned, ongo = ongoingDated(e) || live;
+    var when = e.tbc ? (e.endKey > e.dateKey ? 'times TBC' : 'time TBC') : fmt(e.start, { weekday: 'short' }) + ' ' + fmtTime(e.start) + (isNightHour(partsOf(e.start).h) ? ' ☾' : '');
+    if (live) when = '<span class="lv">LIVE</span> until ~' + fmtTime(e.end);
+    else if (ongoingDated(e)) when = 'until ' + keyFmt(e.endKey, { weekday: 'short', day: 'numeric', month: 'short' });
+    var w = watchFor(e, rules);
+    return '<div class="er' + (pin ? ' pinned' : '') + (e.practice ? ' practice' : '') + '" style="' + scVars(e.series) + '" data-id="' + esc(evId(e)) + '">' +
+      dateBlock(e.dateKey || dayOf(e), e.tbc ? e.endKey : null, ongo) +
+      '<div class="er-b"><div class="er-top"><span class="pill">' + esc(e.series) + '</span><span class="disc">' + esc(catOf(e).disc) + '</span>' +
+      (isFav(e.series) ? '<span class="fav">★</span>' : '') + (pin ? '<span class="pin">📌</span>' : '') + '</div>' +
+      '<div class="er-t">' + esc(e.title) + '</div>' +
+      '<div class="er-m"><span>' + when + '</span>' + (e.location ? '<span>' + esc(e.location) + '</span>' : '') + (w ? '<span class="wp">📺 ' + esc(w) + '</span>' : '') + '</div></div></div>';
+  }
+
+  function eventCard(g, now, rules) {  // a race weekend with several sessions
+    var items = g.items.slice().sort(function (a, b) { return (a.tbc ? Date.parse(a.dateKey + 'T00:00:00Z') : a.start) - (b.tbc ? Date.parse(b.dateKey + 'T00:00:00Z') : b.start); });
+    var races = items.filter(function (e) { return !e.practice && /race|grand prix|main|feature|final/i.test(sessionOf(e)) && !/qualif/i.test(sessionOf(e)); });
+    var main = races.filter(function (e) { return familyOf(e.series) === e.series; }).pop() || races.pop() || items[items.length - 1];
+    var timedMain = !main.tbc, live = items.filter(function (e) { return !e.tbc && e.start <= now && e.end > now; });
+    var w = watchFor(main, rules), status;
+    if (live.length) status = '<span class="lv">LIVE</span> ' + esc(sessionOf(live[0]));
+    else if (timedMain && main.start > now) status = '<span class="ec-cd">' + esc(sessionOf(main)) + ' in ' + countdown(main.start - now) + '</span>';
+    else status = '';
+    var anyPin = items.some(function (e) { return cfg.pinned && evId(e) === cfg.pinned; });
+    var rows = items.map(function (e) {
+      var lv = !e.tbc && e.start <= now && e.end > now, pin = cfg.pinned && evId(e) === cfg.pinned, isMain = e === main;
+      var cls = e.series !== g.fam ? '<span class="cls">' + esc(e.series) + '</span>' : '';
+      return '<div class="es' + (lv ? ' live' : '') + (e.practice ? ' practice' : '') + (pin ? ' pinned' : '') + (isMain ? ' main' : '') + '" data-id="' + esc(evId(e)) + '">' +
+        '<span class="es-d">' + esc(e.tbc ? keyFmt(e.dateKey, { weekday: 'short' }) : fmt(e.start, { weekday: 'short' })) + '</span>' +
+        '<span class="es-t">' + (e.tbc ? 'TBC' : fmtTime(e.start)) + (!e.tbc && isNightHour(partsOf(e.start).h) ? '<i class="moon">☾</i>' : '') + '</span>' +
+        '<span class="es-n">' + cls + esc(sessionOf(e)) + (lv ? ' <span class="lv">LIVE</span>' : '') + (pin ? ' 📌' : '') + '</span></div>';
     }).join('');
-    if (!vis.length) html = '<div class="empty">Nothing in this view for the next ' + cfg.daysAhead + ' days.<br>Try another tab, or tap <b>Series</b> to show more.</div>';
-    var v = $('view'), scroll = v.scrollTop; v.innerHTML = '<div class="lc-wrap">' + html + '</div>'; v.scrollTop = scroll;
+    return '<div class="ec' + (anyPin ? ' pinned' : '') + '" style="' + scVars(main.series) + '">' +
+      '<div class="ec-h" data-id="' + esc(evId(main)) + '">' + dateBlock(g.first, g.last, live.length > 0) +
+      '<div class="er-b"><div class="er-top"><span class="pill">' + esc(g.fam) + '</span><span class="disc">' + esc(catOf(main).disc) + '</span>' +
+      (isFav(g.fam) ? '<span class="fav">★</span>' : '') + '</div>' +
+      '<div class="er-t big">' + esc(g.round) + '</div>' +
+      '<div class="er-m">' + (status ? '<span>' + status + '</span>' : '') + (main.location ? '<span>' + esc(main.location) + '</span>' : '') +
+      (w ? '<span class="wp">📺 ' + esc(w) + '</span>' : '') + '</div></div></div>' +
+      '<div class="ec-s">' + rows + '</div></div>';
+  }
+
+  // ---------- This week: a timeline per day, clashes, multi-day bars ----------
+  function laneTimeline(timed, key, now) {
+    var lanes = [], blocks = [], lo = 1440, hi = 0;
+    timed.slice().sort(function (a, b) { return a.start - b.start; }).forEach(function (e) {
+      var top = minuteOfDay(e.start), dur = Math.max(45, Math.min(1440 - top, (e.end - e.start) / 60000)), end = top + dur;
+      for (var l = 0; l < lanes.length; l++) if (lanes[l] <= top) break;
+      lanes[l] = end; blocks.push({ e: e, l: l, top: top, end: end });
+      lo = Math.min(lo, top); hi = Math.max(hi, end);
+    });
+    // zoom to the part of the day with racing (at least 6 hours), whole hours
+    var a = Math.max(0, Math.floor((lo - 60) / 60) * 60), b = Math.min(1440, Math.ceil((hi + 60) / 60) * 60);
+    while (b - a < 360) { if (a > 0) a -= 60; if (b - a < 360 && b < 1440) b += 60; }
+    var span = b - a; function x(m) { return ((Math.min(b, Math.max(a, m)) - a) / span * 100); }
+    var clash = blocks.some(function (bl) { return bl.l > 0; });
+    var n = Math.max(1, lanes.length), H = 22;
+    var segs = blocks.map(function (bl) {
+      var e = bl.e, lv = e.start <= now && e.end > now;
+      return '<i class="tl-b' + (e.practice ? ' practice' : '') + (lv ? ' live' : '') + (cfg.pinned && evId(e) === cfg.pinned ? ' pinned' : '') + '" data-id="' + esc(evId(e)) + '" style="' + scVars(e.series) +
+        'left:' + x(bl.top) + '%;width:' + (x(bl.end) - x(bl.top)) + '%;top:' + (4 + bl.l * H) + 'px">' + esc(shortName(e.series)) + ' <em>' + esc(sessionOf(e)) + '</em></i>';
+    }).join('');
+    var na = +cfg.dimStart * 60, nb = +cfg.dimEnd * 60, nights = '';
+    function nightBand(s1, s2) { if (s2 <= a || s1 >= b) return ''; return '<i class="nt" style="left:' + x(s1) + '%;width:' + (x(s2) - x(s1)) + '%"></i>'; }
+    if (na !== nb) nights = na < nb ? nightBand(na, nb) : nightBand(0, nb) + nightBand(na, 1440);
+    var nm = minuteOfDay(now), nowM = (key === todayKeyCache && nm >= a && nm <= b) ? '<i class="nw" style="left:' + x(nm) + '%"></i>' : '';
+    var step = span <= 480 ? 60 : span <= 900 ? 120 : 180, ticks = '';
+    for (var t = a; t <= b; t += step) {
+      var h = (t / 60) % 24, lbl = h === 0 ? '12a' : h === 12 ? '12p' : h < 12 ? h + 'a' : (h - 12) + 'p';
+      ticks += '<span style="left:' + x(t) + '%">' + lbl + '</span>';
+    }
+    return { clash: clash, html: '<div class="tl" style="height:' + (8 + n * H) + 'px">' + nights + segs + nowM + '</div><div class="wm-ticks tl-ticks">' + ticks + '</div>' };
   }
 
   function renderWeekPhone(vis, now) {
-    var html = '', todayKey = todayKeyCache, a = +cfg.dimStart, b = +cfg.dimEnd, nights = '';
-    if (a !== b) nights = a < b ? '<i class="nt" style="left:' + (a / 24 * 100) + '%;width:' + ((b - a) / 24 * 100) + '%"></i>'
-      : '<i class="nt" style="left:0;width:' + (b / 24 * 100) + '%"></i><i class="nt" style="left:' + (a / 24 * 100) + '%;right:0"></i>';
-    var ticks = '<div class="wm-ticks"><span style="left:0">12a</span><span style="left:25%">6a</span><span style="left:50%">12p</span><span style="left:75%">6p</span><span style="left:100%">12a</span></div>';
-    for (var i = 0; i < 7; i++) {
-      var key = addDaysKey(todayKey, i);
+    var todayKey = todayKeyCache, days = [];
+    for (var i = 0; i < 7; i++) days.push(addDaysKey(todayKey, i));
+    var spanning = vis.filter(function (e) { return e.tbc && e.endKey > e.dateKey && e.endKey >= days[0] && e.dateKey <= days[6]; });
+    var spanHtml = '';
+    if (spanning.length) {
+      spanHtml = '<div class="tw-span"><div class="tw-days">' + days.map(function (k) {
+        return '<span class="' + (k === todayKey ? 'today' : '') + '">' + esc(keyFmt(k, { weekday: 'narrow' })) + '<b>' + esc(keyFmt(k, { day: 'numeric' })) + '</b></span>';
+      }).join('') + '</div>' + spanning.map(function (e) {
+        var s = Math.max(0, daysBetween(days[0], e.dateKey)), t = Math.min(6, daysBetween(days[0], e.endKey));
+        var tot = daysBetween(e.dateKey, e.endKey) + 1, d1 = daysBetween(e.dateKey, days[s]) + 1;
+        var lbl = esc(shortName(e.series)) + ' <span>' + esc(e.title === e.series ? '' : e.title) + (tot > 3 ? ' · day ' + d1 + ' of ' + tot : '') + '</span>';
+        return '<div class="tw-bar' + (e.dateKey < days[0] ? ' cont-l' : '') + (e.endKey > days[6] ? ' cont-r' : '') + (cfg.pinned && evId(e) === cfg.pinned ? ' pinned' : '') +
+          '" data-id="' + esc(evId(e)) + '" style="' + scVars(e.series) + 'grid-column:' + (s + 1) + ' / ' + (t + 2) + '">' + lbl + '</div>';
+      }).join('') + '</div>';
+    }
+    var cards = '';
+    days.forEach(function (key, i) {
       var timed = vis.filter(function (e) { return !e.tbc && dateKeyOf(e.start) === key; });
-      var dated = vis.filter(function (e) { return e.tbc && e.dateKey <= key && (e.endKey || e.dateKey) >= key; });
-      var segs = timed.map(function (e) {
-        var top = minuteOfDay(e.start), dur = Math.max(30, Math.min(1440 - top, (e.end - e.start) / 60000));
-        return '<i class="sg" style="left:' + (top / 1440 * 100) + '%;width:' + (dur / 1440 * 100) + '%;background:' + colorFor(e.series) + '"></i>';
-      }).join('');
-      var nowM = key === todayKey ? '<i class="nw" style="left:' + (minuteOfDay(now) / 1440 * 100) + '%"></i>' : '';
-      var rows = timed.map(function (e) {
-        var live = e.start <= now && e.end > now, pin = cfg.pinned && evId(e) === cfg.pinned;
-        return '<div class="wm-row' + (e.practice ? ' practice' : '') + (live ? ' live' : '') + (pin ? ' pinned' : '') + '" style="' + scVars(e.series) + '" data-id="' + esc(evId(e)) + '">' +
-          '<div class="tm">' + fmtTime(e.start) + (isNightHour(partsOf(e.start).h) ? ' <span class="moon">☾</span>' : '') + (live ? '<small style="color:var(--live)">LIVE</small>' : '') + '</div>' +
-          '<i class="dt" style="background:' + colorFor(e.series) + '"></i><div class="tx"><b style="color:' + colorFor(e.series) + '">' + esc(e.series) + (pin ? ' 📌' : '') + '</b>' + esc(e.title) + '</div></div>';
+      var dated = vis.filter(function (e) { return e.tbc && e.dateKey === key && (e.endKey || e.dateKey) === key; });
+      if (!timed.length && !dated.length) return;
+      var tl = timed.length ? laneTimeline(timed, key, now) : { clash: false, html: '' };
+      var rows = timed.slice().sort(function (a, b) { return a.start - b.start; }).map(function (e) {
+        var lv = e.start <= now && e.end > now, pin = cfg.pinned && evId(e) === cfg.pinned;
+        return '<div class="tw-r' + (e.practice ? ' practice' : '') + (lv ? ' live' : '') + (pin ? ' pinned' : '') + '" style="' + scVars(e.series) + '" data-id="' + esc(evId(e)) + '">' +
+          '<span class="tm">' + fmtTime(e.start) + '</span><i class="dt"></i><span class="tx"><b>' + esc(shortName(e.series)) + '</b> ' + esc(e.title) + '</span>' +
+          (lv ? '<span class="lv">LIVE</span>' : '') + (pin ? '<span>📌</span>' : '') + '</div>';
       }).join('') + dated.map(function (e) {
-        var pin = cfg.pinned && evId(e) === cfg.pinned, multi = e.endKey && e.endKey > e.dateKey;
-        var lbl = multi ? (key === e.dateKey ? 'Starts' : key === e.endKey ? 'Final day' : 'Day ' + (daysBetween(e.dateKey, key) + 1)) : 'All day';
-        return '<div class="wm-row' + (pin ? ' pinned' : '') + '" style="' + scVars(e.series) + '" data-id="' + esc(evId(e)) + '"><div class="tm" style="color:var(--muted)">' + lbl + '<small>times TBC</small></div>' +
-          '<i class="dt" style="background:' + colorFor(e.series) + '"></i><div class="tx"><b style="color:' + colorFor(e.series) + '">' + esc(e.series) + (pin ? ' 📌' : '') + '</b>' + esc(e.title) + '</div></div>';
+        var pin = cfg.pinned && evId(e) === cfg.pinned;
+        return '<div class="tw-r' + (pin ? ' pinned' : '') + '" style="' + scVars(e.series) + '" data-id="' + esc(evId(e)) + '">' +
+          '<span class="tm muted">TBC</span><i class="dt"></i><span class="tx"><b>' + esc(shortName(e.series)) + '</b> ' + esc(e.title) + '</span>' + (pin ? '<span>📌</span>' : '') + '</div>';
       }).join('');
       var n = timed.length + dated.length;
-      if (!n) continue;  // only show days that have something on
-      html += '<div class="wm-day' + (key === todayKey ? ' today' : '') + '"><div class="wm-head"><b>' + esc(keyFmt(key, { day: 'numeric' })) + '</b>' +
+      cards += '<div class="wm-day tw-day' + (key === todayKey ? ' today' : '') + '"><div class="wm-head"><b>' + esc(keyFmt(key, { day: 'numeric' })) + '</b>' +
         esc(key === todayKey ? 'Today' : i === 1 ? 'Tomorrow' : keyFmt(key, { weekday: 'long' })) +
-        '<span class="cnt">' + (n ? n + (n === 1 ? ' event' : ' events') : '') + '</span></div>' +
-        (timed.length ? '<div class="wm-strip">' + nights + segs + nowM + '</div>' + ticks : '') +
-        (rows || '<div class="wm-empty">Nothing on</div>') + '</div>';
-    }
-    $('view').innerHTML = html ? '<div class="wm-grid">' + html + '</div>' : '<div class="empty">Nothing on this week in this view.<br>Switch to List to see further ahead.</div>';
+        (tl.clash ? '<span class="clash">⚠ Clash</span>' : '') + '<span class="cnt">' + n + (n === 1 ? ' session' : ' sessions') + '</span></div>' +
+        tl.html + rows + '</div>';
+    });
+    if (!cards && !spanHtml) { $('view').innerHTML = '<div class="empty">Nothing on this week in this view.<br>Switch to Events to see further ahead.</div>'; return; }
+    $('view').innerHTML = spanHtml + '<div class="wm-grid">' + cards + '</div>';
   }
 
   function renderWeek(vis, now) {
