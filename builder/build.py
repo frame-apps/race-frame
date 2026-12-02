@@ -363,7 +363,7 @@ def parse_infobox(soup, series, season_years, page_title):
     return [ev_dated(series["name"], title, rng[0], rng[1], loc)]
 
 
-GENERIC = {"fim", "fia", "world", "championship", "championships", "series", "season", "the", "of", "and", "s"}
+GENERIC = {"the", "of", "and", "s", "season", "series"}
 
 
 def _words(text):
@@ -378,7 +378,20 @@ def title_matches(query, title):
     return all(w in have for w in need)
 
 
+def wiki_exact(title):
+    """Return the real page title if a page with exactly this title (or a redirect to it) exists."""
+    j = get("https://en.wikipedia.org/w/api.php?" + urllib.parse.urlencode(
+        {"action": "query", "titles": title, "redirects": 1, "format": "json", "formatversion": 2}))
+    pages = j.get("query", {}).get("pages", [])
+    if pages and not pages[0].get("missing") and not pages[0].get("invalid"):
+        return pages[0]["title"]
+    return None
+
+
 def wiki_find(query, year_tokens):
+    exact = wiki_exact(query)
+    if exact and any(exact.startswith(y) for y in year_tokens):
+        return exact
     j = get("https://en.wikipedia.org/w/api.php?" + urllib.parse.urlencode(
         {"action": "query", "list": "search", "srsearch": query, "srlimit": 8, "format": "json", "formatversion": 2}))
     titles = [hit["title"] for hit in j.get("query", {}).get("search", [])]
