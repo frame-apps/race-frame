@@ -1,0 +1,3746 @@
+{
+"generated":"2026-12-02T10:23:38Z",
+"count":282,
+"sources":[
+{
+"series":"Formula 1",
+"status":"ok",
+"source":"jolpica",
+"events":115,
+"error":null
+},
+{
+"series":"MotoGP",
+"status":"ok",
+"source":"motogp",
+"events":500,
+"error":null
+},
+{
+"series":"WorldSBK",
+"status":"ok",
+"source":"wiki",
+"events":24,
+"error":null
+},
+{
+"series":"WorldSSP",
+"status":"ok",
+"source":"wiki",
+"events":24,
+"error":null
+},
+{
+"series":"WorldSPB",
+"status":"ok",
+"source":"wiki",
+"events":16,
+"error":null
+},
+{
+"series":"WorldWCR",
+"status":"ok",
+"source":"wiki",
+"events":12,
+"error":null
+},
+{
+"series":"ASBK",
+"status":"none",
+"source":null,
+"events":0,
+"error":null
+},
+{
+"series":"British Superbikes",
+"status":"ok",
+"source":"wiki",
+"events":11,
+"error":null
+},
+{
+"series":"MotoAmerica",
+"status":"ok",
+"source":"wiki",
+"events":9,
+"error":null
+},
+{
+"series":"All Japan Road Race",
+"status":"ok",
+"source":"wiki",
+"events":7,
+"error":null
+},
+{
+"series":"Isle of Man TT",
+"status":"ok",
+"source":"wiki",
+"events":2,
+"error":null
+},
+{
+"series":"North West 200",
+"status":"none",
+"source":null,
+"events":0,
+"error":null
+},
+{
+"series":"Ulster Grand Prix",
+"status":"none",
+"source":null,
+"events":0,
+"error":null
+},
+{
+"series":"Macau Grand Prix",
+"status":"ok",
+"source":"wiki",
+"events":1,
+"error":null
+},
+{
+"series":"AMA Supercross",
+"status":"ok",
+"source":"wiki",
+"events":17,
+"error":null
+},
+{
+"series":"World Supercross",
+"status":"ok",
+"source":"wiki",
+"events":5,
+"error":null
+},
+{
+"series":"Australian Supercross",
+"status":"none",
+"source":null,
+"events":0,
+"error":null
+},
+{
+"series":"AMA Pro Motocross",
+"status":"ok",
+"source":"wiki",
+"events":11,
+"error":null
+},
+{
+"series":"MXGP",
+"status":"ok",
+"source":"wiki",
+"events":39,
+"error":null
+},
+{
+"series":"ProMX",
+"status":"ok",
+"source":"wiki",
+"events":8,
+"error":null
+},
+{
+"series":"Motocross des Nations",
+"status":"none",
+"source":null,
+"events":0,
+"error":null
+},
+{
+"series":"SMX World Championship",
+"status":"ok",
+"source":"wiki",
+"events":17,
+"error":null
+},
+{
+"series":"Dakar Rally",
+"status":"ok",
+"source":"wiki",
+"events":2,
+"error":null
+},
+{
+"series":"World Rally-Raid",
+"status":"ok",
+"source":"wiki",
+"events":5,
+"error":null
+},
+{
+"series":"EnduroGP",
+"status":"ok",
+"source":"wiki",
+"events":7,
+"error":null
+},
+{
+"series":"Hard Enduro",
+"status":"none",
+"source":null,
+"events":0,
+"error":null
+},
+{
+"series":"ISDE",
+"status":"none",
+"source":null,
+"events":0,
+"error":null
+},
+{
+"series":"AMA EnduroCross",
+"status":"none",
+"source":null,
+"events":0,
+"error":null
+},
+{
+"series":"SuperEnduro",
+"status":"none",
+"source":null,
+"events":0,
+"error":null
+},
+{
+"series":"Speedway GP",
+"status":"ok",
+"source":"wiki",
+"events":20,
+"error":null
+},
+{
+"series":"Speedway of Nations",
+"status":"ok",
+"source":"wiki",
+"events":1,
+"error":null
+},
+{
+"series":"TrialGP",
+"status":"none",
+"source":null,
+"events":0,
+"error":null
+},
+{
+"series":"X-Trial",
+"status":"none",
+"source":null,
+"events":0,
+"error":null
+},
+{
+"series":"American Flat Track",
+"status":"none",
+"source":null,
+"events":0,
+"error":null
+},
+{
+"series":"Formula 2",
+"status":"ok",
+"source":"wiki",
+"events":14,
+"error":null
+},
+{
+"series":"Formula 3",
+"status":"ok",
+"source":"wiki",
+"events":19,
+"error":null
+},
+{
+"series":"Formula E",
+"status":"ok",
+"source":"wiki",
+"events":21,
+"error":null
+},
+{
+"series":"IndyCar",
+"status":"ok",
+"source":"wiki",
+"events":36,
+"error":null
+},
+{
+"series":"Super Formula",
+"status":"ok",
+"source":"wiki",
+"events":19,
+"error":null
+},
+{
+"series":"WEC",
+"status":"ok",
+"source":"wiki",
+"events":21,
+"error":null
+},
+{
+"series":"IMSA",
+"status":"ok",
+"source":"wiki",
+"events":22,
+"error":null
+},
+{
+"series":"GT World Challenge Europe",
+"status":"ok",
+"source":"wiki",
+"events":20,
+"error":null
+},
+{
+"series":"Super GT",
+"status":"ok",
+"source":"wiki",
+"events":18,
+"error":null
+},
+{
+"series":"Supercars",
+"status":"ok",
+"source":"wiki",
+"events":72,
+"error":null
+},
+{
+"series":"NASCAR Cup",
+"status":"ok",
+"source":"wiki",
+"events":78,
+"error":null
+},
+{
+"series":"BTCC",
+"status":"ok",
+"source":"wiki",
+"events":20,
+"error":null
+},
+{
+"series":"DTM",
+"status":"ok",
+"source":"wiki",
+"events":16,
+"error":null
+},
+{
+"series":"WRC",
+"status":"ok",
+"source":"wiki",
+"events":28,
+"error":null
+},
+{
+"series":"World Rallycross",
+"status":"none",
+"source":null,
+"events":0,
+"error":null
+}
+],
+"events":[
+{
+"series":"Supercars",
+"title":"35",
+"date":"2026-11-26",
+"endDate":"2026-11-29",
+"location":"Adelaide Street Circuit, Adelaide , South Australia",
+"source_series":"Supercars",
+"groups":[
+"Cars"
+],
+"disc":"Tin-tops"
+},
+{
+"series":"Supercars",
+"title":"36",
+"date":"2026-11-26",
+"endDate":"2026-11-29",
+"location":"Adelaide Street Circuit, Adelaide , South Australia",
+"source_series":"Supercars",
+"groups":[
+"Cars"
+],
+"disc":"Tin-tops"
+},
+{
+"series":"Supercars",
+"title":"37",
+"date":"2026-11-26",
+"endDate":"2026-11-29",
+"location":"Adelaide Street Circuit, Adelaide , South Australia",
+"source_series":"Supercars",
+"groups":[
+"Cars"
+],
+"disc":"Tin-tops"
+},
+{
+"series":"Formula 2",
+"title":"Lusail International Circuit , Lusail",
+"date":"2026-11-28",
+"endDate":"2026-11-28",
+"location":"",
+"source_series":"Formula 2",
+"groups":[
+"Cars"
+],
+"disc":"Open-wheel"
+},
+{
+"series":"Moto2",
+"title":"Valencia GP – Race",
+"start":"2026-11-29T11:15:00Z",
+"end":"2026-11-29T11:15:00Z",
+"location":"Circuit Ricardo Tormo, Spain",
+"session":"race",
+"source_series":"MotoGP",
+"groups":[
+"Bikes"
+],
+"disc":"Circuit"
+},
+{
+"series":"MotoGP",
+"title":"Valencia GP – Race",
+"start":"2026-11-29T13:00:00Z",
+"end":"2026-11-29T13:00:00Z",
+"location":"Circuit Ricardo Tormo, Spain",
+"session":"race",
+"source_series":"MotoGP",
+"groups":[
+"Bikes"
+],
+"disc":"Circuit"
+},
+{
+"series":"Formula 1",
+"title":"Qatar GP – Race",
+"start":"2026-11-29T16:00:00Z",
+"end":"2026-11-29T18:00:00Z",
+"location":"Lusail International Circuit, Qatar",
+"session":"race",
+"source_series":"Formula 1",
+"groups":[
+"Cars"
+],
+"disc":"Open-wheel"
+},
+{
+"series":"MotoGP",
+"title":"Valencia Test – Day 1",
+"start":"2026-12-01T09:00:00Z",
+"end":"2026-12-01T12:00:00Z",
+"location":"Circuit Ricardo Tormo, Spain",
+"session":"practice",
+"source_series":"MotoGP",
+"groups":[
+"Bikes"
+],
+"disc":"Circuit"
+},
+{
+"series":"MotoGP",
+"title":"Valencia Test – Day 2",
+"start":"2026-12-01T12:20:00Z",
+"end":"2026-12-01T16:00:00Z",
+"location":"Circuit Ricardo Tormo, Spain",
+"session":"practice",
+"source_series":"MotoGP",
+"groups":[
+"Bikes"
+],
+"disc":"Circuit"
+},
+{
+"series":"ASBK",
+"title":"Round 3 – One Raceway",
+"date":"2026-12-04",
+"endDate":"2026-12-06",
+"location":"One Raceway, NSW",
+"source_series":"ASBK",
+"groups":[
+"Bikes"
+],
+"disc":"Circuit"
+},
+{
+"series":"Formula 1",
+"title":"Abu Dhabi GP – Practice 1",
+"start":"2026-12-04T09:30:00Z",
+"end":"2026-12-04T10:30:00Z",
+"location":"Yas Marina Circuit, UAE",
+"session":"practice",
+"source_series":"Formula 1",
+"groups":[
+"Cars"
+],
+"disc":"Open-wheel"
+},
+{
+"series":"Formula 1",
+"title":"Abu Dhabi GP – Practice 2",
+"start":"2026-12-04T13:00:00Z",
+"end":"2026-12-04T14:00:00Z",
+"location":"Yas Marina Circuit, UAE",
+"session":"practice",
+"source_series":"Formula 1",
+"groups":[
+"Cars"
+],
+"disc":"Open-wheel"
+},
+{
+"series":"World Supercross",
+"title":"New Zealand Grand Prix",
+"date":"2026-12-05",
+"endDate":"2026-12-05",
+"location":"Christchurch",
+"source_series":"World Supercross",
+"groups":[
+"Bikes"
+],
+"disc":"SX"
+},
+{
+"series":"Formula 2",
+"title":"Yas Marina Circuit , Abu Dhabi",
+"date":"2026-12-05",
+"endDate":"2026-12-05",
+"location":"",
+"source_series":"Formula 2",
+"groups":[
+"Cars"
+],
+"disc":"Open-wheel"
+},
+{
+"series":"Formula 1",
+"title":"Abu Dhabi GP – Practice 3",
+"start":"2026-12-05T10:30:00Z",
+"end":"2026-12-05T11:30:00Z",
+"location":"Yas Marina Circuit, UAE",
+"session":"practice",
+"source_series":"Formula 1",
+"groups":[
+"Cars"
+],
+"disc":"Open-wheel"
+},
+{
+"series":"Formula 1",
+"title":"Abu Dhabi GP – Qualifying",
+"start":"2026-12-05T14:00:00Z",
+"end":"2026-12-05T15:00:00Z",
+"location":"Yas Marina Circuit, UAE",
+"session":"qualifying",
+"source_series":"Formula 1",
+"groups":[
+"Cars"
+],
+"disc":"Open-wheel"
+},
+{
+"series":"Formula 1",
+"title":"Abu Dhabi GP – Race",
+"start":"2026-12-06T13:00:00Z",
+"end":"2026-12-06T15:00:00Z",
+"location":"Yas Marina Circuit, UAE",
+"session":"race",
+"source_series":"Formula 1",
+"groups":[
+"Cars"
+],
+"disc":"Open-wheel"
+},
+{
+"series":"Dakar Rally",
+"title":"Dakar Rally",
+"date":"2027-01-09",
+"endDate":"2027-01-23",
+"location":"Portugal Spain Morocco / Western Sahara",
+"source_series":"Dakar Rally",
+"groups":[
+"Bikes",
+"Cars"
+],
+"disc":"Rally-raid"
+},
+{
+"series":"ASBK",
+"title":"Round 4 – Queensland Raceway",
+"date":"2027-01-15",
+"endDate":"2027-01-17",
+"location":"Queensland Raceway, Ipswich QLD",
+"source_series":"ASBK",
+"groups":[
+"Bikes"
+],
+"disc":"Circuit"
+},
+{
+"series":"Formula E",
+"title":"Autódromo Hermanos Rodríguez",
+"date":"2027-01-16",
+"endDate":"2027-01-16",
+"location":"Mexico",
+"source_series":"Formula E",
+"groups":[
+"Cars"
+],
+"disc":"Open-wheel"
+},
+{
+"series":"WRC",
+"title":"Rallye Automobile Monte Carlo",
+"date":"2027-01-21",
+"endDate":"2027-01-21",
+"location":"",
+"source_series":"WRC",
+"groups":[
+"Cars"
+],
+"disc":"Rally"
+},
+{
+"series":"IMSA",
+"title":"Rolex 24 at Daytona",
+"date":"2027-01-30",
+"endDate":"2027-01-31",
+"location":"Daytona International Speedway, Daytona Beach, Florida",
+"source_series":"IMSA",
+"groups":[
+"Cars"
+],
+"disc":"Endurance & GT"
+},
+{
+"series":"Formula E",
+"title":"Circuit of the Americas",
+"date":"2027-02-06",
+"endDate":"2027-02-06",
+"location":"United States",
+"source_series":"Formula E",
+"groups":[
+"Cars"
+],
+"disc":"Open-wheel"
+},
+{
+"series":"NASCAR Cup",
+"title":"Wheatley Vodka Clash",
+"date":"2027-02-13",
+"endDate":"2027-02-13",
+"location":"O Daytona International Speedway, Daytona Beach, Florida",
+"source_series":"NASCAR Cup",
+"groups":[
+"Cars"
+],
+"disc":"Tin-tops"
+},
+{
+"series":"NASCAR Cup",
+"title":"The Duel at Daytona",
+"date":"2027-02-18",
+"endDate":"2027-02-18",
+"location":"O Daytona International Speedway, Daytona Beach, Florida",
+"source_series":"NASCAR Cup",
+"groups":[
+"Cars"
+],
+"disc":"Tin-tops"
+},
+{
+"series":"WRC",
+"title":"Rally Sweden",
+"date":"2027-02-18",
+"endDate":"2027-02-18",
+"location":"",
+"source_series":"WRC",
+"groups":[
+"Cars"
+],
+"disc":"Rally"
+},
+{
+"series":"ASBK",
+"title":"Round 5 – Phillip Island (with WorldSBK)",
+"date":"2027-02-19",
+"endDate":"2027-02-21",
+"location":"Phillip Island, VIC",
+"source_series":"ASBK",
+"groups":[
+"Bikes"
+],
+"disc":"Circuit"
+},
+{
+"series":"Formula E",
+"title":"Miami International Autodrome",
+"date":"2027-02-20",
+"endDate":"2027-02-20",
+"location":"United States",
+"source_series":"Formula E",
+"groups":[
+"Cars"
+],
+"disc":"Open-wheel"
+},
+{
+"series":"NASCAR Cup",
+"title":"Daytona 500",
+"date":"2027-02-21",
+"endDate":"2027-02-21",
+"location":"O Daytona International Speedway, Daytona Beach, Florida",
+"source_series":"NASCAR Cup",
+"groups":[
+"Cars"
+],
+"disc":"Tin-tops"
+},
+{
+"series":"Supercars",
+"title":"1",
+"date":"2027-02-26",
+"endDate":"2027-02-28",
+"location":"Sydney Motorsport Park, Eastern Creek , New South Wales",
+"source_series":"Supercars",
+"groups":[
+"Cars"
+],
+"disc":"Tin-tops"
+},
+{
+"series":"Supercars",
+"title":"2",
+"date":"2027-02-26",
+"endDate":"2027-02-28",
+"location":"Sydney Motorsport Park, Eastern Creek , New South Wales",
+"source_series":"Supercars",
+"groups":[
+"Cars"
+],
+"disc":"Tin-tops"
+},
+{
+"series":"Supercars",
+"title":"3",
+"date":"2027-02-26",
+"endDate":"2027-02-28",
+"location":"Sydney Motorsport Park, Eastern Creek , New South Wales",
+"source_series":"Supercars",
+"groups":[
+"Cars"
+],
+"disc":"Tin-tops"
+},
+{
+"series":"MXGP",
+"title":"MXGP of Andalucia",
+"date":"2027-02-28",
+"endDate":"2027-02-28",
+"location":"Almonte",
+"source_series":"MXGP",
+"groups":[
+"Bikes"
+],
+"disc":"MX"
+},
+{
+"series":"NASCAR Cup",
+"title":"Autotrader 400",
+"date":"2027-02-28",
+"endDate":"2027-02-28",
+"location":"O EchoPark Speedway, Hampton, Georgia",
+"source_series":"NASCAR Cup",
+"groups":[
+"Cars"
+],
+"disc":"Tin-tops"
+},
+{
+"series":"MotoGP",
+"title":"Thailand GP",
+"date":"2027-03-05",
+"endDate":"2027-03-07",
+"location":"Chang International Circuit, Thailand",
+"source_series":"MotoGP",
+"groups":[
+"Bikes"
+],
+"disc":"Circuit"
+},
+{
+"series":"IndyCar",
+"title":"Firestone Grand Prix of St. Petersburg",
+"date":"2027-03-07",
+"endDate":"2027-03-07",
+"location":"S Streets of St. Petersburg, St. Petersburg, Florida",
+"source_series":"IndyCar",
+"groups":[
+"Cars"
+],
+"disc":"Open-wheel"
+},
+{
+"series":"NASCAR Cup",
+"title":"DuraMAX Grand Prix",
+"date":"2027-03-07",
+"endDate":"2027-03-07",
+"location":"R Circuit of the Americas, Austin, Texas",
+"source_series":"NASCAR Cup",
+"groups":[
+"Cars"
+],
+"disc":"Tin-tops"
+},
+{
+"series":"MotoGP",
+"title":"Qatar GP",
+"date":"2027-03-12",
+"endDate":"2027-03-14",
+"location":"Lusail International Circuit, Qatar",
+"source_series":"MotoGP",
+"groups":[
+"Bikes"
+],
+"disc":"Circuit"
+},
+{
+"series":"Supercars",
+"title":"4",
+"date":"2027-03-12",
+"endDate":"2027-03-14",
+"location":"Symmons Plains Raceway, Launceston, Tasmania",
+"source_series":"Supercars",
+"groups":[
+"Cars"
+],
+"disc":"Tin-tops"
+},
+{
+"series":"Supercars",
+"title":"5",
+"date":"2027-03-12",
+"endDate":"2027-03-14",
+"location":"Symmons Plains Raceway, Launceston, Tasmania",
+"source_series":"Supercars",
+"groups":[
+"Cars"
+],
+"disc":"Tin-tops"
+},
+{
+"series":"Supercars",
+"title":"6",
+"date":"2027-03-12",
+"endDate":"2027-03-14",
+"location":"Symmons Plains Raceway, Launceston, Tasmania",
+"source_series":"Supercars",
+"groups":[
+"Cars"
+],
+"disc":"Tin-tops"
+},
+{
+"series":"Formula 3",
+"title":"Bahrain International Circuit , Sakhir",
+"date":"2027-03-13",
+"endDate":"2027-03-13",
+"location":"",
+"source_series":"Formula 3",
+"groups":[
+"Cars"
+],
+"disc":"Open-wheel"
+},
+{
+"series":"Formula E",
+"title":"São Paulo Street Circuit",
+"date":"2027-03-13",
+"endDate":"2027-03-13",
+"location":"Brazil",
+"source_series":"Formula E",
+"groups":[
+"Cars"
+],
+"disc":"Open-wheel"
+},
+{
+"series":"IndyCar",
+"title":"Good Ranchers 250",
+"date":"2027-03-13",
+"endDate":"2027-03-13",
+"location":"O Phoenix Raceway, Avondale, Arizona",
+"source_series":"IndyCar",
+"groups":[
+"Cars"
+],
+"disc":"Open-wheel"
+},
+{
+"series":"Super Formula",
+"title":"Suzuka International Racing Course",
+"date":"2027-03-13",
+"endDate":"2027-03-14",
+"location":"Suzuka , Mie",
+"source_series":"Super Formula",
+"groups":[
+"Cars"
+],
+"disc":"Open-wheel"
+},
+{
+"series":"MXGP",
+"title":"MXGP of Argentina",
+"date":"2027-03-14",
+"endDate":"2027-03-14",
+"location":"Bariloche",
+"source_series":"MXGP",
+"groups":[
+"Bikes"
+],
+"disc":"MX"
+},
+{
+"series":"NASCAR Cup",
+"title":"Straight Talk Wireless 500",
+"date":"2027-03-14",
+"endDate":"2027-03-14",
+"location":"O Phoenix Raceway, Avondale, Arizona",
+"source_series":"NASCAR Cup",
+"groups":[
+"Cars"
+],
+"disc":"Tin-tops"
+},
+{
+"series":"WRC",
+"title":"Safari Rally Kenya",
+"date":"2027-03-18",
+"endDate":"2027-03-18",
+"location":"",
+"source_series":"WRC",
+"groups":[
+"Cars"
+],
+"disc":"Rally"
+},
+{
+"series":"WorldWCR",
+"title":"Algarve International Circuit",
+"date":"2027-03-19",
+"endDate":"2027-03-21",
+"location":"",
+"source_series":"WorldWCR",
+"groups":[
+"Bikes"
+],
+"disc":"Circuit"
+},
+{
+"series":"ASBK",
+"title":"Grand Finale – Sydney Motorsport Park",
+"date":"2027-03-19",
+"endDate":"2027-03-20",
+"location":"Sydney Motorsport Park, NSW",
+"source_series":"ASBK",
+"groups":[
+"Bikes"
+],
+"disc":"Circuit"
+},
+{
+"series":"Formula 3",
+"title":"Jeddah Corniche Circuit , Jeddah",
+"date":"2027-03-20",
+"endDate":"2027-03-20",
+"location":"",
+"source_series":"Formula 3",
+"groups":[
+"Cars"
+],
+"disc":"Open-wheel"
+},
+{
+"series":"IMSA",
+"title":"Mobil 1 Twelve Hours of Sebring",
+"date":"2027-03-20",
+"endDate":"2027-03-20",
+"location":"Sebring International Raceway, Sebring, Florida",
+"source_series":"IMSA",
+"groups":[
+"Cars"
+],
+"disc":"Endurance & GT"
+},
+{
+"series":"IndyCar",
+"title":"Java House Grand Prix of Arlington",
+"date":"2027-03-21",
+"endDate":"2027-03-21",
+"location":"S Streets of Arlington, Arlington, Texas",
+"source_series":"IndyCar",
+"groups":[
+"Cars"
+],
+"disc":"Open-wheel"
+},
+{
+"series":"WEC",
+"title":"Prologue",
+"date":"2027-03-21",
+"endDate":"2027-03-22",
+"location":"Losail International Circuit, Lusail",
+"source_series":"WEC",
+"groups":[
+"Cars"
+],
+"disc":"Endurance & GT"
+},
+{
+"series":"NASCAR Cup",
+"title":"Pennzoil 400",
+"date":"2027-03-21",
+"endDate":"2027-03-21",
+"location":"O Las Vegas Motor Speedway, Las Vegas, Nevada",
+"source_series":"NASCAR Cup",
+"groups":[
+"Cars"
+],
+"disc":"Tin-tops"
+},
+{
+"series":"WEC",
+"title":"Qatar 1812 km",
+"date":"2027-03-27",
+"endDate":"2027-03-27",
+"location":"Losail International Circuit, Lusail",
+"source_series":"WEC",
+"groups":[
+"Cars"
+],
+"disc":"Endurance & GT"
+},
+{
+"series":"MXGP",
+"title":"MXGP of Italy",
+"date":"2027-03-28",
+"endDate":"2027-03-28",
+"location":"Montevarchi",
+"source_series":"MXGP",
+"groups":[
+"Bikes"
+],
+"disc":"MX"
+},
+{
+"series":"Supercars",
+"title":"7",
+"date":"2027-04-01",
+"endDate":"2027-04-04",
+"location":"Albert Park Circuit, Albert Park, Victoria",
+"source_series":"Supercars",
+"groups":[
+"Cars"
+],
+"disc":"Tin-tops"
+},
+{
+"series":"Supercars",
+"title":"8",
+"date":"2027-04-01",
+"endDate":"2027-04-04",
+"location":"Albert Park Circuit, Albert Park, Victoria",
+"source_series":"Supercars",
+"groups":[
+"Cars"
+],
+"disc":"Tin-tops"
+},
+{
+"series":"Supercars",
+"title":"9",
+"date":"2027-04-01",
+"endDate":"2027-04-04",
+"location":"Albert Park Circuit, Albert Park, Victoria",
+"source_series":"Supercars",
+"groups":[
+"Cars"
+],
+"disc":"Tin-tops"
+},
+{
+"series":"Supercars",
+"title":"10",
+"date":"2027-04-01",
+"endDate":"2027-04-04",
+"location":"Albert Park Circuit, Albert Park, Victoria",
+"source_series":"Supercars",
+"groups":[
+"Cars"
+],
+"disc":"Tin-tops"
+},
+{
+"series":"MotoGP",
+"title":"Brazil GP",
+"date":"2027-04-02",
+"endDate":"2027-04-04",
+"location":"Autódromo Internacional de Goiânia – Ayrton Senna, Brazil",
+"source_series":"MotoGP",
+"groups":[
+"Bikes"
+],
+"disc":"Circuit"
+},
+{
+"series":"WorldWCR",
+"title":"Circuit Ricardo Tormo",
+"date":"2027-04-02",
+"endDate":"2027-04-04",
+"location":"",
+"source_series":"WorldWCR",
+"groups":[
+"Bikes"
+],
+"disc":"Circuit"
+},
+{
+"series":"Formula 3",
+"title":"Albert Park Circuit , Melbourne",
+"date":"2027-04-03",
+"endDate":"2027-04-03",
+"location":"",
+"source_series":"Formula 3",
+"groups":[
+"Cars"
+],
+"disc":"Open-wheel"
+},
+{
+"series":"Formula E",
+"title":"Sanya Street Circuit",
+"date":"2027-04-03",
+"endDate":"2027-04-03",
+"location":"China",
+"source_series":"Formula E",
+"groups":[
+"Cars"
+],
+"disc":"Open-wheel"
+},
+{
+"series":"Super GT",
+"title":"Okayama GT 300 km Race",
+"date":"2027-04-03",
+"endDate":"2027-04-04",
+"location":"Okayama International Circuit, Mimasaka , Okayama Prefecture",
+"source_series":"Super GT",
+"groups":[
+"Cars"
+],
+"disc":"Endurance & GT"
+},
+{
+"series":"MXGP",
+"title":"MXGP of Sardegna",
+"date":"2027-04-04",
+"endDate":"2027-04-04",
+"location":"Riola Sardo",
+"source_series":"MXGP",
+"groups":[
+"Bikes"
+],
+"disc":"MX"
+},
+{
+"series":"IndyCar",
+"title":"Children's of Alabama Indy Grand Prix",
+"date":"2027-04-04",
+"endDate":"2027-04-04",
+"location":"R Barber Motorsports Park, Birmingham, Alabama",
+"source_series":"IndyCar",
+"groups":[
+"Cars"
+],
+"disc":"Open-wheel"
+},
+{
+"series":"NASCAR Cup",
+"title":"Goodyear 400",
+"date":"2027-04-04",
+"endDate":"2027-04-04",
+"location":"O Darlington Raceway, Darlington, South Carolina",
+"source_series":"NASCAR Cup",
+"groups":[
+"Cars"
+],
+"disc":"Tin-tops"
+},
+{
+"series":"WRC",
+"title":"Croatia Rally",
+"date":"2027-04-08",
+"endDate":"2027-04-08",
+"location":"",
+"source_series":"WRC",
+"groups":[
+"Cars"
+],
+"disc":"Rally"
+},
+{
+"series":"MotoGP",
+"title":"Argentina GP",
+"date":"2027-04-09",
+"endDate":"2027-04-11",
+"location":"Autódromo Oscar y Juan Gálvez, Argentina",
+"source_series":"MotoGP",
+"groups":[
+"Bikes"
+],
+"disc":"Circuit"
+},
+{
+"series":"BTCC",
+"title":"Donington Park (National Circuit, Leicestershire )",
+"date":"2027-04-10",
+"endDate":"2027-04-11",
+"location":"",
+"source_series":"BTCC",
+"groups":[
+"Cars"
+],
+"disc":"Tin-tops"
+},
+{
+"series":"WEC",
+"title":"6 Hours of Imola",
+"date":"2027-04-11",
+"endDate":"2027-04-11",
+"location":"Imola Circuit, Imola",
+"source_series":"WEC",
+"groups":[
+"Cars"
+],
+"disc":"Endurance & GT"
+},
+{
+"series":"NASCAR Cup",
+"title":"Food City 500",
+"date":"2027-04-11",
+"endDate":"2027-04-11",
+"location":"O Bristol Motor Speedway, Bristol, Tennessee",
+"source_series":"NASCAR Cup",
+"groups":[
+"Cars"
+],
+"disc":"Tin-tops"
+},
+{
+"series":"GT World Challenge Europe",
+"title":"Circuit Paul Ricard",
+"date":"2027-04-15",
+"endDate":"2027-04-18",
+"location":"",
+"source_series":"GT World Challenge Europe",
+"groups":[
+"Cars"
+],
+"disc":"Endurance & GT"
+},
+{
+"series":"Formula E",
+"title":"Jeddah Corniche Circuit",
+"date":"2027-04-16",
+"endDate":"2027-04-16",
+"location":"Saudi Arabia",
+"source_series":"Formula E",
+"groups":[
+"Cars"
+],
+"disc":"Open-wheel"
+},
+{
+"series":"Formula E",
+"title":"Jeddah Corniche Circuit",
+"date":"2027-04-17",
+"endDate":"2027-04-17",
+"location":"Saudi Arabia",
+"source_series":"Formula E",
+"groups":[
+"Cars"
+],
+"disc":"Open-wheel"
+},
+{
+"series":"Super Formula",
+"title":"Mobility Resort Motegi",
+"date":"2027-04-17",
+"endDate":"2027-04-18",
+"location":"Motegi , Tochigi",
+"source_series":"Super Formula",
+"groups":[
+"Cars"
+],
+"disc":"Open-wheel"
+},
+{
+"series":"IMSA",
+"title":"Acura Grand Prix of Long Beach",
+"date":"2027-04-17",
+"endDate":"2027-04-17",
+"location":"Long Beach Street Circuit, Long Beach, California",
+"source_series":"IMSA",
+"groups":[
+"Cars"
+],
+"disc":"Endurance & GT"
+},
+{
+"series":"MXGP",
+"title":"MXGP of Extremadura",
+"date":"2027-04-18",
+"endDate":"2027-04-18",
+"location":"Mérida",
+"source_series":"MXGP",
+"groups":[
+"Bikes"
+],
+"disc":"MX"
+},
+{
+"series":"IndyCar",
+"title":"Grand Prix of Long Beach",
+"date":"2027-04-18",
+"endDate":"2027-04-18",
+"location":"S Streets of Long Beach, Long Beach, California",
+"source_series":"IndyCar",
+"groups":[
+"Cars"
+],
+"disc":"Open-wheel"
+},
+{
+"series":"NASCAR Cup",
+"title":"Cook Out 400",
+"date":"2027-04-18",
+"endDate":"2027-04-18",
+"location":"O Martinsville Speedway, Ridgeway, Virginia",
+"source_series":"NASCAR Cup",
+"groups":[
+"Cars"
+],
+"disc":"Tin-tops"
+},
+{
+"series":"MotoGP",
+"title":"United States GP",
+"date":"2027-04-23",
+"endDate":"2027-04-25",
+"location":"Circuit Of The Americas, United States",
+"source_series":"MotoGP",
+"groups":[
+"Bikes"
+],
+"disc":"Circuit"
+},
+{
+"series":"DTM",
+"title":"Red Bull Ring",
+"date":"2027-04-24",
+"endDate":"2027-04-24",
+"location":"Spielberg , Styria",
+"source_series":"DTM",
+"groups":[
+"Cars"
+],
+"disc":"Tin-tops"
+},
+{
+"series":"MXGP",
+"title":"MXGP of Trentino",
+"date":"2027-04-25",
+"endDate":"2027-04-25",
+"location":"Pietramurata",
+"source_series":"MXGP",
+"groups":[
+"Bikes"
+],
+"disc":"MX"
+},
+{
+"series":"WEC",
+"title":"6 Hours of Silverstone",
+"date":"2027-04-25",
+"endDate":"2027-04-25",
+"location":"Silverstone Circuit, Silverstone",
+"source_series":"WEC",
+"groups":[
+"Cars"
+],
+"disc":"Endurance & GT"
+},
+{
+"series":"NASCAR Cup",
+"title":"Jack Link's 500",
+"date":"2027-04-25",
+"endDate":"2027-04-25",
+"location":"O Talladega Superspeedway, Lincoln, Alabama",
+"source_series":"NASCAR Cup",
+"groups":[
+"Cars"
+],
+"disc":"Tin-tops"
+},
+{
+"series":"Speedway GP",
+"title":"Goričan , Croatia Donji Kraljevec",
+"date":"2027-05-01",
+"endDate":"2027-05-01",
+"location":"",
+"source_series":"Speedway GP",
+"groups":[
+"Bikes"
+],
+"disc":"Speedway"
+},
+{
+"series":"Formula E",
+"title":"Circuit de Monaco",
+"date":"2027-05-01",
+"endDate":"2027-05-01",
+"location":"Monaco",
+"source_series":"Formula E",
+"groups":[
+"Cars"
+],
+"disc":"Open-wheel"
+},
+{
+"series":"GT World Challenge Europe",
+"title":"Brands Hatch",
+"date":"2027-05-01",
+"endDate":"2027-05-02",
+"location":"",
+"source_series":"GT World Challenge Europe",
+"groups":[
+"Cars"
+],
+"disc":"Endurance & GT"
+},
+{
+"series":"MXGP",
+"title":"MXGP of China",
+"date":"2027-05-02",
+"endDate":"2027-05-02",
+"location":"Shanghai",
+"source_series":"MXGP",
+"groups":[
+"Bikes"
+],
+"disc":"MX"
+},
+{
+"series":"Formula E",
+"title":"Circuit de Monaco",
+"date":"2027-05-02",
+"endDate":"2027-05-02",
+"location":"Monaco",
+"source_series":"Formula E",
+"groups":[
+"Cars"
+],
+"disc":"Open-wheel"
+},
+{
+"series":"IMSA",
+"title":"StubHub Monterey SportsCar Championship",
+"date":"2027-05-02",
+"endDate":"2027-05-02",
+"location":"WeatherTech Raceway Laguna Seca, Monterey, California",
+"source_series":"IMSA",
+"groups":[
+"Cars"
+],
+"disc":"Endurance & GT"
+},
+{
+"series":"NASCAR Cup",
+"title":"Würth 400",
+"date":"2027-05-02",
+"endDate":"2027-05-02",
+"location":"O Texas Motor Speedway, Fort Worth, Texas",
+"source_series":"NASCAR Cup",
+"groups":[
+"Cars"
+],
+"disc":"Tin-tops"
+},
+{
+"series":"Super GT",
+"title":"Fuji GT 3 Hours Race GW Special",
+"date":"2027-05-03",
+"endDate":"2027-05-04",
+"location":"Fuji Speedway, Oyama , Shizuoka Prefecture",
+"source_series":"Super GT",
+"groups":[
+"Cars"
+],
+"disc":"Endurance & GT"
+},
+{
+"series":"WRC",
+"title":"Rally Islas Canarias",
+"date":"2027-05-06",
+"endDate":"2027-05-06",
+"location":"",
+"source_series":"WRC",
+"groups":[
+"Cars"
+],
+"disc":"Rally"
+},
+{
+"series":"MotoGP",
+"title":"Spain GP",
+"date":"2027-05-07",
+"endDate":"2027-05-09",
+"location":"Circuito de Jerez - Ángel Nieto, Spain",
+"source_series":"MotoGP",
+"groups":[
+"Bikes"
+],
+"disc":"Circuit"
+},
+{
+"series":"Supercars",
+"title":"11",
+"date":"2027-05-07",
+"endDate":"2027-05-09",
+"location":"Euromarque Motorsport Park, Christchurch , Canterbury Region",
+"source_series":"Supercars",
+"groups":[
+"Cars"
+],
+"disc":"Tin-tops"
+},
+{
+"series":"Supercars",
+"title":"12",
+"date":"2027-05-07",
+"endDate":"2027-05-09",
+"location":"Euromarque Motorsport Park, Christchurch , Canterbury Region",
+"source_series":"Supercars",
+"groups":[
+"Cars"
+],
+"disc":"Tin-tops"
+},
+{
+"series":"Supercars",
+"title":"13",
+"date":"2027-05-07",
+"endDate":"2027-05-09",
+"location":"Euromarque Motorsport Park, Christchurch , Canterbury Region",
+"source_series":"Supercars",
+"groups":[
+"Cars"
+],
+"disc":"Tin-tops"
+},
+{
+"series":"Formula E",
+"title":"Tempelhof Airport Street Circuit",
+"date":"2027-05-08",
+"endDate":"2027-05-08",
+"location":"Germany",
+"source_series":"Formula E",
+"groups":[
+"Cars"
+],
+"disc":"Open-wheel"
+},
+{
+"series":"IndyCar",
+"title":"TBA",
+"date":"2027-05-08",
+"endDate":"2027-05-08",
+"location":"O Kansas Speedway, Kansas City, Kansas",
+"source_series":"IndyCar",
+"groups":[
+"Cars"
+],
+"disc":"Open-wheel"
+},
+{
+"series":"BTCC",
+"title":"Brands Hatch (Indy Circuit, Kent )",
+"date":"2027-05-08",
+"endDate":"2027-05-09",
+"location":"",
+"source_series":"BTCC",
+"groups":[
+"Cars"
+],
+"disc":"Tin-tops"
+},
+{
+"series":"DTM",
+"title":"Motorsport Arena Oschersleben",
+"date":"2027-05-08",
+"endDate":"2027-05-08",
+"location":"Oschersleben , Saxony-Anhalt",
+"source_series":"DTM",
+"groups":[
+"Cars"
+],
+"disc":"Tin-tops"
+},
+{
+"series":"Formula E",
+"title":"Tempelhof Airport Street Circuit",
+"date":"2027-05-09",
+"endDate":"2027-05-09",
+"location":"Germany",
+"source_series":"Formula E",
+"groups":[
+"Cars"
+],
+"disc":"Open-wheel"
+},
+{
+"series":"NASCAR Cup",
+"title":"AdventHealth 400",
+"date":"2027-05-09",
+"endDate":"2027-05-09",
+"location":"O Kansas Speedway, Kansas City, Kansas",
+"source_series":"NASCAR Cup",
+"groups":[
+"Cars"
+],
+"disc":"Tin-tops"
+},
+{
+"series":"MotoGP",
+"title":"France GP",
+"date":"2027-05-14",
+"endDate":"2027-05-16",
+"location":"Le Mans, France",
+"source_series":"MotoGP",
+"groups":[
+"Bikes"
+],
+"disc":"Circuit"
+},
+{
+"series":"Supercars",
+"title":"14",
+"date":"2027-05-14",
+"endDate":"2027-05-16",
+"location":"Taupō International Motorsport Park, Taupō , Waikato Region",
+"source_series":"Supercars",
+"groups":[
+"Cars"
+],
+"disc":"Tin-tops"
+},
+{
+"series":"Supercars",
+"title":"15",
+"date":"2027-05-14",
+"endDate":"2027-05-16",
+"location":"Taupō International Motorsport Park, Taupō , Waikato Region",
+"source_series":"Supercars",
+"groups":[
+"Cars"
+],
+"disc":"Tin-tops"
+},
+{
+"series":"Supercars",
+"title":"16",
+"date":"2027-05-14",
+"endDate":"2027-05-16",
+"location":"Taupō International Motorsport Park, Taupō , Waikato Region",
+"source_series":"Supercars",
+"groups":[
+"Cars"
+],
+"disc":"Tin-tops"
+},
+{
+"series":"Speedway GP",
+"title":"Warsaw , Poland Stadion Narodowy",
+"date":"2027-05-15",
+"endDate":"2027-05-15",
+"location":"",
+"source_series":"Speedway GP",
+"groups":[
+"Bikes"
+],
+"disc":"Speedway"
+},
+{
+"series":"IndyCar",
+"title":"Sonsio Grand Prix",
+"date":"2027-05-15",
+"endDate":"2027-05-15",
+"location":"R Indianapolis Motor Speedway Road Course, Speedway, Indiana",
+"source_series":"IndyCar",
+"groups":[
+"Cars"
+],
+"disc":"Open-wheel"
+},
+{
+"series":"Super Formula",
+"title":"Autopolis",
+"date":"2027-05-15",
+"endDate":"2027-05-16",
+"location":"Hita , Oita",
+"source_series":"Super Formula",
+"groups":[
+"Cars"
+],
+"disc":"Open-wheel"
+},
+{
+"series":"WEC",
+"title":"6 Hours of Spa-Francorchamps",
+"date":"2027-05-15",
+"endDate":"2027-05-15",
+"location":"Circuit de Spa-Francorchamps, Stavelot",
+"source_series":"WEC",
+"groups":[
+"Cars"
+],
+"disc":"Endurance & GT"
+},
+{
+"series":"NASCAR Cup",
+"title":"Ecosave 400",
+"date":"2027-05-16",
+"endDate":"2027-05-16",
+"location":"O Dover Motor Speedway, Dover, Delaware",
+"source_series":"NASCAR Cup",
+"groups":[
+"Cars"
+],
+"disc":"Tin-tops"
+},
+{
+"series":"GT World Challenge Europe",
+"title":"Imola Circuit",
+"date":"2027-05-21",
+"endDate":"2027-05-23",
+"location":"",
+"source_series":"GT World Challenge Europe",
+"groups":[
+"Cars"
+],
+"disc":"Endurance & GT"
+},
+{
+"series":"Formula 3",
+"title":"Circuit Gilles Villeneuve , Montreal",
+"date":"2027-05-22",
+"endDate":"2027-05-22",
+"location":"",
+"source_series":"Formula 3",
+"groups":[
+"Cars"
+],
+"disc":"Open-wheel"
+},
+{
+"series":"MXGP",
+"title":"MXGP of Portugal",
+"date":"2027-05-23",
+"endDate":"2027-05-23",
+"location":"Águeda",
+"source_series":"MXGP",
+"groups":[
+"Bikes"
+],
+"disc":"MX"
+},
+{
+"series":"NASCAR Cup",
+"title":"NASCAR All-Star Race",
+"date":"2027-05-23",
+"endDate":"2027-05-23",
+"location":"O North Wilkesboro Speedway, North Wilkesboro, North Carolina",
+"source_series":"NASCAR Cup",
+"groups":[
+"Cars"
+],
+"disc":"Tin-tops"
+},
+{
+"series":"MotoGP",
+"title":"Italy GP",
+"date":"2027-05-28",
+"endDate":"2027-05-30",
+"location":"Autodromo Internazionale del Mugello, Italy",
+"source_series":"MotoGP",
+"groups":[
+"Bikes"
+],
+"disc":"Circuit"
+},
+{
+"series":"Speedway GP",
+"title":"Prague , Czech Republic Markéta Stadium",
+"date":"2027-05-29",
+"endDate":"2027-05-29",
+"location":"",
+"source_series":"Speedway GP",
+"groups":[
+"Bikes"
+],
+"disc":"Speedway"
+},
+{
+"series":"Formula E",
+"title":"Brands Hatch",
+"date":"2027-05-29",
+"endDate":"2027-05-29",
+"location":"United Kingdom",
+"source_series":"Formula E",
+"groups":[
+"Cars"
+],
+"disc":"Open-wheel"
+},
+{
+"series":"BTCC",
+"title":"Snetterton Motor Racing Circuit (300 Circuit, Norfolk )",
+"date":"2027-05-29",
+"endDate":"2027-05-30",
+"location":"",
+"source_series":"BTCC",
+"groups":[
+"Cars"
+],
+"disc":"Tin-tops"
+},
+{
+"series":"MXGP",
+"title":"MXGP of France",
+"date":"2027-05-30",
+"endDate":"2027-05-30",
+"location":"Saint-Jean-d'Angély",
+"source_series":"MXGP",
+"groups":[
+"Bikes"
+],
+"disc":"MX"
+},
+{
+"series":"Formula E",
+"title":"Brands Hatch",
+"date":"2027-05-30",
+"endDate":"2027-05-30",
+"location":"United Kingdom",
+"source_series":"Formula E",
+"groups":[
+"Cars"
+],
+"disc":"Open-wheel"
+},
+{
+"series":"IndyCar",
+"title":"111th Running of the Indianapolis 500",
+"date":"2027-05-30",
+"endDate":"2027-05-30",
+"location":"O Indianapolis Motor Speedway, Speedway, Indiana",
+"source_series":"IndyCar",
+"groups":[
+"Cars"
+],
+"disc":"Open-wheel"
+},
+{
+"series":"NASCAR Cup",
+"title":"Coca-Cola 600",
+"date":"2027-05-30",
+"endDate":"2027-05-30",
+"location":"O Charlotte Motor Speedway, Concord, North Carolina",
+"source_series":"NASCAR Cup",
+"groups":[
+"Cars"
+],
+"disc":"Tin-tops"
+},
+{
+"series":"WRC",
+"title":"Rally Japan",
+"date":"2027-06-03",
+"endDate":"2027-06-03",
+"location":"",
+"source_series":"WRC",
+"groups":[
+"Cars"
+],
+"disc":"Rally"
+},
+{
+"series":"WorldWCR",
+"title":"Autodrom Most",
+"date":"2027-06-04",
+"endDate":"2027-06-06",
+"location":"",
+"source_series":"WorldWCR",
+"groups":[
+"Bikes"
+],
+"disc":"Circuit"
+},
+{
+"series":"Formula 3",
+"title":"Circuit de Monaco , Monaco",
+"date":"2027-06-05",
+"endDate":"2027-06-05",
+"location":"",
+"source_series":"Formula 3",
+"groups":[
+"Cars"
+],
+"disc":"Open-wheel"
+},
+{
+"series":"IMSA",
+"title":"Chevrolet Detroit Sports Car Classic",
+"date":"2027-06-05",
+"endDate":"2027-06-05",
+"location":"Detroit Street Circuit, Detroit, Michigan",
+"source_series":"IMSA",
+"groups":[
+"Cars"
+],
+"disc":"Endurance & GT"
+},
+{
+"series":"IndyCar",
+"title":"Chevrolet Detroit Grand Prix",
+"date":"2027-06-06",
+"endDate":"2027-06-06",
+"location":"S Streets of Detroit, Detroit, Michigan",
+"source_series":"IndyCar",
+"groups":[
+"Cars"
+],
+"disc":"Open-wheel"
+},
+{
+"series":"NASCAR Cup",
+"title":"Cracker Barrel 400",
+"date":"2027-06-06",
+"endDate":"2027-06-06",
+"location":"O Nashville Superspeedway, Lebanon, Tennessee",
+"source_series":"NASCAR Cup",
+"groups":[
+"Cars"
+],
+"disc":"Tin-tops"
+},
+{
+"series":"MotoGP",
+"title":"Catalonia GP",
+"date":"2027-06-11",
+"endDate":"2027-06-13",
+"location":"Circuit de Barcelona-Catalunya, Spain",
+"source_series":"MotoGP",
+"groups":[
+"Bikes"
+],
+"disc":"Circuit"
+},
+{
+"series":"WEC",
+"title":"24 Hours of Le Mans",
+"date":"2027-06-12",
+"endDate":"2027-06-13",
+"location":"Circuit de la Sarthe, Le Mans",
+"source_series":"WEC",
+"groups":[
+"Cars"
+],
+"disc":"Endurance & GT"
+},
+{
+"series":"BTCC",
+"title":"Oulton Park (Island Circuit, Cheshire )",
+"date":"2027-06-12",
+"endDate":"2027-06-13",
+"location":"",
+"source_series":"BTCC",
+"groups":[
+"Cars"
+],
+"disc":"Tin-tops"
+},
+{
+"series":"MXGP",
+"title":"MXGP of Latvia",
+"date":"2027-06-13",
+"endDate":"2027-06-13",
+"location":"Ķegums",
+"source_series":"MXGP",
+"groups":[
+"Bikes"
+],
+"disc":"MX"
+},
+{
+"series":"IndyCar",
+"title":"Bommarito Automotive Group 500",
+"date":"2027-06-13",
+"endDate":"2027-06-13",
+"location":"O World Wide Technology Raceway, Madison, Illinois",
+"source_series":"IndyCar",
+"groups":[
+"Cars"
+],
+"disc":"Open-wheel"
+},
+{
+"series":"NASCAR Cup",
+"title":"The Great American Getaway 400",
+"date":"2027-06-13",
+"endDate":"2027-06-13",
+"location":"O Pocono Raceway, Blakeslee, Pennsylvania",
+"source_series":"NASCAR Cup",
+"groups":[
+"Cars"
+],
+"disc":"Tin-tops"
+},
+{
+"series":"WorldWCR",
+"title":"Misano World Circuit Marco Simoncelli",
+"date":"2027-06-18",
+"endDate":"2027-06-20",
+"location":"",
+"source_series":"WorldWCR",
+"groups":[
+"Bikes"
+],
+"disc":"Circuit"
+},
+{
+"series":"Formula E",
+"title":"Circuit Zandvoort",
+"date":"2027-06-18",
+"endDate":"2027-06-18",
+"location":"Netherlands",
+"source_series":"Formula E",
+"groups":[
+"Cars"
+],
+"disc":"Open-wheel"
+},
+{
+"series":"Super GT",
+"title":"Sepang GT 300 km Race",
+"date":"2027-06-18",
+"endDate":"2027-06-19",
+"location":"Sepang International Circuit, Sepang , Selangor , Malaysia",
+"source_series":"Super GT",
+"groups":[
+"Cars"
+],
+"disc":"Endurance & GT"
+},
+{
+"series":"Supercars",
+"title":"17",
+"date":"2027-06-18",
+"endDate":"2027-06-20",
+"location":"Hidden Valley Raceway, Darwin, Northern Territory",
+"source_series":"Supercars",
+"groups":[
+"Cars"
+],
+"disc":"Tin-tops"
+},
+{
+"series":"Supercars",
+"title":"18",
+"date":"2027-06-18",
+"endDate":"2027-06-20",
+"location":"Hidden Valley Raceway, Darwin, Northern Territory",
+"source_series":"Supercars",
+"groups":[
+"Cars"
+],
+"disc":"Tin-tops"
+},
+{
+"series":"Supercars",
+"title":"19",
+"date":"2027-06-18",
+"endDate":"2027-06-20",
+"location":"Hidden Valley Raceway, Darwin, Northern Territory",
+"source_series":"Supercars",
+"groups":[
+"Cars"
+],
+"disc":"Tin-tops"
+},
+{
+"series":"Formula E",
+"title":"Circuit Zandvoort",
+"date":"2027-06-19",
+"endDate":"2027-06-19",
+"location":"Netherlands",
+"source_series":"Formula E",
+"groups":[
+"Cars"
+],
+"disc":"Open-wheel"
+},
+{
+"series":"DTM",
+"title":"Lausitzring",
+"date":"2027-06-19",
+"endDate":"2027-06-19",
+"location":"Klettwitz , Brandenburg",
+"source_series":"DTM",
+"groups":[
+"Cars"
+],
+"disc":"Tin-tops"
+},
+{
+"series":"MXGP",
+"title":"MXGP of Germany",
+"date":"2027-06-20",
+"endDate":"2027-06-20",
+"location":"Teutschenthal",
+"source_series":"MXGP",
+"groups":[
+"Bikes"
+],
+"disc":"MX"
+},
+{
+"series":"NASCAR Cup",
+"title":"FireKeepers Casino 400",
+"date":"2027-06-20",
+"endDate":"2027-06-20",
+"location":"O Michigan International Speedway, Brooklyn, Michigan",
+"source_series":"NASCAR Cup",
+"groups":[
+"Cars"
+],
+"disc":"Tin-tops"
+},
+{
+"series":"GT World Challenge Europe",
+"title":"Circuit de Spa-Francorchamps",
+"date":"2027-06-24",
+"endDate":"2027-06-27",
+"location":"",
+"source_series":"GT World Challenge Europe",
+"groups":[
+"Cars"
+],
+"disc":"Endurance & GT"
+},
+{
+"series":"WRC",
+"title":"Acropolis Rally Greece",
+"date":"2027-06-24",
+"endDate":"2027-06-24",
+"location":"",
+"source_series":"WRC",
+"groups":[
+"Cars"
+],
+"disc":"Rally"
+},
+{
+"series":"MotoGP",
+"title":"Netherlands GP",
+"date":"2027-06-25",
+"endDate":"2027-06-27",
+"location":"TT Circuit Assen, Netherlands",
+"source_series":"MotoGP",
+"groups":[
+"Bikes"
+],
+"disc":"Circuit"
+},
+{
+"series":"Formula E",
+"title":"Circuito del Jarama",
+"date":"2027-06-26",
+"endDate":"2027-06-26",
+"location":"Spain",
+"source_series":"Formula E",
+"groups":[
+"Cars"
+],
+"disc":"Open-wheel"
+},
+{
+"series":"Super Formula",
+"title":"Sportsland SUGO",
+"date":"2027-06-26",
+"endDate":"2027-06-27",
+"location":"Shibata , Miyagi",
+"source_series":"Super Formula",
+"groups":[
+"Cars"
+],
+"disc":"Open-wheel"
+},
+{
+"series":"MXGP",
+"title":"MXGP of Great Britain",
+"date":"2027-06-27",
+"endDate":"2027-06-27",
+"location":"Foxhill",
+"source_series":"MXGP",
+"groups":[
+"Bikes"
+],
+"disc":"MX"
+},
+{
+"series":"Formula E",
+"title":"Circuito del Jarama",
+"date":"2027-06-27",
+"endDate":"2027-06-27",
+"location":"Spain",
+"source_series":"Formula E",
+"groups":[
+"Cars"
+],
+"disc":"Open-wheel"
+},
+{
+"series":"IndyCar",
+"title":"XPEL Grand Prix at Road America",
+"date":"2027-06-27",
+"endDate":"2027-06-27",
+"location":"R Road America, Elkhart Lake, Wisconsin",
+"source_series":"IndyCar",
+"groups":[
+"Cars"
+],
+"disc":"Open-wheel"
+},
+{
+"series":"IMSA",
+"title":"Sahlen's Six Hours of The Glen",
+"date":"2027-06-27",
+"endDate":"2027-06-27",
+"location":"Watkins Glen International, Watkins Glen, New York",
+"source_series":"IMSA",
+"groups":[
+"Cars"
+],
+"disc":"Endurance & GT"
+},
+{
+"series":"NASCAR Cup",
+"title":"eero 400",
+"date":"2027-06-27",
+"endDate":"2027-06-27",
+"location":"O Chicagoland Speedway, Joliet, Illinois",
+"source_series":"NASCAR Cup",
+"groups":[
+"Cars"
+],
+"disc":"Tin-tops"
+},
+{
+"series":"Speedway GP",
+"title":"Wrocław , Poland Olympic Stadium",
+"date":"2027-07-03",
+"endDate":"2027-07-03",
+"location":"",
+"source_series":"Speedway GP",
+"groups":[
+"Bikes"
+],
+"disc":"Speedway"
+},
+{
+"series":"Formula 3",
+"title":"Silverstone Circuit , Silverstone",
+"date":"2027-07-03",
+"endDate":"2027-07-03",
+"location":"",
+"source_series":"Formula 3",
+"groups":[
+"Cars"
+],
+"disc":"Open-wheel"
+},
+{
+"series":"DTM",
+"title":"Norisring",
+"date":"2027-07-03",
+"endDate":"2027-07-03",
+"location":"Nuremberg , Bavaria",
+"source_series":"DTM",
+"groups":[
+"Cars"
+],
+"disc":"Tin-tops"
+},
+{
+"series":"IndyCar",
+"title":"Honda Indy 200 at Mid-Ohio",
+"date":"2027-07-04",
+"endDate":"2027-07-04",
+"location":"R Mid-Ohio Sports Car Course, Lexington, Ohio",
+"source_series":"IndyCar",
+"groups":[
+"Cars"
+],
+"disc":"Open-wheel"
+},
+{
+"series":"NASCAR Cup",
+"title":"Iowa Corn 350",
+"date":"2027-07-04",
+"endDate":"2027-07-04",
+"location":"O Iowa Speedway, Newton, Iowa",
+"source_series":"NASCAR Cup",
+"groups":[
+"Cars"
+],
+"disc":"Tin-tops"
+},
+{
+"series":"WRC",
+"title":"Rally d'Italia",
+"date":"2027-07-08",
+"endDate":"2027-07-08",
+"location":"",
+"source_series":"WRC",
+"groups":[
+"Cars"
+],
+"disc":"Rally"
+},
+{
+"series":"MotoGP",
+"title":"Germany GP",
+"date":"2027-07-09",
+"endDate":"2027-07-11",
+"location":"Sachsenring, Germany",
+"source_series":"MotoGP",
+"groups":[
+"Bikes"
+],
+"disc":"Circuit"
+},
+{
+"series":"Supercars",
+"title":"20",
+"date":"2027-07-09",
+"endDate":"2027-07-11",
+"location":"Reid Park Street Circuit, Townsville , Queensland",
+"source_series":"Supercars",
+"groups":[
+"Cars"
+],
+"disc":"Tin-tops"
+},
+{
+"series":"Supercars",
+"title":"21",
+"date":"2027-07-09",
+"endDate":"2027-07-11",
+"location":"Reid Park Street Circuit, Townsville , Queensland",
+"source_series":"Supercars",
+"groups":[
+"Cars"
+],
+"disc":"Tin-tops"
+},
+{
+"series":"Supercars",
+"title":"22",
+"date":"2027-07-09",
+"endDate":"2027-07-11",
+"location":"Reid Park Street Circuit, Townsville , Queensland",
+"source_series":"Supercars",
+"groups":[
+"Cars"
+],
+"disc":"Tin-tops"
+},
+{
+"series":"Formula 3",
+"title":"Red Bull Ring , Spielberg",
+"date":"2027-07-10",
+"endDate":"2027-07-10",
+"location":"",
+"source_series":"Formula 3",
+"groups":[
+"Cars"
+],
+"disc":"Open-wheel"
+},
+{
+"series":"Formula E",
+"title":"Shanghai International Circuit",
+"date":"2027-07-10",
+"endDate":"2027-07-10",
+"location":"China",
+"source_series":"Formula E",
+"groups":[
+"Cars"
+],
+"disc":"Open-wheel"
+},
+{
+"series":"Formula E",
+"title":"Shanghai International Circuit",
+"date":"2027-07-11",
+"endDate":"2027-07-11",
+"location":"China",
+"source_series":"Formula E",
+"groups":[
+"Cars"
+],
+"disc":"Open-wheel"
+},
+{
+"series":"WEC",
+"title":"6 Hours of São Paulo",
+"date":"2027-07-11",
+"endDate":"2027-07-11",
+"location":"Interlagos Circuit, São Paulo",
+"source_series":"WEC",
+"groups":[
+"Cars"
+],
+"disc":"Endurance & GT"
+},
+{
+"series":"IMSA",
+"title":"Chevrolet Grand Prix",
+"date":"2027-07-11",
+"endDate":"2027-07-11",
+"location":"Canadian Tire Motorsport Park, Bowmanville, Ontario",
+"source_series":"IMSA",
+"groups":[
+"Cars"
+],
+"disc":"Endurance & GT"
+},
+{
+"series":"NASCAR Cup",
+"title":"Toyota/Save Mart 350",
+"date":"2027-07-11",
+"endDate":"2027-07-11",
+"location":"R Sonoma Raceway, Sonoma, California",
+"source_series":"NASCAR Cup",
+"groups":[
+"Cars"
+],
+"disc":"Tin-tops"
+},
+{
+"series":"MotoGP",
+"title":"Czechia GP",
+"date":"2027-07-16",
+"endDate":"2027-07-18",
+"location":"CREDITAS Autodrom Brno, Czechia",
+"source_series":"MotoGP",
+"groups":[
+"Bikes"
+],
+"disc":"Circuit"
+},
+{
+"series":"GT World Challenge Europe",
+"title":"Misano World Circuit",
+"date":"2027-07-16",
+"endDate":"2027-07-18",
+"location":"",
+"source_series":"GT World Challenge Europe",
+"groups":[
+"Cars"
+],
+"disc":"Endurance & GT"
+},
+{
+"series":"Speedway GP",
+"title":"Riga , Latvia Riga Speedway Stadium",
+"date":"2027-07-17",
+"endDate":"2027-07-17",
+"location":"",
+"source_series":"Speedway GP",
+"groups":[
+"Bikes"
+],
+"disc":"Speedway"
+},
+{
+"series":"Super Formula",
+"title":"Fuji Speedway",
+"date":"2027-07-17",
+"endDate":"2027-07-18",
+"location":"Oyama , Shizuoka",
+"source_series":"Super Formula",
+"groups":[
+"Cars"
+],
+"disc":"Open-wheel"
+},
+{
+"series":"IndyCar",
+"title":"IndyCar Grand Prix of Barcelona",
+"date":"2027-07-18",
+"endDate":"2027-07-18",
+"location":"R Circuit de Barcelona-Catalunya, Montmeló , Barcelona",
+"source_series":"IndyCar",
+"groups":[
+"Cars"
+],
+"disc":"Open-wheel"
+},
+{
+"series":"NASCAR Cup",
+"title":"Dollar Tree 400",
+"date":"2027-07-18",
+"endDate":"2027-07-18",
+"location":"O EchoPark Speedway, Hampton, Georgia",
+"source_series":"NASCAR Cup",
+"groups":[
+"Cars"
+],
+"disc":"Tin-tops"
+},
+{
+"series":"WRC",
+"title":"Rally Estonia",
+"date":"2027-07-22",
+"endDate":"2027-07-22",
+"location":"",
+"source_series":"WRC",
+"groups":[
+"Cars"
+],
+"disc":"Rally"
+},
+{
+"series":"Formula E",
+"title":"Tokyo Street Circuit",
+"date":"2027-07-24",
+"endDate":"2027-07-24",
+"location":"Japan",
+"source_series":"Formula E",
+"groups":[
+"Cars"
+],
+"disc":"Open-wheel"
+},
+{
+"series":"BTCC",
+"title":"Thruxton Circuit ( Hampshire )",
+"date":"2027-07-24",
+"endDate":"2027-07-25",
+"location":"",
+"source_series":"BTCC",
+"groups":[
+"Cars"
+],
+"disc":"Tin-tops"
+},
+{
+"series":"MXGP",
+"title":"MXGP of Czech Republic",
+"date":"2027-07-25",
+"endDate":"2027-07-25",
+"location":"Loket",
+"source_series":"MXGP",
+"groups":[
+"Bikes"
+],
+"disc":"MX"
+},
+{
+"series":"Formula E",
+"title":"Tokyo Street Circuit",
+"date":"2027-07-25",
+"endDate":"2027-07-25",
+"location":"Japan",
+"source_series":"Formula E",
+"groups":[
+"Cars"
+],
+"disc":"Open-wheel"
+},
+{
+"series":"NASCAR Cup",
+"title":"Brickyard 400",
+"date":"2027-07-25",
+"endDate":"2027-07-25",
+"location":"O Indianapolis Motor Speedway, Speedway, Indiana",
+"source_series":"NASCAR Cup",
+"groups":[
+"Cars"
+],
+"disc":"Tin-tops"
+},
+{
+"series":"WRC",
+"title":"Rally Finland",
+"date":"2027-07-29",
+"endDate":"2027-07-29",
+"location":"",
+"source_series":"WRC",
+"groups":[
+"Cars"
+],
+"disc":"Rally"
+},
+{
+"series":"GT World Challenge Europe",
+"title":"Circuit de Nevers Magny-Cours",
+"date":"2027-07-30",
+"endDate":"2027-08-01",
+"location":"",
+"source_series":"GT World Challenge Europe",
+"groups":[
+"Cars"
+],
+"disc":"Endurance & GT"
+},
+{
+"series":"Super GT",
+"title":"Suzuka GT 300 km Race",
+"date":"2027-07-31",
+"endDate":"2027-08-01",
+"location":"Suzuka Circuit, Suzuka , Mie Prefecture",
+"source_series":"Super GT",
+"groups":[
+"Cars"
+],
+"disc":"Endurance & GT"
+},
+{
+"series":"MXGP",
+"title":"MXGP of Flanders",
+"date":"2027-08-01",
+"endDate":"2027-08-01",
+"location":"Lommel",
+"source_series":"MXGP",
+"groups":[
+"Bikes"
+],
+"disc":"MX"
+},
+{
+"series":"IndyCar",
+"title":"OnlyBulls Grand Prix of Portland",
+"date":"2027-08-01",
+"endDate":"2027-08-01",
+"location":"R Portland International Raceway, Portland, Oregon",
+"source_series":"IndyCar",
+"groups":[
+"Cars"
+],
+"disc":"Open-wheel"
+},
+{
+"series":"NASCAR Cup",
+"title":"Anduril 250",
+"date":"2027-08-01",
+"endDate":"2027-08-01",
+"location":"S Coronado Street Course, San Diego, California",
+"source_series":"NASCAR Cup",
+"groups":[
+"Cars"
+],
+"disc":"Tin-tops"
+},
+{
+"series":"Supercars",
+"title":"23",
+"date":"2027-08-06",
+"endDate":"2027-08-08",
+"location":"Wanneroo Raceway, Neerabup, Western Australia",
+"source_series":"Supercars",
+"groups":[
+"Cars"
+],
+"disc":"Tin-tops"
+},
+{
+"series":"Supercars",
+"title":"24",
+"date":"2027-08-06",
+"endDate":"2027-08-08",
+"location":"Wanneroo Raceway, Neerabup, Western Australia",
+"source_series":"Supercars",
+"groups":[
+"Cars"
+],
+"disc":"Tin-tops"
+},
+{
+"series":"Supercars",
+"title":"25",
+"date":"2027-08-06",
+"endDate":"2027-08-08",
+"location":"Wanneroo Raceway, Neerabup, Western Australia",
+"source_series":"Supercars",
+"groups":[
+"Cars"
+],
+"disc":"Tin-tops"
+},
+{
+"series":"BTCC",
+"title":"Knockhill Racing Circuit ( Fife )",
+"date":"2027-08-07",
+"endDate":"2027-08-08",
+"location":"",
+"source_series":"BTCC",
+"groups":[
+"Cars"
+],
+"disc":"Tin-tops"
+},
+{
+"series":"DTM",
+"title":"Circuit Zandvoort",
+"date":"2027-08-07",
+"endDate":"2027-08-07",
+"location":"Zandvoort , North Holland",
+"source_series":"DTM",
+"groups":[
+"Cars"
+],
+"disc":"Tin-tops"
+},
+{
+"series":"IMSA",
+"title":"Motul SportsCar Endurance Grand Prix",
+"date":"2027-08-08",
+"endDate":"2027-08-08",
+"location":"Road America, Elkhart Lake, Wisconsin",
+"source_series":"IMSA",
+"groups":[
+"Cars"
+],
+"disc":"Endurance & GT"
+},
+{
+"series":"MotoGP",
+"title":"Great Britain GP",
+"date":"2027-08-13",
+"endDate":"2027-08-15",
+"location":"Silverstone Circuit, United Kingdom",
+"source_series":"MotoGP",
+"groups":[
+"Bikes"
+],
+"disc":"Circuit"
+},
+{
+"series":"Speedway GP",
+"title":"Ipswich , Great Britain Foxhall Stadium",
+"date":"2027-08-14",
+"endDate":"2027-08-14",
+"location":"",
+"source_series":"Speedway GP",
+"groups":[
+"Bikes"
+],
+"disc":"Speedway"
+},
+{
+"series":"NASCAR Cup",
+"title":"Bass Pro Shops Night Race",
+"date":"2027-08-14",
+"endDate":"2027-08-14",
+"location":"O Bristol Motor Speedway, Bristol, Tennessee",
+"source_series":"NASCAR Cup",
+"groups":[
+"Cars"
+],
+"disc":"Tin-tops"
+},
+{
+"series":"BTCC",
+"title":"Croft Circuit ( North Yorkshire )",
+"date":"2027-08-14",
+"endDate":"2027-08-15",
+"location":"",
+"source_series":"BTCC",
+"groups":[
+"Cars"
+],
+"disc":"Tin-tops"
+},
+{
+"series":"MXGP",
+"title":"MXGP of Sweden",
+"date":"2027-08-15",
+"endDate":"2027-08-15",
+"location":"Uddevalla",
+"source_series":"MXGP",
+"groups":[
+"Bikes"
+],
+"disc":"MX"
+},
+{
+"series":"IndyCar",
+"title":"Ontario Honda Dealers Indy at Markham",
+"date":"2027-08-15",
+"endDate":"2027-08-15",
+"location":"S Streets of Markham, Markham, Ontario",
+"source_series":"IndyCar",
+"groups":[
+"Cars"
+],
+"disc":"Open-wheel"
+},
+{
+"series":"DTM",
+"title":"Nürburgring",
+"date":"2027-08-21",
+"endDate":"2027-08-21",
+"location":"Nürburg , Rhineland-Palatinate",
+"source_series":"DTM",
+"groups":[
+"Cars"
+],
+"disc":"Tin-tops"
+},
+{
+"series":"MXGP",
+"title":"MXGP of The Netherlands",
+"date":"2027-08-22",
+"endDate":"2027-08-22",
+"location":"Arnhem",
+"source_series":"MXGP",
+"groups":[
+"Bikes"
+],
+"disc":"MX"
+},
+{
+"series":"IMSA",
+"title":"Michelin GT Challenge at VIR",
+"date":"2027-08-22",
+"endDate":"2027-08-22",
+"location":"Virginia International Raceway, Alton, Virginia",
+"source_series":"IMSA",
+"groups":[
+"Cars"
+],
+"disc":"Endurance & GT"
+},
+{
+"series":"NASCAR Cup",
+"title":"Enjoy Illinois 300",
+"date":"2027-08-22",
+"endDate":"2027-08-22",
+"location":"O World Wide Technology Raceway, Madison, Illinois",
+"source_series":"NASCAR Cup",
+"groups":[
+"Cars"
+],
+"disc":"Tin-tops"
+},
+{
+"series":"WRC",
+"title":"Rally US",
+"date":"2027-08-26",
+"endDate":"2027-08-26",
+"location":"",
+"source_series":"WRC",
+"groups":[
+"Cars"
+],
+"disc":"Rally"
+},
+{
+"series":"MotoGP",
+"title":"Austria GP",
+"date":"2027-08-27",
+"endDate":"2027-08-29",
+"location":"Red Bull Ring - Spielberg, Austria",
+"source_series":"MotoGP",
+"groups":[
+"Bikes"
+],
+"disc":"Circuit"
+},
+{
+"series":"GT World Challenge Europe",
+"title":"Nürburgring",
+"date":"2027-08-27",
+"endDate":"2027-08-29",
+"location":"",
+"source_series":"GT World Challenge Europe",
+"groups":[
+"Cars"
+],
+"disc":"Endurance & GT"
+},
+{
+"series":"Supercars",
+"title":"26",
+"date":"2027-08-27",
+"endDate":"2027-08-29",
+"location":"Sandown Raceway, Springvale, Victoria",
+"source_series":"Supercars",
+"groups":[
+"Cars"
+],
+"disc":"Tin-tops"
+},
+{
+"series":"IndyCar",
+"title":"Snap-on Milwaukee Mile double-header",
+"date":"2027-08-28",
+"endDate":"2027-08-28",
+"location":"O Milwaukee Mile, West Allis, Wisconsin",
+"source_series":"IndyCar",
+"groups":[
+"Cars"
+],
+"disc":"Open-wheel"
+},
+{
+"series":"NASCAR Cup",
+"title":"Coke Zero Sugar 400",
+"date":"2027-08-28",
+"endDate":"2027-08-28",
+"location":"O Daytona International Speedway, Daytona Beach, Florida",
+"source_series":"NASCAR Cup",
+"groups":[
+"Cars"
+],
+"disc":"Tin-tops"
+},
+{
+"series":"IndyCar",
+"title":"Snap-on Milwaukee Mile double-header",
+"date":"2027-08-29",
+"endDate":"2027-08-29",
+"location":"O Milwaukee Mile, West Allis, Wisconsin",
+"source_series":"IndyCar",
+"groups":[
+"Cars"
+],
+"disc":"Open-wheel"
+},
+{
+"series":"WorldWCR",
+"title":"Circuit de Nevers Magny-Cours",
+"date":"2027-09-03",
+"endDate":"2027-09-05",
+"location":"",
+"source_series":"WorldWCR",
+"groups":[
+"Bikes"
+],
+"disc":"Circuit"
+},
+{
+"series":"Formula 3",
+"title":"Monza Circuit , Monza",
+"date":"2027-09-04",
+"endDate":"2027-09-04",
+"location":"",
+"source_series":"Formula 3",
+"groups":[
+"Cars"
+],
+"disc":"Open-wheel"
+},
+{
+"series":"Super GT",
+"title":"Suzuka 1000 km",
+"date":"2027-09-04",
+"endDate":"2027-09-05",
+"location":"Suzuka Circuit, Suzuka , Mie Prefecture",
+"source_series":"Super GT",
+"groups":[
+"Cars"
+],
+"disc":"Endurance & GT"
+},
+{
+"series":"MXGP",
+"title":"MXGP of Türkiye",
+"date":"2027-09-05",
+"endDate":"2027-09-05",
+"location":"Afyonkarahisar",
+"source_series":"MXGP",
+"groups":[
+"Bikes"
+],
+"disc":"MX"
+},
+{
+"series":"IndyCar",
+"title":"IndyCar Grand Prix of Monterey",
+"date":"2027-09-05",
+"endDate":"2027-09-05",
+"location":"R WeatherTech Raceway Laguna Seca, Monterey, California",
+"source_series":"IndyCar",
+"groups":[
+"Cars"
+],
+"disc":"Open-wheel"
+},
+{
+"series":"NASCAR Cup",
+"title":"Cook Out Southern 500",
+"date":"2027-09-05",
+"endDate":"2027-09-05",
+"location":"O Darlington Raceway, Darlington, South Carolina",
+"source_series":"NASCAR Cup",
+"groups":[
+"Cars"
+],
+"disc":"Tin-tops"
+},
+{
+"series":"MotoGP",
+"title":"San Marino And The Rimini Riviera GP",
+"date":"2027-09-10",
+"endDate":"2027-09-12",
+"location":"Misano World Circuit Marco Simoncelli, Italy",
+"source_series":"MotoGP",
+"groups":[
+"Bikes"
+],
+"disc":"Circuit"
+},
+{
+"series":"Speedway GP",
+"title":"Vojens , Denmark Vojens Speedway Center",
+"date":"2027-09-11",
+"endDate":"2027-09-11",
+"location":"",
+"source_series":"Speedway GP",
+"groups":[
+"Bikes"
+],
+"disc":"Speedway"
+},
+{
+"series":"Formula 3",
+"title":"Madring , Madrid",
+"date":"2027-09-11",
+"endDate":"2027-09-11",
+"location":"",
+"source_series":"Formula 3",
+"groups":[
+"Cars"
+],
+"disc":"Open-wheel"
+},
+{
+"series":"NASCAR Cup",
+"title":"Cook Out 400",
+"date":"2027-09-11",
+"endDate":"2027-09-11",
+"location":"O Richmond Raceway, Richmond, Virginia",
+"source_series":"NASCAR Cup",
+"groups":[
+"Cars"
+],
+"disc":"Tin-tops"
+},
+{
+"series":"BTCC",
+"title":"Donington Park (Grand Prix Circuit, Leicestershire )",
+"date":"2027-09-11",
+"endDate":"2027-09-12",
+"location":"",
+"source_series":"BTCC",
+"groups":[
+"Cars"
+],
+"disc":"Tin-tops"
+},
+{
+"series":"MXGP",
+"title":"MXGP of Ziyang",
+"date":"2027-09-12",
+"endDate":"2027-09-12",
+"location":"Ziyang",
+"source_series":"MXGP",
+"groups":[
+"Bikes"
+],
+"disc":"MX"
+},
+{
+"series":"WEC",
+"title":"Lone Star Le Mans",
+"date":"2027-09-12",
+"endDate":"2027-09-12",
+"location":"Circuit of the Americas, Austin, Texas",
+"source_series":"WEC",
+"groups":[
+"Cars"
+],
+"disc":"Endurance & GT"
+},
+{
+"series":"MotoGP",
+"title":"Aragon GP",
+"date":"2027-09-17",
+"endDate":"2027-09-19",
+"location":"MotorLand Aragón, Spain",
+"source_series":"MotoGP",
+"groups":[
+"Bikes"
+],
+"disc":"Circuit"
+},
+{
+"series":"GT World Challenge Europe",
+"title":"Circuit Zandvoort",
+"date":"2027-09-17",
+"endDate":"2027-09-19",
+"location":"",
+"source_series":"GT World Challenge Europe",
+"groups":[
+"Cars"
+],
+"disc":"Endurance & GT"
+},
+{
+"series":"Supercars",
+"title":"27",
+"date":"2027-09-17",
+"endDate":"2027-09-19",
+"location":"The Bend Motorsport Park, Tailem Bend , South Australia",
+"source_series":"Supercars",
+"groups":[
+"Cars"
+],
+"disc":"Tin-tops"
+},
+{
+"series":"Super GT",
+"title":"Sugo GT 300 km Race",
+"date":"2027-09-18",
+"endDate":"2027-09-19",
+"location":"Sportsland Sugo, Murata , Miyagi Prefecture",
+"source_series":"Super GT",
+"groups":[
+"Cars"
+],
+"disc":"Endurance & GT"
+},
+{
+"series":"MXGP",
+"title":"MXGP of Australia",
+"date":"2027-09-19",
+"endDate":"2027-09-19",
+"location":"Darwin",
+"source_series":"MXGP",
+"groups":[
+"Bikes"
+],
+"disc":"MX"
+},
+{
+"series":"IMSA",
+"title":"Tirerack.com Battle on the Bricks",
+"date":"2027-09-19",
+"endDate":"2027-09-19",
+"location":"Indianapolis Motor Speedway, Speedway, Indiana",
+"source_series":"IMSA",
+"groups":[
+"Cars"
+],
+"disc":"Endurance & GT"
+},
+{
+"series":"NASCAR Cup",
+"title":"Busch Light at The Glen",
+"date":"2027-09-19",
+"endDate":"2027-09-19",
+"location":"R Watkins Glen International, Watkins Glen, New York",
+"source_series":"NASCAR Cup",
+"groups":[
+"Cars"
+],
+"disc":"Tin-tops"
+},
+{
+"series":"Speedway GP",
+"title":"Toruń , Poland MotoArena Toruń",
+"date":"2027-09-25",
+"endDate":"2027-09-25",
+"location":"",
+"source_series":"Speedway GP",
+"groups":[
+"Bikes"
+],
+"disc":"Speedway"
+},
+{
+"series":"BTCC",
+"title":"Silverstone Circuit (National Circuit, Northamptonshire )",
+"date":"2027-09-25",
+"endDate":"2027-09-26",
+"location":"",
+"source_series":"BTCC",
+"groups":[
+"Cars"
+],
+"disc":"Tin-tops"
+},
+{
+"series":"DTM",
+"title":"Sachsenring",
+"date":"2027-09-25",
+"endDate":"2027-09-25",
+"location":"Hohenstein-Ernstthal , Sachsen",
+"source_series":"DTM",
+"groups":[
+"Cars"
+],
+"disc":"Tin-tops"
+},
+{
+"series":"WorldWCR",
+"title":"Cremona Circuit",
+"date":"2027-09-26",
+"endDate":"2027-09-26",
+"location":"",
+"source_series":"WorldWCR",
+"groups":[
+"Bikes"
+],
+"disc":"Circuit"
+},
+{
+"series":"WEC",
+"title":"6 Hours of Fuji",
+"date":"2027-09-26",
+"endDate":"2027-09-26",
+"location":"Fuji Speedway, Oyama, Shizuoka",
+"source_series":"WEC",
+"groups":[
+"Cars"
+],
+"disc":"Endurance & GT"
+},
+{
+"series":"NASCAR Cup",
+"title":"Dollar Tree 301",
+"date":"2027-09-26",
+"endDate":"2027-09-26",
+"location":"O New Hampshire Motor Speedway, Loudon, New Hampshire",
+"source_series":"NASCAR Cup",
+"groups":[
+"Cars"
+],
+"disc":"Tin-tops"
+},
+{
+"series":"WRC",
+"title":"Rally Scotland",
+"date":"2027-09-30",
+"endDate":"2027-09-30",
+"location":"",
+"source_series":"WRC",
+"groups":[
+"Cars"
+],
+"disc":"Rally"
+},
+{
+"series":"MotoGP",
+"title":"Portugal GP",
+"date":"2027-10-01",
+"endDate":"2027-10-03",
+"location":"Autódromo Internacional do Algarve, Portugal",
+"source_series":"MotoGP",
+"groups":[
+"Bikes"
+],
+"disc":"Circuit"
+},
+{
+"series":"GT World Challenge Europe",
+"title":"Hungaroring",
+"date":"2027-10-01",
+"endDate":"2027-10-03",
+"location":"",
+"source_series":"GT World Challenge Europe",
+"groups":[
+"Cars"
+],
+"disc":"Endurance & GT"
+},
+{
+"series":"Formula 3",
+"title":"Istanbul Park , Istanbul",
+"date":"2027-10-02",
+"endDate":"2027-10-02",
+"location":"",
+"source_series":"Formula 3",
+"groups":[
+"Cars"
+],
+"disc":"Open-wheel"
+},
+{
+"series":"MXGP",
+"title":"MXGP of Switzerland",
+"date":"2027-10-03",
+"endDate":"2027-10-03",
+"location":"TBA",
+"source_series":"MXGP",
+"groups":[
+"Bikes"
+],
+"disc":"MX"
+},
+{
+"series":"NASCAR Cup",
+"title":"Hollywood Casino 400",
+"date":"2027-10-03",
+"endDate":"2027-10-03",
+"location":"O Kansas Speedway, Kansas City, Kansas",
+"source_series":"NASCAR Cup",
+"groups":[
+"Cars"
+],
+"disc":"Tin-tops"
+},
+{
+"series":"Supercars",
+"title":"28",
+"date":"2027-10-07",
+"endDate":"2027-10-10",
+"location":"Mount Panorama Circuit, Bathurst, New South Wales",
+"source_series":"Supercars",
+"groups":[
+"Cars"
+],
+"disc":"Tin-tops"
+},
+{
+"series":"Super Formula",
+"title":"Fuji Speedway",
+"date":"2027-10-09",
+"endDate":"2027-10-10",
+"location":"Oyama , Shizuoka",
+"source_series":"Super Formula",
+"groups":[
+"Cars"
+],
+"disc":"Open-wheel"
+},
+{
+"series":"IMSA",
+"title":"Motul Petit Le Mans",
+"date":"2027-10-09",
+"endDate":"2027-10-09",
+"location":"Michelin Raceway Road Atlanta, Braselton, Georgia",
+"source_series":"IMSA",
+"groups":[
+"Cars"
+],
+"disc":"Endurance & GT"
+},
+{
+"series":"BTCC",
+"title":"Brands Hatch (Grand Prix Circuit, Kent )",
+"date":"2027-10-09",
+"endDate":"2027-10-10",
+"location":"",
+"source_series":"BTCC",
+"groups":[
+"Cars"
+],
+"disc":"Tin-tops"
+},
+{
+"series":"DTM",
+"title":"Hockenheimring",
+"date":"2027-10-09",
+"endDate":"2027-10-09",
+"location":"Hockenheim , Baden-Württemberg",
+"source_series":"DTM",
+"groups":[
+"Cars"
+],
+"disc":"Tin-tops"
+},
+{
+"series":"NASCAR Cup",
+"title":"South Point 400",
+"date":"2027-10-10",
+"endDate":"2027-10-10",
+"location":"O Las Vegas Motor Speedway, Las Vegas, Nevada",
+"source_series":"NASCAR Cup",
+"groups":[
+"Cars"
+],
+"disc":"Tin-tops"
+},
+{
+"series":"MotoGP",
+"title":"Japan GP",
+"date":"2027-10-15",
+"endDate":"2027-10-17",
+"location":"Mobility Resort Motegi, Japan",
+"source_series":"MotoGP",
+"groups":[
+"Bikes"
+],
+"disc":"Circuit"
+},
+{
+"series":"Super GT",
+"title":"Autopolis GT 3 Hours Race",
+"date":"2027-10-16",
+"endDate":"2027-10-17",
+"location":"Autopolis, Hita , Oita Prefecture",
+"source_series":"Super GT",
+"groups":[
+"Cars"
+],
+"disc":"Endurance & GT"
+},
+{
+"series":"NASCAR Cup",
+"title":"Bank of America 400",
+"date":"2027-10-17",
+"endDate":"2027-10-17",
+"location":"O Charlotte Motor Speedway, Concord, North Carolina",
+"source_series":"NASCAR Cup",
+"groups":[
+"Cars"
+],
+"disc":"Tin-tops"
+},
+{
+"series":"WRC",
+"title":"Rally del Paraguay",
+"date":"2027-10-21",
+"endDate":"2027-10-21",
+"location":"",
+"source_series":"WRC",
+"groups":[
+"Cars"
+],
+"disc":"Rally"
+},
+{
+"series":"MotoGP",
+"title":"Malaysia GP",
+"date":"2027-10-22",
+"endDate":"2027-10-24",
+"location":"Petronas Sepang International Circuit, Malaysia",
+"source_series":"MotoGP",
+"groups":[
+"Bikes"
+],
+"disc":"Circuit"
+},
+{
+"series":"GT World Challenge Europe",
+"title":"Circuit de Barcelona-Catalunya",
+"date":"2027-10-22",
+"endDate":"2027-10-24",
+"location":"",
+"source_series":"GT World Challenge Europe",
+"groups":[
+"Cars"
+],
+"disc":"Endurance & GT"
+},
+{
+"series":"Supercars",
+"title":"29",
+"date":"2027-10-22",
+"endDate":"2027-10-24",
+"location":"Surfers Paradise Street Circuit, Surfers Paradise , Queensland",
+"source_series":"Supercars",
+"groups":[
+"Cars"
+],
+"disc":"Tin-tops"
+},
+{
+"series":"Supercars",
+"title":"30",
+"date":"2027-10-22",
+"endDate":"2027-10-24",
+"location":"Surfers Paradise Street Circuit, Surfers Paradise , Queensland",
+"source_series":"Supercars",
+"groups":[
+"Cars"
+],
+"disc":"Tin-tops"
+},
+{
+"series":"NASCAR Cup",
+"title":"Freeway Insurance 500",
+"date":"2027-10-24",
+"endDate":"2027-10-24",
+"location":"O Phoenix Raceway, Avondale, Arizona",
+"source_series":"NASCAR Cup",
+"groups":[
+"Cars"
+],
+"disc":"Tin-tops"
+},
+{
+"series":"MotoGP",
+"title":"Indonesia GP",
+"date":"2027-10-29",
+"endDate":"2027-10-31",
+"location":"Pertamina Mandalika International Circuit, Indonesia",
+"source_series":"MotoGP",
+"groups":[
+"Bikes"
+],
+"disc":"Circuit"
+},
+{
+"series":"Speedway GP",
+"title":"Adelaide , Australia Gillman Speedway",
+"date":"2027-10-29",
+"endDate":"2027-10-29",
+"location":"",
+"source_series":"Speedway GP",
+"groups":[
+"Bikes"
+],
+"disc":"Speedway"
+},
+{
+"series":"Speedway GP",
+"title":"Adelaide , Australia Gillman Speedway",
+"date":"2027-10-30",
+"endDate":"2027-10-30",
+"location":"",
+"source_series":"Speedway GP",
+"groups":[
+"Bikes"
+],
+"disc":"Speedway"
+},
+{
+"series":"NASCAR Cup",
+"title":"YellaWood 500",
+"date":"2027-10-31",
+"endDate":"2027-10-31",
+"location":"O Talladega Superspeedway, Lincoln, Alabama",
+"source_series":"NASCAR Cup",
+"groups":[
+"Cars"
+],
+"disc":"Tin-tops"
+},
+{
+"series":"WRC",
+"title":"Rally Chile",
+"date":"2027-11-04",
+"endDate":"2027-11-04",
+"location":"",
+"source_series":"WRC",
+"groups":[
+"Cars"
+],
+"disc":"Rally"
+},
+{
+"series":"Supercars",
+"title":"31",
+"date":"2027-11-05",
+"endDate":"2027-11-07",
+"location":"Phillip Island Grand Prix Circuit, Phillip Island, Victoria",
+"source_series":"Supercars",
+"groups":[
+"Cars"
+],
+"disc":"Tin-tops"
+},
+{
+"series":"Supercars",
+"title":"32",
+"date":"2027-11-05",
+"endDate":"2027-11-07",
+"location":"Phillip Island Grand Prix Circuit, Phillip Island, Victoria",
+"source_series":"Supercars",
+"groups":[
+"Cars"
+],
+"disc":"Tin-tops"
+},
+{
+"series":"WEC",
+"title":"8 Hours of Bahrain",
+"date":"2027-11-06",
+"endDate":"2027-11-06",
+"location":"Bahrain International Circuit, Sakhir",
+"source_series":"WEC",
+"groups":[
+"Cars"
+],
+"disc":"Endurance & GT"
+},
+{
+"series":"Super GT",
+"title":"Fuji GT 300 km Race",
+"date":"2027-11-06",
+"endDate":"2027-11-07",
+"location":"Fuji Speedway, Oyama , Shizuoka Prefecture",
+"source_series":"Super GT",
+"groups":[
+"Cars"
+],
+"disc":"Endurance & GT"
+},
+{
+"series":"NASCAR Cup",
+"title":"Xfinity 500",
+"date":"2027-11-07",
+"endDate":"2027-11-07",
+"location":"O Martinsville Speedway, Ridgeway, Virginia",
+"source_series":"NASCAR Cup",
+"groups":[
+"Cars"
+],
+"disc":"Tin-tops"
+},
+{
+"series":"MotoGP",
+"title":"Australia GP",
+"date":"2027-11-12",
+"endDate":"2027-11-14",
+"location":"Adelaide Street Circuit, Australia",
+"source_series":"MotoGP",
+"groups":[
+"Bikes"
+],
+"disc":"Circuit"
+},
+{
+"series":"NASCAR Cup",
+"title":"Season Finale 400",
+"date":"2027-11-14",
+"endDate":"2027-11-14",
+"location":"O Homestead–Miami Speedway, Homestead, Florida",
+"source_series":"NASCAR Cup",
+"groups":[
+"Cars"
+],
+"disc":"Tin-tops"
+},
+{
+"series":"Super GT",
+"title":"Motegi GT 300 km Race",
+"date":"2027-11-20",
+"endDate":"2027-11-21",
+"location":"Mobility Resort Motegi, Motegi , Tochigi Prefecture",
+"source_series":"Super GT",
+"groups":[
+"Cars"
+],
+"disc":"Endurance & GT"
+},
+{
+"series":"Supercars",
+"title":"33",
+"date":"2027-11-25",
+"endDate":"2027-11-28",
+"location":"Adelaide Street Circuit, Adelaide , South Australia",
+"source_series":"Supercars",
+"groups":[
+"Cars"
+],
+"disc":"Tin-tops"
+},
+{
+"series":"Supercars",
+"title":"34",
+"date":"2027-11-25",
+"endDate":"2027-11-28",
+"location":"Adelaide Street Circuit, Adelaide , South Australia",
+"source_series":"Supercars",
+"groups":[
+"Cars"
+],
+"disc":"Tin-tops"
+},
+{
+"series":"Supercars",
+"title":"35",
+"date":"2027-11-25",
+"endDate":"2027-11-28",
+"location":"Adelaide Street Circuit, Adelaide , South Australia",
+"source_series":"Supercars",
+"groups":[
+"Cars"
+],
+"disc":"Tin-tops"
+},
+{
+"series":"WRC",
+"title":"Rally Saudi Arabia",
+"date":"2027-11-25",
+"endDate":"2027-11-25",
+"location":"",
+"source_series":"WRC",
+"groups":[
+"Cars"
+],
+"disc":"Rally"
+},
+{
+"series":"MotoGP",
+"title":"Valencia GP",
+"date":"2027-11-26",
+"endDate":"2027-11-28",
+"location":"Circuit Ricardo Tormo, Spain",
+"source_series":"MotoGP",
+"groups":[
+"Bikes"
+],
+"disc":"Circuit"
+},
+{
+"series":"Super Formula",
+"title":"Suzuka International Racing Course",
+"date":"2027-11-27",
+"endDate":"2027-11-28",
+"location":"Suzuka , Mie",
+"source_series":"Super Formula",
+"groups":[
+"Cars"
+],
+"disc":"Open-wheel"
+}
+]
+}
