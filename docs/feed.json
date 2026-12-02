@@ -1,5 +1,5 @@
 {
-"generated":"2026-12-02T10:16:58Z",
+"generated":"2026-12-02T10:20:35Z",
 "count":296,
 "sources":[
 {
@@ -46,9 +46,9 @@
 },
 {
 "series":"ASBK",
-"status":"none",
+"status":"kept",
 "source":null,
-"events":0,
+"events":4,
 "error":null
 },
 {
