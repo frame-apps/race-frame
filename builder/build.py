@@ -15,6 +15,7 @@ import re
 import sys
 import time
 import traceback
+import unicodedata
 import urllib.parse
 import urllib.request
 from zoneinfo import ZoneInfo
@@ -144,9 +145,12 @@ def src_motogp(series, cfg):
             if (ev.get("type") or "").upper() != "SPORT":
                 continue
             name = (ev.get("name") or ev.get("shortname") or "Grand Prix").strip()
-            name = re.sub(r"(?i)^grand prix of (the )?(.*)$", r"\2 GP", name)
-            name = re.sub(r"(?i)^gran premio (de |del |della |di )?(.*)$", r"\2 GP", name)
-            name = name if len(name) < 40 else (ev.get("shortname") or name[:40])
+            m = re.search(r"(?i)grand prix of (the )?(.+)$", name) or re.search(r"(?i)gran premi[oi] (?:de |del |della |di |d')?(.+)$", name)
+            if m:
+                name = m.group(m.lastindex) + " GP"
+            if name.isupper():
+                name = name.title().replace(" Gp", " GP")
+            name = name if len(name) < 40 else name[:40]
             circ = ev.get("circuit") or {}
             ctry = ev.get("country")
             ctry = ctry.get("name") if isinstance(ctry, dict) else ctry
@@ -169,7 +173,7 @@ def src_motogp(series, cfg):
                 sn = (b.get("shortname") or "").upper()
                 label = MOTOGP_SESSION.get(sn) or b.get("name") or sn
                 if is_test:
-                    label = "Test – " + label
+                    label = {"FP1": "Day 1", "FP2": "Day 2", "FP3": "Day 3"}.get(sn, label)
                 session = "race" if kind == "RACE" else "qualifying" if kind == "QUALIFYING" else "practice"
                 out.append(ev_timed(cat, f"{name} – {label}", st, en, loc, session))
                 got += 1
@@ -303,6 +307,13 @@ def parse_calendar_tables(soup, series, season_years):
             continue
         hdr = [t for t, _ in grid[hdr_i]]
         dcol = next((i for i, h in enumerate(hdr) if HDR_DATE.search(h)), None)
+        if dcol is None:  # e.g. F2: "Sprint race" / "Feature race" columns hold the dates
+            rows = grid[hdr_i + 1:]
+            for i in range(len(hdr)):
+                vals = [r[i][0] for r in rows if len(r) > i]
+                if vals and sum(1 for v in vals if parse_date_range(v, season_years)) >= max(2, 0.6 * len(vals)):
+                    dcol = i
+                    break
         if dcol is None:
             continue
         vcol = next((i for i, h in enumerate(hdr) if HDR_VENUE.search(h) and not HDR_SKIP.search(h)), None)
@@ -352,12 +363,27 @@ def parse_infobox(soup, series, season_years, page_title):
     return [ev_dated(series["name"], title, rng[0], rng[1], loc)]
 
 
+GENERIC = {"fim", "fia", "world", "championship", "championships", "series", "season", "the", "of", "and", "s"}
+
+
+def _words(text):
+    text = unicodedata.normalize("NFKD", text).encode("ascii", "ignore").decode().lower()
+    return re.findall(r"[a-z0-9]+", text)
+
+
+def title_matches(query, title):
+    """Every distinctive word of the query must appear in the page title (stops '2027 NASCAR …' matching 'North West 200')."""
+    need = [w for w in _words(query) if w not in GENERIC and not re.fullmatch(r"\d{2}|\d{4}", w)]
+    have = set(_words(title))
+    return all(w in have for w in need)
+
+
 def wiki_find(query, year_tokens):
     j = get("https://en.wikipedia.org/w/api.php?" + urllib.parse.urlencode(
-        {"action": "query", "list": "search", "srsearch": query, "srlimit": 5, "format": "json", "formatversion": 2}))
+        {"action": "query", "list": "search", "srsearch": query, "srlimit": 8, "format": "json", "formatversion": 2}))
     for hit in j.get("query", {}).get("search", []):
         t = hit["title"]
-        if any(t.startswith(y) for y in year_tokens) and "(" not in t:
+        if any(t.startswith(y) for y in year_tokens) and "(" not in t and title_matches(query, t):
             return t
     return None
 
