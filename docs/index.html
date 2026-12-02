@@ -739,7 +739,7 @@
     return Math.round(h / 24) + 'd ago';
   }
   function newsMatches(it, tab) {
-    var tags = (it.tags || []).filter(function (t) { return !isHidden(t.series); });
+    var tags = (it.tags || []).filter(function (t) { return !t.series || !isHidden(t.series); });
     if ((it.tags || []).length && !tags.length) return false;          // only about hidden series
     if (tab === 'all') return true;
     if (tab === 'fav') return tags.some(function (t) { return isFav(t.series); });
@@ -758,7 +758,7 @@
     if (!list.length && news.length && tab !== 'all') { note = '<div class="nw-note">No recent news for ' + esc(tabLabel(tab)) + ' – showing everything.</div>'; list = news.filter(function (it) { return newsMatches(it, 'all'); }); }
     if (!list.length) return newsErr ? '<div class="empty">Couldn’t load news.</div>' : '<div class="empty">No news yet.</div>';
     return note + list.slice(0, limit || 60).map(function (it) {
-      var tags = (it.tags || []).slice(0, 3).map(function (t) { return '<span style="color:' + colorFor(t.series) + '">' + esc(t.series) + '</span>'; }).join(' · ');
+      var tags = (it.tags || []).filter(function (t) { return t.series; }).slice(0, 3).map(function (t) { return '<span style="color:' + colorFor(t.series) + '">' + esc(t.series) + '</span>'; }).join(' · ');
       return '<a class="nw-item" href="' + esc(it.url) + '" target="_blank" rel="noopener">' + (tags ? '<div class="nw-tags">' + tags + '</div>' : '') +
         '<div class="nw-title">' + esc(it.title) + '</div><div class="nw-meta">' + esc(it.source) + ' · ' + ago(Date.parse(it.time)) + '</div></a>';
     }).join('');

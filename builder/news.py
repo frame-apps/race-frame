@@ -54,7 +54,15 @@ def local(tag):
 
 
 def parse_feed(raw):
-    root = ET.fromstring(raw)
+    try:
+        root = ET.fromstring(raw)
+    except ET.ParseError:
+        # common publisher mistakes: bare ampersands, control characters, leading junk
+        text = raw.decode("utf-8", "replace")
+        text = re.sub(r"&(?!(?:[a-zA-Z][a-zA-Z0-9]*|#\d+|#x[0-9a-fA-F]+);)", "&amp;", text)
+        text = re.sub(r"[\x00-\x08\x0b\x0c\x0e-\x1f]", "", text)
+        text = text[text.find("<"):]
+        root = ET.fromstring(text.encode("utf-8"))
     items = []
     for el in root.iter():
         name = local(el.tag)
@@ -121,6 +129,7 @@ def main():
                 if it["time"] and NOW - it["time"] > MAX_AGE:
                     continue
                 it["source"] = f["name"]
+                it["group"] = f.get("group")
                 items.append(it)
                 fresh += 1
             report.append({"name": f["name"], "ok": True, "items": fresh})
@@ -137,7 +146,7 @@ def main():
         seen_url.add(it["url"]); seen_title.add(k)
         out.append({"title": it["title"], "url": it["url"], "source": it["source"],
                     "time": (it["time"] or NOW).strftime("%Y-%m-%dT%H:%M:%SZ"),
-                    "tags": tag(it["title"], matchers)})
+                    "tags": tag(it["title"], matchers) or ([{"series": "", "groups": [it["group"]], "disc": ""}] if it.get("group") else [])})
         if len(out) >= MAX_ITEMS:
             break
 

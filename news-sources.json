@@ -1,70 +1,350 @@
 {
-  "_help": "RSS/Atom feeds the hourly news job reads. Headlines are tagged with series using the aliases below plus each series name from series.json. Remove or add feeds freely; a broken feed is just skipped and reported in docs/news.json.",
+  "_help": "RSS/Atom feeds the hourly news job reads. Headlines are tagged with series using the aliases below plus each series name from series.json. Remove or add feeds freely; a broken feed is just skipped and reported in docs/news.json. A feed's optional \"group\" (Bikes/Cars) is applied to its headlines that match no series.",
   "feeds": [
-    {"name": "Speedcafe", "url": "https://speedcafe.com/feed/"},
-    {"name": "Motorsport.com", "url": "https://www.motorsport.com/rss/all/news/"},
-    {"name": "Autosport", "url": "https://www.autosport.com/rss/feed/all"},
-    {"name": "The Race", "url": "https://www.the-race.com/feed/"},
-    {"name": "RACER", "url": "https://racer.com/feed/"},
-    {"name": "Crash.net MotoGP", "url": "https://www.crash.net/rss/motogp"},
-    {"name": "Crash.net WorldSBK", "url": "https://www.crash.net/rss/wsbk"},
-    {"name": "Roadracing World", "url": "https://www.roadracingworld.com/feed/"},
-    {"name": "Cycle News", "url": "https://www.cyclenews.com/feed/"},
-    {"name": "Racer X", "url": "https://racerxonline.com/feeds/rss/posts"},
-    {"name": "MotoOnline", "url": "https://motoonline.com.au/feed/"},
-    {"name": "Dirt Action", "url": "https://www.dirtaction.com.au/feed/"},
-    {"name": "DirtBike Rider", "url": "https://www.dirtbikerider.com/feed/"},
-    {"name": "Enduro21", "url": "https://www.enduro21.com/feed"}
+    {
+      "name": "Speedcafe",
+      "url": "https://speedcafe.com/feed/"
+    },
+    {
+      "name": "Motorsport.com",
+      "url": "https://www.motorsport.com/rss/all/news/"
+    },
+    {
+      "name": "Autosport",
+      "url": "https://www.autosport.com/rss/feed/all"
+    },
+    {
+      "name": "The Race",
+      "url": "https://www.the-race.com/feed/"
+    },
+    {
+      "name": "RACER",
+      "url": "https://racer.com/feed/"
+    },
+    {
+      "name": "Crash.net MotoGP",
+      "url": "https://www.crash.net/rss/motogp",
+      "group": "Bikes"
+    },
+    {
+      "name": "Crash.net WorldSBK",
+      "url": "https://www.crash.net/rss/wsbk",
+      "group": "Bikes"
+    },
+    {
+      "name": "Roadracing World",
+      "url": "https://www.roadracingworld.com/feed/",
+      "group": "Bikes"
+    },
+    {
+      "name": "Cycle News",
+      "url": "https://www.cyclenews.com/feed/",
+      "group": "Bikes"
+    },
+    {
+      "name": "Racer X",
+      "url": "https://racerxonline.com/feeds/rss/posts",
+      "group": "Bikes"
+    },
+    {
+      "name": "MotoOnline",
+      "url": "https://motoonline.com.au/feed/",
+      "group": "Bikes"
+    },
+    {
+      "name": "Dirt Action",
+      "url": "https://www.dirtaction.com.au/feed/",
+      "group": "Bikes"
+    }
   ],
   "aliases": {
-    "Formula 1": ["Formula 1", "Formula One", "F1"],
-    "MotoGP": ["MotoGP"],
-    "Moto2": ["Moto2"],
-    "Moto3": ["Moto3"],
-    "WorldSBK": ["WorldSBK", "World Superbike", "WSBK"],
-    "WorldSSP": ["WorldSSP", "World Supersport"],
-    "WorldSPB": ["WorldSPB", "World Sportbike"],
-    "WorldWCR": ["WorldWCR", "Women's Circuit Racing"],
-    "ASBK": ["ASBK", "Australian Superbike"],
-    "British Superbikes": ["BSB", "British Superbike"],
-    "MotoAmerica": ["MotoAmerica"],
-    "Isle of Man TT": ["Isle of Man TT", "TT Races", "Isle of Man"],
-    "North West 200": ["North West 200", "NW200"],
-    "Macau Grand Prix": ["Macau"],
-    "AMA Supercross": ["Supercross", "Anaheim"],
-    "World Supercross": ["World Supercross", "WSX"],
-    "Australian Supercross": ["AUS-X", "AUSX", "Australian Supercross"],
-    "AMA Pro Motocross": ["Pro Motocross", "AMA Motocross", "Lucas Oil Pro Motocross"],
-    "MXGP": ["MXGP", "MX2", "Motocross World Championship"],
-    "ProMX": ["ProMX"],
-    "Motocross des Nations": ["Motocross of Nations", "Motocross des Nations", "MXoN"],
-    "SMX World Championship": ["SMX", "SuperMotocross"],
-    "Dakar Rally": ["Dakar"],
-    "World Rally-Raid": ["World Rally-Raid", "W2RC"],
-    "EnduroGP": ["EnduroGP", "Enduro World Championship"],
-    "Hard Enduro": ["Hard Enduro", "Erzberg", "Romaniacs"],
-    "ISDE": ["ISDE", "Six Days"],
-    "AMA EnduroCross": ["EnduroCross"],
-    "SuperEnduro": ["SuperEnduro"],
-    "Speedway GP": ["Speedway GP", "Speedway Grand Prix", "SGP"],
-    "Speedway of Nations": ["Speedway of Nations"],
-    "TrialGP": ["TrialGP", "Trial World Championship"],
-    "X-Trial": ["X-Trial"],
-    "American Flat Track": ["American Flat Track", "AFT", "Flat Track"],
-    "Formula 2": ["Formula 2", "F2"],
-    "Formula 3": ["Formula 3", "F3"],
-    "Formula E": ["Formula E", "ePrix"],
-    "IndyCar": ["IndyCar", "Indy 500", "Indianapolis 500"],
-    "Super Formula": ["Super Formula"],
-    "WEC": ["WEC", "World Endurance Championship", "Le Mans", "Hypercar"],
-    "IMSA": ["IMSA", "Rolex 24"],
-    "GT World Challenge Europe": ["GT World Challenge", "GTWC"],
-    "Super GT": ["Super GT"],
-    "Supercars": ["Supercars", "Bathurst 1000", "Repco"],
-    "NASCAR Cup": ["NASCAR", "Daytona 500"],
-    "BTCC": ["BTCC", "British Touring Car"],
-    "DTM": ["DTM"],
-    "WRC": ["WRC", "World Rally Championship", "Rally Australia"],
-    "World Rallycross": ["World RX", "Rallycross", "WRX"]
+    "Formula 1": [
+      "Formula 1",
+      "Formula One",
+      "F1",
+      "Verstappen",
+      "Hamilton",
+      "Leclerc",
+      "Norris",
+      "Piastri",
+      "George Russell",
+      "Antonelli",
+      "Alonso",
+      "Stroll",
+      "Gasly",
+      "Colapinto",
+      "Ocon",
+      "Bearman",
+      "Albon",
+      "Sainz",
+      "Hulkenberg",
+      "Bortoleto",
+      "Lawson",
+      "Hadjar",
+      "Perez",
+      "Bottas",
+      "Ferrari",
+      "Mercedes",
+      "McLaren",
+      "Williams",
+      "Haas",
+      "Aston Martin",
+      "Alpine",
+      "Racing Bulls",
+      "Cadillac F1",
+      "Audi F1",
+      "Red Bull Racing",
+      "FIA"
+    ],
+    "MotoGP": [
+      "MotoGP",
+      "Marc Marquez",
+      "Alex Marquez",
+      "Bagnaia",
+      "Bezzecchi",
+      "Acosta",
+      "Quartararo",
+      "Di Giannantonio",
+      "Morbidelli",
+      "Aldeguer",
+      "Ogura",
+      "Brad Binder",
+      "Joan Mir",
+      "Zarco",
+      "Vinales",
+      "Bastianini",
+      "Jack Miller",
+      "Marini",
+      "Alex Rins",
+      "Fermin Aldeguer",
+      "Raul Fernandez",
+      "Jorge Martin",
+      "Pramac",
+      "Gresini",
+      "Tech3",
+      "LCR",
+      "VR46",
+      "Trackhouse"
+    ],
+    "Moto2": [
+      "Moto2"
+    ],
+    "Moto3": [
+      "Moto3"
+    ],
+    "WorldSBK": [
+      "WorldSBK",
+      "World Superbike",
+      "WSBK",
+      "Bulega",
+      "Razgatlioglu",
+      "Toprak",
+      "Bautista",
+      "Lowes",
+      "Iannone",
+      "Petrucci",
+      "Locatelli",
+      "Rea",
+      "Remy Gardner"
+    ],
+    "WorldSSP": [
+      "WorldSSP",
+      "World Supersport"
+    ],
+    "WorldSPB": [
+      "WorldSPB",
+      "World Sportbike"
+    ],
+    "WorldWCR": [
+      "WorldWCR",
+      "Women's Circuit Racing"
+    ],
+    "ASBK": [
+      "ASBK",
+      "Australian Superbike"
+    ],
+    "British Superbikes": [
+      "BSB",
+      "British Superbike"
+    ],
+    "MotoAmerica": [
+      "MotoAmerica"
+    ],
+    "Isle of Man TT": [
+      "Isle of Man TT",
+      "TT Races",
+      "Isle of Man"
+    ],
+    "North West 200": [
+      "North West 200",
+      "NW200"
+    ],
+    "Macau Grand Prix": [
+      "Macau"
+    ],
+    "AMA Supercross": [
+      "Supercross",
+      "Anaheim",
+      "Jett Lawrence",
+      "Hunter Lawrence",
+      "Sexton",
+      "Roczen",
+      "Tomac",
+      "Deegan",
+      "Webb",
+      "Cooper Webb",
+      "Anderson",
+      "Plessinger"
+    ],
+    "World Supercross": [
+      "World Supercross",
+      "WSX"
+    ],
+    "Australian Supercross": [
+      "AUS-X",
+      "AUSX",
+      "Australian Supercross"
+    ],
+    "AMA Pro Motocross": [
+      "Pro Motocross",
+      "AMA Motocross",
+      "Lucas Oil Pro Motocross"
+    ],
+    "MXGP": [
+      "MXGP",
+      "MX2",
+      "Motocross World Championship"
+    ],
+    "ProMX": [
+      "ProMX"
+    ],
+    "Motocross des Nations": [
+      "Motocross of Nations",
+      "Motocross des Nations",
+      "MXoN"
+    ],
+    "SMX World Championship": [
+      "SMX",
+      "SuperMotocross"
+    ],
+    "Dakar Rally": [
+      "Dakar"
+    ],
+    "World Rally-Raid": [
+      "World Rally-Raid",
+      "W2RC"
+    ],
+    "EnduroGP": [
+      "EnduroGP",
+      "Enduro World Championship"
+    ],
+    "Hard Enduro": [
+      "Hard Enduro",
+      "Erzberg",
+      "Romaniacs"
+    ],
+    "ISDE": [
+      "ISDE",
+      "Six Days"
+    ],
+    "AMA EnduroCross": [
+      "EnduroCross"
+    ],
+    "SuperEnduro": [
+      "SuperEnduro"
+    ],
+    "Speedway GP": [
+      "Speedway GP",
+      "Speedway Grand Prix",
+      "SGP"
+    ],
+    "Speedway of Nations": [
+      "Speedway of Nations"
+    ],
+    "TrialGP": [
+      "TrialGP",
+      "Trial World Championship"
+    ],
+    "X-Trial": [
+      "X-Trial"
+    ],
+    "American Flat Track": [
+      "American Flat Track",
+      "AFT",
+      "Flat Track"
+    ],
+    "Formula 2": [
+      "Formula 2",
+      "F2"
+    ],
+    "Formula 3": [
+      "Formula 3",
+      "F3"
+    ],
+    "Formula E": [
+      "Formula E",
+      "ePrix"
+    ],
+    "IndyCar": [
+      "IndyCar",
+      "Indy 500",
+      "Indianapolis 500"
+    ],
+    "Super Formula": [
+      "Super Formula"
+    ],
+    "WEC": [
+      "WEC",
+      "World Endurance Championship",
+      "Le Mans",
+      "Hypercar"
+    ],
+    "IMSA": [
+      "IMSA",
+      "Rolex 24"
+    ],
+    "GT World Challenge Europe": [
+      "GT World Challenge",
+      "GTWC"
+    ],
+    "Super GT": [
+      "Super GT"
+    ],
+    "Supercars": [
+      "Supercars",
+      "Bathurst 1000",
+      "Repco",
+      "Brodie Kostecki",
+      "Chaz Mostert",
+      "Will Brown",
+      "Broc Feeney",
+      "Cam Waters",
+      "Triple Eight",
+      "Dick Johnson Racing",
+      "Walkinshaw",
+      "Erebus",
+      "Tickford"
+    ],
+    "NASCAR Cup": [
+      "NASCAR",
+      "Daytona 500"
+    ],
+    "BTCC": [
+      "BTCC",
+      "British Touring Car"
+    ],
+    "DTM": [
+      "DTM"
+    ],
+    "WRC": [
+      "WRC",
+      "World Rally Championship",
+      "Rally Australia"
+    ],
+    "World Rallycross": [
+      "World RX",
+      "Rallycross",
+      "WRX"
+    ]
   }
 }
