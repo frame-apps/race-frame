@@ -329,7 +329,7 @@ def parse_calendar_tables(soup, series, season_years):
             venue = r[vcol][0] if vcol is not None and vcol < len(r) else ""
             name = r[ncol][0] if ncol is not None and ncol < len(r) else ""
             place = r[lcol][0] if lcol is not None and lcol < len(r) else ""
-            title = name or venue or "Round"
+            title = name if name and not re.fullmatch(r"[\d\s.#R-]+", name) else (venue or name or "Round")
             title = re.sub(r"\s+", " ", title)[:80]
             loc = ", ".join(x for x in [venue if venue != title else "", place] if x)[:100]
             key = (rng[0], title)
