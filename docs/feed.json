@@ -1,6 +1,6 @@
 {
-"generated":"2026-12-02T17:13:41Z",
-"count":296,
+"generated":"2026-12-03T17:15:36Z",
+"count":295,
 "sources":[
 {
 "series":"Formula 1",
@@ -13,7 +13,7 @@
 "series":"MotoGP",
 "status":"ok",
 "source":"motogp",
-"events":500,
+"events":501,
 "error":null
 },
 {
@@ -348,31 +348,6 @@
 ],
 "events":[
 {
-"series":"Supercars",
-"title":"Adelaide Street Circuit",
-"date":"2026-11-26",
-"endDate":"2026-11-29",
-"location":"Adelaide , South Australia",
-"source_series":"Supercars",
-"groups":[
-"Cars"
-],
-"disc":"Tin-tops"
-},
-{
-"series":"Formula 1",
-"title":"Qatar GP – Race",
-"start":"2026-11-29T16:00:00Z",
-"end":"2026-11-29T18:00:00Z",
-"location":"Lusail International Circuit, Qatar",
-"session":"race",
-"source_series":"Formula 1",
-"groups":[
-"Cars"
-],
-"disc":"Open-wheel"
-},
-{
 "series":"MotoGP",
 "title":"Valencia Test – Day 1",
 "start":"2026-12-01T09:00:00Z",
@@ -504,7 +479,7 @@
 "title":"Dakar Rally",
 "date":"2027-01-09",
 "endDate":"2027-01-23",
-"location":"Portugal Spain Morocco / Western Sahara",
+"location":"Portugal Morocco / Western Sahara",
 "source_series":"Dakar Rally",
 "groups":[
 "Bikes",
@@ -583,6 +558,19 @@
 "Bikes"
 ],
 "disc":"SX"
+},
+{
+"series":"MotoGP",
+"title":"Shakedown Test – Day 1",
+"start":"2027-01-29T02:00:00Z",
+"end":"2027-01-29T10:00:00Z",
+"location":"Petronas Sepang International Circuit, Malaysia",
+"session":"practice",
+"source_series":"MotoGP",
+"groups":[
+"Bikes"
+],
+"disc":"Circuit"
 },
 {
 "series":"IMSA",
@@ -886,7 +874,7 @@
 },
 {
 "series":"IndyCar",
-"title":"Good Ranchers 250",
+"title":"Würth 250",
 "date":"2027-03-13",
 "endDate":"2027-03-13",
 "location":"O Phoenix Raceway, Avondale, Arizona",
