@@ -1,6 +1,6 @@
 {
-"generated":"2026-12-03T17:15:36Z",
-"count":295,
+"generated":"2026-12-04T16:15:42Z",
+"count":293,
 "sources":[
 {
 "series":"Formula 1",
@@ -347,32 +347,6 @@
 }
 ],
 "events":[
-{
-"series":"MotoGP",
-"title":"Valencia Test – Day 1",
-"start":"2026-12-01T09:00:00Z",
-"end":"2026-12-01T12:00:00Z",
-"location":"Circuit Ricardo Tormo, Spain",
-"session":"practice",
-"source_series":"MotoGP",
-"groups":[
-"Bikes"
-],
-"disc":"Circuit"
-},
-{
-"series":"MotoGP",
-"title":"Valencia Test – Day 2",
-"start":"2026-12-01T12:20:00Z",
-"end":"2026-12-01T16:00:00Z",
-"location":"Circuit Ricardo Tormo, Spain",
-"session":"practice",
-"source_series":"MotoGP",
-"groups":[
-"Bikes"
-],
-"disc":"Circuit"
-},
 {
 "series":"ASBK",
 "title":"Round 3 – One Raceway",
