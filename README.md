@@ -2,8 +2,8 @@
 
 A motorsport schedule picture frame for an old Android tablet: every session across bikes and cars, in local time, with where to watch it in Australia.
 
-- **Frame app:** https://liampwylie-wq.github.io/race-frame/ (open on the tablet, full screen in Fully Kiosk Browser)
-- **Combined feed:** https://liampwylie-wq.github.io/race-frame/feed.json (rebuilt every night at about 1:17 am Brisbane time)
+- **Frame app:** https://frame-apps.github.io/race-frame/ (open on the tablet, full screen in Fully Kiosk Browser)
+- **Combined feed:** https://frame-apps.github.io/race-frame/feed.json (rebuilt every night at about 1:17 am Brisbane time)
 
 ## How it works
 

@@ -24,7 +24,7 @@ from bs4 import BeautifulSoup
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 FEED = os.path.join(ROOT, "docs", "feed.json")
-UA = "RaceFrame/1.0 (personal motorsport schedule frame; https://github.com/liampwylie-wq/race-frame)"
+UA = "RaceFrame/1.0 (personal motorsport schedule frame; https://github.com/frame-apps/race-frame)"
 UTC = dt.timezone.utc
 NOW = dt.datetime.now(UTC)
 YEARS = [NOW.year, NOW.year + 1]

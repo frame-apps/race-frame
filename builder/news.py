@@ -16,7 +16,7 @@ import xml.etree.ElementTree as ET
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 OUT = os.path.join(ROOT, "docs", "news.json")
-UA = "Mozilla/5.0 (compatible; RaceFrame/1.0; +https://github.com/liampwylie-wq/race-frame)"
+UA = "Mozilla/5.0 (compatible; RaceFrame/1.0; +https://github.com/frame-apps/race-frame)"
 NOW = dt.datetime.now(dt.timezone.utc)
 MAX_AGE = dt.timedelta(days=4)
 MAX_ITEMS = 200
