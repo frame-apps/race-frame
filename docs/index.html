@@ -550,6 +550,47 @@
     .es-d { width: 40px; } .es-t { width: 88px; }
     .er-d { width: 70px; padding-right: 8px; } .er-d b { font-size: 19px; }
   }
+
+  /* ===== help pop-up ===== */
+  #btnHelp { font-weight: 800; }
+  .hbox { max-width: 1040px; padding: 0 28px 28px; }
+  .hhead { position: sticky; top: 0; z-index: 2; display: flex; align-items: center; justify-content: space-between; padding: 22px 0 14px; margin-bottom: 6px;
+    background: linear-gradient(180deg, #141922 80%, rgba(20,25,34,0)); }
+  .hkick { font-family: var(--cond); font-weight: 700; letter-spacing: 0.24em; text-transform: uppercase; color: var(--accent); font-size: 13px; }
+  .hhead h2 { font-family: var(--cond); font-size: 34px; font-weight: 700; margin: 2px 0 0; letter-spacing: 0.01em; }
+  .hhead button { font-size: 15px; padding: 9px 22px; border-radius: 99px; }
+  .hgrid { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 14px; }
+  .hgrid section { background: rgba(255,255,255,0.03); border: 1px solid rgba(255,255,255,0.06); border-radius: 14px; padding: 16px 18px; }
+  .hgrid h3 { margin: 0 0 8px !important; font-family: var(--cond); font-size: 17px !important; letter-spacing: 0.12em !important; color: var(--accent); }
+  .hgrid p { margin: 0 0 9px; font-size: 14.5px; line-height: 1.55; color: #d4dae3; }
+  .hgrid p:last-child { margin-bottom: 0; }
+  .hsym { list-style: none; margin: 0; padding: 0; }
+  .hsym li { display: flex; align-items: center; gap: 10px; padding: 6px 0; font-size: 14px; color: #d4dae3; border-top: 1px solid var(--line); }
+  .hsym li:first-child { border-top: 0; }
+  .hsym li > span:first-child { flex: none; min-width: 74px; text-align: center; }
+  .hk { display: inline-block; font-family: var(--cond); font-weight: 700; text-transform: uppercase; letter-spacing: 0.08em; font-size: 13px; padding: 2px 9px;
+    border-radius: 6px; background: rgba(255,255,255,0.08); color: var(--text); }
+  .hc { display: inline-block; font-family: var(--cond); font-weight: 700; text-transform: uppercase; letter-spacing: 0.06em; font-size: 12px; padding: 2px 10px;
+    border-radius: 99px; background: rgba(255,204,0,0.14); color: var(--accent); }
+  .hlv { display: inline-block; font-size: 11px; font-weight: 800; letter-spacing: 0.1em; padding: 2px 7px; border-radius: 5px; background: var(--live); color: #fff; }
+  .hon { color: var(--ok); font-family: var(--cond); font-weight: 700; font-size: 15px; }
+  .hmoon { color: #8fa3e8; font-size: 18px; }
+  .hmu { color: var(--muted); font-family: var(--cond); font-weight: 700; font-size: 15px; }
+  .hclash { color: #ff9f43; font-weight: 600; font-size: 13px; }
+  .hdim { opacity: 0.5; font-weight: 600; }
+  .hwp { display: inline-block; padding: 2px 9px; border-radius: 99px; background: rgba(255,255,255,0.07); font-size: 12px; color: #cdd4de; }
+  .hbtn { display: inline-flex; align-items: center; justify-content: center; width: 30px; height: 30px; border-radius: 99px; background: rgba(255,255,255,0.07);
+    border: 1px solid rgba(255,255,255,0.12); font-weight: 700; font-size: 14px; }
+  .hsym li > .hbtn:first-child { min-width: 30px; }
+  @media (max-width: 700px) {
+    .hbox { padding: 0 14px 30px; }
+    .hhead { padding: 16px 0 10px; }
+    .hhead h2 { font-size: 28px; }
+    .hgrid { grid-template-columns: 1fr; gap: 10px; }
+    .hgrid section { padding: 14px; }
+    .hgrid p, .hsym li { font-size: 14px; }
+  }
+  .overlay { z-index: 50; }
 </style>
 </head>
 <body>
@@ -575,6 +616,7 @@
       <div class="src" id="status">Starting…</div>
       <button id="btnRefresh" title="Refresh now">↻</button>
       <button id="btnFull" title="Full screen"></button>
+      <button id="btnHelp" title="How to use">?</button>
       <button id="btnSettings" title="Settings">⚙</button>
     </div>
   </section>
@@ -592,6 +634,70 @@
     <h2>Series</h2>
     <p class="hint">Show or hide each series, and ★ your favourites. Favourites get their own tab and are listed first in “Coming up”.</p>
     <div id="seriesList"></div>
+  </div>
+</div>
+
+<div id="help" class="overlay">
+  <div class="box hbox">
+    <div class="hhead"><div><div class="hkick">Race Frame</div><h2>How to use</h2></div><button id="helpClose" class="primary">Done</button></div>
+    <div class="hgrid">
+
+      <section><h3>The screen</h3>
+        <p><b>Left:</b> the clock, your countdown card and <b>Coming up</b>, a scrollable list of the next sessions.</p>
+        <p><b>Middle:</b> the schedule, shown as <b>Events</b> or <b>This week</b>.</p>
+        <p><b>Right:</b> live motorsport <b>News</b>. On phones and portrait screens, News is a button next to Events / This week.</p>
+        <p>All times are shown in your local time.</p>
+      </section>
+
+      <section><h3>Two schedule views</h3>
+        <p><span class="hk">Events</span> What's coming up, by race weekend and month. Each card holds the weekend's timetable; the main race is highlighted and counted down.</p>
+        <p><span class="hk">This week</span> The next 7 days, by the hour. Each day's bar shows when sessions run; multi-day events (e.g. Dakar) sit as bars across the top.</p>
+      </section>
+
+      <section><h3>Filter what you see</h3>
+        <p><span class="hk">All</span> <span class="hk">★ Favourites</span> <span class="hk">Bikes</span> <span class="hk">Cars</span> along the top.</p>
+        <p>Pick Bikes or Cars to get discipline chips: <span class="hc">Circuit</span> <span class="hc">MX</span> <span class="hc">SX</span> <span class="hc">Enduro</span> …</p>
+        <p><span class="hk">Series</span> shows or hides each series and stars your favourites. The news follows whatever you've filtered.</p>
+      </section>
+
+      <section><h3>Pick your countdown</h3>
+        <p><b>Tap any event</b> to pin it to the countdown card (📌). It counts down in days, hours and minutes, then shows <span class="hlv">LIVE</span>.</p>
+        <p>Tap it again, or press <b>Unpin</b>, to go back to the automatic “Up next”. It unpins itself once the event is over.</p>
+      </section>
+
+      <section><h3>What the symbols mean</h3>
+        <ul class="hsym">
+          <li><span class="hlv">LIVE</span> on right now</li>
+          <li><span class="hon">On now</span> a multi-day event under way</li>
+          <li><span class="hmoon">☾</span> starts overnight – record it or catch the replay</li>
+          <li><span class="hmu">TBC</span> date is set, start time not yet published</li>
+          <li><span class="hclash">⚠ Clash</span> two sessions overlap that day</li>
+          <li><span class="hdim">Faded</span> practice sessions (hide them in ⚙)</li>
+          <li><span class="hwp">📺 Kayo · Foxtel</span> where to watch in Australia</li>
+        </ul>
+      </section>
+
+      <section><h3>Buttons</h3>
+        <ul class="hsym">
+          <li><span class="hbtn">↻</span> refresh now</li>
+          <li><span class="hbtn">⛶</span> full screen on / off</li>
+          <li><span class="hbtn">?</span> this help</li>
+          <li><span class="hbtn">⚙</span> settings: time zone, practice, auto-rotate, night dimming, where-to-watch</li>
+          <li><span class="hbtn">›</span> minimise the news pane; tap the strip to open it. The yellow badge counts new headlines.</li>
+        </ul>
+      </section>
+
+      <section><h3>Where the data comes from</h3>
+        <p>The schedule is rebuilt <b>every night</b> from official timing data (F1, MotoGP), season calendars and your manual list. News is collected <b>every hour</b> from motorsport sites.</p>
+        <p>F1 and MotoGP have exact session times; most other series show dates until times are published. Series with no data yet are listed in <span class="hk">Series</span>.</p>
+      </section>
+
+      <section><h3>On the tablet</h3>
+        <p>Open the page in <b>Fully Kiosk Browser</b>, turn on <i>Keep screen on</i> and <i>Launch on boot</i>, then tap <span class="hbtn">⛶</span>.</p>
+        <p>In ⚙ you can turn on <b>auto-rotate</b> to cycle through the tabs, and <b>night dimming</b> so it isn't glaring at 2 am.</p>
+      </section>
+
+    </div>
   </div>
 </div>
 
@@ -1686,6 +1792,12 @@
     else if ((n = t.getAttribute('data-show')) != null) { toggleIn(cfg.hidden, n); saveCfg(); renderSeries(); }
   });
   $('btnSettings').onclick = openSettings;
+  function openHelp() { $('help').classList.add('open'); $('help').scrollTop = 0; }
+  function closeHelp() { $('help').classList.remove('open'); }
+  $('btnHelp').onclick = openHelp;
+  $('helpClose').onclick = closeHelp;
+  $('help').addEventListener('click', function (e) { if (e.target.id === 'help') closeHelp(); });
+  document.addEventListener('keydown', function (e) { if (e.key === 'Escape') closeHelp(); });
   $('btnCancel').onclick = function () { $('settings').classList.remove('open'); };
   $('btnSave').onclick = saveSettings;
   $('btnReset').onclick = function () { var keep = { hidden: cfg.hidden, favs: cfg.favs }; cfg = Object.assign({}, DEFAULTS, keep); openSettings(); };
