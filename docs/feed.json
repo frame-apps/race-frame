@@ -1,6 +1,6 @@
 {
-"generated":"2026-12-06T15:58:42Z",
-"count":293,
+"generated":"2026-12-07T16:21:54Z",
+"count":291,
 "sources":[
 {
 "series":"Formula 1",
@@ -358,32 +358,6 @@
 "Bikes"
 ],
 "disc":"Circuit"
-},
-{
-"series":"Formula 1",
-"title":"Abu Dhabi GP – Practice 1",
-"start":"2026-12-04T09:30:00Z",
-"end":"2026-12-04T10:30:00Z",
-"location":"Yas Marina Circuit, UAE",
-"session":"practice",
-"source_series":"Formula 1",
-"groups":[
-"Cars"
-],
-"disc":"Open-wheel"
-},
-{
-"series":"Formula 1",
-"title":"Abu Dhabi GP – Practice 2",
-"start":"2026-12-04T13:00:00Z",
-"end":"2026-12-04T14:00:00Z",
-"location":"Yas Marina Circuit, UAE",
-"session":"practice",
-"source_series":"Formula 1",
-"groups":[
-"Cars"
-],
-"disc":"Open-wheel"
 },
 {
 "series":"World Supercross",
