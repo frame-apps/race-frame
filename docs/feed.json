@@ -1,6 +1,6 @@
 {
-"generated":"2026-12-07T16:21:54Z",
-"count":291,
+"generated":"2026-12-08T16:20:04Z",
+"count":289,
 "sources":[
 {
 "series":"Formula 1",
@@ -378,32 +378,6 @@
 "endDate":"2026-12-05",
 "location":"",
 "source_series":"Formula 2",
-"groups":[
-"Cars"
-],
-"disc":"Open-wheel"
-},
-{
-"series":"Formula 1",
-"title":"Abu Dhabi GP – Practice 3",
-"start":"2026-12-05T10:30:00Z",
-"end":"2026-12-05T11:30:00Z",
-"location":"Yas Marina Circuit, UAE",
-"session":"practice",
-"source_series":"Formula 1",
-"groups":[
-"Cars"
-],
-"disc":"Open-wheel"
-},
-{
-"series":"Formula 1",
-"title":"Abu Dhabi GP – Qualifying",
-"start":"2026-12-05T14:00:00Z",
-"end":"2026-12-05T15:00:00Z",
-"location":"Yas Marina Circuit, UAE",
-"session":"qualifying",
-"source_series":"Formula 1",
 "groups":[
 "Cars"
 ],
