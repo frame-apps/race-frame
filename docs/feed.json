@@ -1,6 +1,6 @@
 {
-"generated":"2026-12-08T16:20:04Z",
-"count":289,
+"generated":"2026-12-09T16:55:37Z",
+"count":286,
 "sources":[
 {
 "series":"Formula 1",
@@ -358,43 +358,6 @@
 "Bikes"
 ],
 "disc":"Circuit"
-},
-{
-"series":"World Supercross",
-"title":"New Zealand Grand Prix",
-"date":"2026-12-05",
-"endDate":"2026-12-05",
-"location":"Christchurch",
-"source_series":"World Supercross",
-"groups":[
-"Bikes"
-],
-"disc":"SX"
-},
-{
-"series":"Formula 2",
-"title":"Yas Marina Circuit , Abu Dhabi",
-"date":"2026-12-05",
-"endDate":"2026-12-05",
-"location":"",
-"source_series":"Formula 2",
-"groups":[
-"Cars"
-],
-"disc":"Open-wheel"
-},
-{
-"series":"Formula 1",
-"title":"Abu Dhabi GP – Race",
-"start":"2026-12-06T13:00:00Z",
-"end":"2026-12-06T15:00:00Z",
-"location":"Yas Marina Circuit, UAE",
-"session":"race",
-"source_series":"Formula 1",
-"groups":[
-"Cars"
-],
-"disc":"Open-wheel"
 },
 {
 "series":"Dakar Rally",
