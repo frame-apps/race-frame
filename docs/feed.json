@@ -1,6 +1,6 @@
 {
-"generated":"2026-12-09T16:55:37Z",
-"count":286,
+"generated":"2026-12-10T16:49:53Z",
+"count":285,
 "sources":[
 {
 "series":"Formula 1",
@@ -347,18 +347,6 @@
 }
 ],
 "events":[
-{
-"series":"ASBK",
-"title":"Round 3 – One Raceway",
-"date":"2026-12-04",
-"endDate":"2026-12-06",
-"location":"One Raceway, NSW",
-"source_series":"ASBK",
-"groups":[
-"Bikes"
-],
-"disc":"Circuit"
-},
 {
 "series":"Dakar Rally",
 "title":"Dakar Rally",
