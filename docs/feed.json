@@ -1,6 +1,6 @@
 {
-"generated":"2026-12-10T16:49:53Z",
-"count":285,
+"generated":"2026-12-11T16:44:27Z",
+"count":294,
 "sources":[
 {
 "series":"Formula 1",
@@ -48,7 +48,7 @@
 "series":"ASBK",
 "status":"kept",
 "source":null,
-"events":4,
+"events":3,
 "error":null
 },
 {
@@ -62,7 +62,7 @@
 "series":"MotoAmerica",
 "status":"ok",
 "source":"wiki",
-"events":9,
+"events":18,
 "error":null
 },
 {
@@ -1166,6 +1166,18 @@
 "disc":"Endurance & GT"
 },
 {
+"series":"MotoAmerica",
+"title":"Road Atlanta , Georgia",
+"date":"2027-04-16",
+"endDate":"2027-04-18",
+"location":"",
+"source_series":"MotoAmerica",
+"groups":[
+"Bikes"
+],
+"disc":"Circuit"
+},
+{
 "series":"Formula E",
 "title":"Jeddah Corniche Circuit",
 "date":"2027-04-16",
@@ -1850,6 +1862,18 @@
 "disc":"Circuit"
 },
 {
+"series":"MotoAmerica",
+"title":"Road America , Wisconsin",
+"date":"2027-06-04",
+"endDate":"2027-06-06",
+"location":"",
+"source_series":"MotoAmerica",
+"groups":[
+"Bikes"
+],
+"disc":"Circuit"
+},
+{
 "series":"WorldSBK",
 "title":"Round 6 – Czechia",
 "date":"2027-06-04",
@@ -2162,6 +2186,18 @@
 "disc":"Circuit"
 },
 {
+"series":"MotoAmerica",
+"title":"The Ridge Motorsports Park , Washington",
+"date":"2027-06-25",
+"endDate":"2027-06-27",
+"location":"",
+"source_series":"MotoAmerica",
+"groups":[
+"Bikes"
+],
+"disc":"Circuit"
+},
+{
 "series":"Formula E",
 "title":"Circuito del Jarama",
 "date":"2027-06-26",
@@ -2336,6 +2372,18 @@
 "endDate":"2027-07-11",
 "location":"Sachsenring, Germany",
 "source_series":"MotoGP",
+"groups":[
+"Bikes"
+],
+"disc":"Circuit"
+},
+{
+"series":"MotoAmerica",
+"title":"WeatherTech Raceway Laguna Seca , Monterey, California",
+"date":"2027-07-09",
+"endDate":"2027-07-11",
+"location":"",
+"source_series":"MotoAmerica",
 "groups":[
 "Bikes"
 ],
@@ -2630,6 +2678,18 @@
 "disc":"Rally"
 },
 {
+"series":"MotoAmerica",
+"title":"Mid-Ohio Sports Car Course , Ohio",
+"date":"2027-07-30",
+"endDate":"2027-08-01",
+"location":"",
+"source_series":"MotoAmerica",
+"groups":[
+"Bikes"
+],
+"disc":"Circuit"
+},
+{
 "series":"GT World Challenge Europe",
 "title":"Circuit de Nevers Magny-Cours",
 "date":"2027-07-30",
@@ -2744,6 +2804,18 @@
 "endDate":"2027-08-15",
 "location":"Silverstone Circuit, United Kingdom",
 "source_series":"MotoGP",
+"groups":[
+"Bikes"
+],
+"disc":"Circuit"
+},
+{
+"series":"MotoAmerica",
+"title":"Virginia International Raceway , Virginia",
+"date":"2027-08-13",
+"endDate":"2027-08-15",
+"location":"",
+"source_series":"MotoAmerica",
 "groups":[
 "Bikes"
 ],
@@ -3074,6 +3146,18 @@
 "disc":"Circuit"
 },
 {
+"series":"MotoAmerica",
+"title":"New Jersey Motorsports Park , New Jersey",
+"date":"2027-09-10",
+"endDate":"2027-09-12",
+"location":"",
+"source_series":"MotoAmerica",
+"groups":[
+"Bikes"
+],
+"disc":"Circuit"
+},
+{
 "series":"Speedway GP",
 "title":"Vojens , Denmark Vojens Speedway Center",
 "date":"2027-09-11",
@@ -3230,6 +3314,30 @@
 "disc":"Tin-tops"
 },
 {
+"series":"WorldWCR",
+"title":"Cremona Circuit",
+"date":"2027-09-24",
+"endDate":"2027-09-26",
+"location":"",
+"source_series":"WorldWCR",
+"groups":[
+"Bikes"
+],
+"disc":"Circuit"
+},
+{
+"series":"MotoAmerica",
+"title":"West Desert , Utah",
+"date":"2027-09-24",
+"endDate":"2027-09-26",
+"location":"",
+"source_series":"MotoAmerica",
+"groups":[
+"Bikes"
+],
+"disc":"Circuit"
+},
+{
 "series":"WorldSBK",
 "title":"Round 10 – Italy",
 "date":"2027-09-24",
@@ -3276,18 +3384,6 @@
 "Cars"
 ],
 "disc":"Tin-tops"
-},
-{
-"series":"WorldWCR",
-"title":"Cremona Circuit",
-"date":"2027-09-26",
-"endDate":"2027-09-26",
-"location":"",
-"source_series":"WorldWCR",
-"groups":[
-"Bikes"
-],
-"disc":"Circuit"
 },
 {
 "series":"WEC",
@@ -3464,6 +3560,18 @@
 "endDate":"2027-10-17",
 "location":"Mobility Resort Motegi, Japan",
 "source_series":"MotoGP",
+"groups":[
+"Bikes"
+],
+"disc":"Circuit"
+},
+{
+"series":"MotoAmerica",
+"title":"Las Vegas Motor Speedway , Nevada",
+"date":"2027-10-15",
+"endDate":"2027-10-17",
+"location":"",
+"source_series":"MotoAmerica",
 "groups":[
 "Bikes"
 ],
