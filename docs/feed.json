@@ -1,6 +1,6 @@
 {
-"generated":"2026-12-12T16:21:54Z",
-"count":294,
+"generated":"2026-12-12T23:38:43Z",
+"count":316,
 "sources":[
 {
 "series":"Formula 1",
@@ -70,6 +70,41 @@
 "status":"ok",
 "source":"wiki",
 "events":7,
+"error":null
+},
+{
+"series":"King of the Baggers",
+"status":"none",
+"source":null,
+"events":0,
+"error":null
+},
+{
+"series":"Super Hooligans",
+"status":"none",
+"source":null,
+"events":0,
+"error":null
+},
+{
+"series":"Daytona 200",
+"status":"none",
+"source":null,
+"events":0,
+"error":null
+},
+{
+"series":"Red Bull Rookies Cup",
+"status":"ok",
+"source":"wiki",
+"events":14,
+"error":null
+},
+{
+"series":"British Supersport",
+"status":"none",
+"source":null,
+"events":0,
 "error":null
 },
 {
@@ -235,6 +270,20 @@
 },
 {
 "series":"American Flat Track",
+"status":"none",
+"source":null,
+"events":0,
+"error":null
+},
+{
+"series":"Australian Off Road",
+"status":"none",
+"source":null,
+"events":0,
+"error":null
+},
+{
+"series":"FIM Flat Track",
 "status":"none",
 "source":null,
 "events":0,
@@ -698,6 +747,30 @@
 "disc":"Tin-tops"
 },
 {
+"series":"Daytona 200",
+"title":"Daytona 200",
+"date":"2027-03-11",
+"endDate":"2027-03-13",
+"location":"Daytona International Speedway, FL",
+"source_series":"Daytona 200",
+"groups":[
+"Bikes"
+],
+"disc":"Circuit"
+},
+{
+"series":"King of the Baggers",
+"title":"Round 1 – Daytona",
+"date":"2027-03-11",
+"endDate":"2027-03-13",
+"location":"Daytona International Speedway, FL",
+"source_series":"King of the Baggers",
+"groups":[
+"Bikes"
+],
+"disc":"Circuit"
+},
+{
 "series":"MotoGP",
 "title":"Qatar GP",
 "date":"2027-03-12",
@@ -1106,6 +1179,19 @@
 "disc":"Circuit"
 },
 {
+"series":"Australian Off Road",
+"title":"Round 1 – Pooncarie Desert Dash",
+"date":"2027-04-09",
+"endDate":"2027-04-11",
+"location":"Pooncarie, NSW",
+"source_series":"Australian Off Road",
+"groups":[
+"Bikes",
+"Cars"
+],
+"disc":"Off-road"
+},
+{
 "series":"BTCC",
 "title":"Donington Park (National Circuit, Leicestershire )",
 "date":"2027-04-10",
@@ -1490,6 +1576,18 @@
 "disc":"Tin-tops"
 },
 {
+"series":"Red Bull Rookies Cup",
+"title":"Round 1 – Jerez",
+"date":"2027-05-07",
+"endDate":"2027-05-09",
+"location":"Jerez, Spain",
+"source_series":"Red Bull Rookies Cup",
+"groups":[
+"Bikes"
+],
+"disc":"Circuit"
+},
+{
 "series":"Formula E",
 "title":"Tempelhof Airport Street Circuit",
 "date":"2027-05-08",
@@ -1550,6 +1648,18 @@
 "disc":"SX"
 },
 {
+"series":"FIM Flat Track",
+"title":"Round 1 – Terenzano",
+"date":"2027-05-08",
+"endDate":"2027-05-08",
+"location":"Terenzano, Italy",
+"source_series":"FIM Flat Track",
+"groups":[
+"Bikes"
+],
+"disc":"Flat track"
+},
+{
 "series":"Formula E",
 "title":"Tempelhof Airport Street Circuit",
 "date":"2027-05-09",
@@ -1596,6 +1706,18 @@
 "Cars"
 ],
 "disc":"Tin-tops"
+},
+{
+"series":"Red Bull Rookies Cup",
+"title":"Round 2 – Le Mans",
+"date":"2027-05-14",
+"endDate":"2027-05-16",
+"location":"Le Mans, France",
+"source_series":"Red Bull Rookies Cup",
+"groups":[
+"Bikes"
+],
+"disc":"Circuit"
 },
 {
 "series":"Speedway GP",
@@ -1706,6 +1828,18 @@
 "disc":"Open-wheel"
 },
 {
+"series":"FIM Flat Track",
+"title":"Round 2 – Morizès",
+"date":"2027-05-22",
+"endDate":"2027-05-22",
+"location":"Morizès, France",
+"source_series":"FIM Flat Track",
+"groups":[
+"Bikes"
+],
+"disc":"Flat track"
+},
+{
 "series":"MXGP",
 "title":"MXGP of Portugal",
 "date":"2027-05-23",
@@ -1736,6 +1870,18 @@
 "endDate":"2027-05-30",
 "location":"Autodromo Internazionale del Mugello, Italy",
 "source_series":"MotoGP",
+"groups":[
+"Bikes"
+],
+"disc":"Circuit"
+},
+{
+"series":"Red Bull Rookies Cup",
+"title":"Round 3 – Mugello",
+"date":"2027-05-28",
+"endDate":"2027-05-30",
+"location":"Mugello, Italy",
+"source_series":"Red Bull Rookies Cup",
 "groups":[
 "Bikes"
 ],
@@ -1922,6 +2068,18 @@
 "disc":"MX"
 },
 {
+"series":"FIM Flat Track",
+"title":"Round 3 – Vasad",
+"date":"2027-06-05",
+"endDate":"2027-06-05",
+"location":"Vasad, Hungary",
+"source_series":"FIM Flat Track",
+"groups":[
+"Bikes"
+],
+"disc":"Flat track"
+},
+{
 "series":"IndyCar",
 "title":"Chevrolet Detroit Grand Prix",
 "date":"2027-06-06",
@@ -1958,6 +2116,19 @@
 "disc":"Circuit"
 },
 {
+"series":"Australian Off Road",
+"title":"Round 2 – Finke Desert Race",
+"date":"2027-06-11",
+"endDate":"2027-06-14",
+"location":"Alice Springs – Finke, NT",
+"source_series":"Australian Off Road",
+"groups":[
+"Bikes",
+"Cars"
+],
+"disc":"Off-road"
+},
+{
 "series":"WEC",
 "title":"24 Hours of Le Mans",
 "date":"2027-06-12",
@@ -1992,6 +2163,18 @@
 "Bikes"
 ],
 "disc":"MX"
+},
+{
+"series":"FIM Flat Track",
+"title":"Round 4 – Meissen",
+"date":"2027-06-12",
+"endDate":"2027-06-12",
+"location":"Meissen, Germany",
+"source_series":"FIM Flat Track",
+"groups":[
+"Bikes"
+],
+"disc":"Flat track"
 },
 {
 "series":"MXGP",
@@ -2192,6 +2375,18 @@
 "endDate":"2027-06-27",
 "location":"",
 "source_series":"MotoAmerica",
+"groups":[
+"Bikes"
+],
+"disc":"Circuit"
+},
+{
+"series":"Red Bull Rookies Cup",
+"title":"Round 4 – Assen",
+"date":"2027-06-25",
+"endDate":"2027-06-27",
+"location":"Assen, Netherlands",
+"source_series":"Red Bull Rookies Cup",
 "groups":[
 "Bikes"
 ],
@@ -2414,6 +2609,18 @@
 "disc":"Circuit"
 },
 {
+"series":"Red Bull Rookies Cup",
+"title":"Round 5 – Sachsenring",
+"date":"2027-07-09",
+"endDate":"2027-07-11",
+"location":"Sachsenring, Germany",
+"source_series":"Red Bull Rookies Cup",
+"groups":[
+"Bikes"
+],
+"disc":"Circuit"
+},
+{
 "series":"Formula 3",
 "title":"Red Bull Ring , Spielberg",
 "date":"2027-07-10",
@@ -2558,6 +2765,18 @@
 "disc":"MX"
 },
 {
+"series":"FIM Flat Track",
+"title":"Round 5 – Toruń",
+"date":"2027-07-17",
+"endDate":"2027-07-17",
+"location":"Toruń, Poland",
+"source_series":"FIM Flat Track",
+"groups":[
+"Bikes"
+],
+"disc":"Flat track"
+},
+{
 "series":"IndyCar",
 "title":"IndyCar Grand Prix of Barcelona",
 "date":"2027-07-18",
@@ -2592,6 +2811,19 @@
 "Cars"
 ],
 "disc":"Rally"
+},
+{
+"series":"Australian Off Road",
+"title":"Round 3 – Loveday 400",
+"date":"2027-07-23",
+"endDate":"2027-07-25",
+"location":"Loveday, SA",
+"source_series":"Australian Off Road",
+"groups":[
+"Bikes",
+"Cars"
+],
+"disc":"Off-road"
 },
 {
 "series":"Formula E",
@@ -2894,6 +3126,19 @@
 "disc":"Open-wheel"
 },
 {
+"series":"Australian Off Road",
+"title":"Round 4 – Charleville Enduro",
+"date":"2027-08-20",
+"endDate":"2027-08-22",
+"location":"Charleville, QLD",
+"source_series":"Australian Off Road",
+"groups":[
+"Bikes",
+"Cars"
+],
+"disc":"Off-road"
+},
+{
 "series":"DTM",
 "title":"Nürburgring",
 "date":"2027-08-21",
@@ -2916,6 +3161,18 @@
 "Bikes"
 ],
 "disc":"MX"
+},
+{
+"series":"FIM Flat Track",
+"title":"Round 6 – Scheeßel",
+"date":"2027-08-21",
+"endDate":"2027-08-21",
+"location":"Scheeßel, Germany",
+"source_series":"FIM Flat Track",
+"groups":[
+"Bikes"
+],
+"disc":"Flat track"
 },
 {
 "series":"MXGP",
@@ -3000,6 +3257,18 @@
 "Cars"
 ],
 "disc":"Tin-tops"
+},
+{
+"series":"Red Bull Rookies Cup",
+"title":"Round 6 – Red Bull Ring",
+"date":"2027-08-27",
+"endDate":"2027-08-29",
+"location":"Spielberg, Austria",
+"source_series":"Red Bull Rookies Cup",
+"groups":[
+"Bikes"
+],
+"disc":"Circuit"
 },
 {
 "series":"IndyCar",
@@ -3152,6 +3421,18 @@
 "endDate":"2027-09-12",
 "location":"",
 "source_series":"MotoAmerica",
+"groups":[
+"Bikes"
+],
+"disc":"Circuit"
+},
+{
+"series":"Red Bull Rookies Cup",
+"title":"Round 7 – Misano",
+"date":"2027-09-10",
+"endDate":"2027-09-12",
+"location":"Misano, Italy",
+"source_series":"Red Bull Rookies Cup",
 "groups":[
 "Bikes"
 ],
@@ -3458,6 +3739,18 @@
 "disc":"Open-wheel"
 },
 {
+"series":"FIM Flat Track",
+"title":"Round 7 – Pardubice",
+"date":"2027-10-02",
+"endDate":"2027-10-02",
+"location":"Pardubice, Czechia",
+"source_series":"FIM Flat Track",
+"groups":[
+"Bikes"
+],
+"disc":"Flat track"
+},
+{
 "series":"MXGP",
 "title":"MXGP of Switzerland",
 "date":"2027-10-03",
@@ -3626,6 +3919,19 @@
 "disc":"Rally"
 },
 {
+"series":"Australian Off Road",
+"title":"Round 5 – Kalgoorlie Desert Race",
+"date":"2027-10-21",
+"endDate":"2027-10-24",
+"location":"Kalgoorlie, WA",
+"source_series":"Australian Off Road",
+"groups":[
+"Bikes",
+"Cars"
+],
+"disc":"Off-road"
+},
+{
 "series":"MotoGP",
 "title":"Malaysia GP",
 "date":"2027-10-22",
@@ -3780,6 +4086,18 @@
 "Cars"
 ],
 "disc":"Endurance & GT"
+},
+{
+"series":"FIM Flat Track",
+"title":"Finale – Totoras (double-header)",
+"date":"2027-11-06",
+"endDate":"2027-11-07",
+"location":"Totoras, Argentina",
+"source_series":"FIM Flat Track",
+"groups":[
+"Bikes"
+],
+"disc":"Flat track"
 },
 {
 "series":"NASCAR Cup",
