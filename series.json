@@ -770,16 +770,20 @@
    ]
   },
   {
-   "name": "World Rallycross",
+   "name": "European Rallycross",
    "group": "Cars",
    "disc": "Rally",
    "sources": [
     {
      "type": "wiki",
      "q": [
-      "{y} FIA World Rallycross Championship"
+      "{y} FIA European Rallycross Championship"
      ]
     }
+   ],
+   "aka": [
+    "World Rallycross",
+    "Euro RX"
    ]
   }
  ]

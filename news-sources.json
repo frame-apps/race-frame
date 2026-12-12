@@ -333,11 +333,6 @@
       "World Rally Championship",
       "Rally Australia"
     ],
-    "World Rallycross": [
-      "World RX",
-      "Rallycross",
-      "WRX"
-    ],
     "King of the Baggers": [
       "King of the Baggers",
       "Baggers",
@@ -370,6 +365,11 @@
       "AUSMX",
       "ProMX",
       "Australian Motocross Championship"
+    ],
+    "European Rallycross": [
+      "Euro RX",
+      "European Rallycross",
+      "Rallycross"
     ]
   }
 }

@@ -84,3 +84,159 @@ date,end_date,time,timezone,series,title,location,source
 2027-07-17,2027-07-18,,,AUSMX,Round 6 – Appin,"Appin, NSW",https://www.motoonline.com/au/dates-set-in-provisional-2027-ausmx-calendar/
 2027-08-07,2027-08-08,,,AUSMX,Round 7 – Rockhampton,"Rockhampton, Qld",https://www.ma.org.au/bega-and-rockhampton-complete-2027-ausmx-calendar/
 2027-08-14,2027-08-15,,,AUSMX,Round 8 – Green Park (final),"Green Park, Conondale, Qld",https://www.ma.org.au/bega-and-rockhampton-complete-2027-ausmx-calendar/
+# --- Formula 1 2027 (official calendar; dropped automatically once Jolpica publishes 2027) ---
+2027-02-24,2027-02-27,,,Formula 1,Pre-Season Testing,"Sakhir, Bahrain",https://www.formula1.com/en/racing/2027
+2027-03-12,2027-03-14,,,Formula 1,Bahrain Grand Prix,"Sakhir, Bahrain",https://www.formula1.com/en/racing/2027
+2027-03-19,2027-03-21,,,Formula 1,Saudi Arabian Grand Prix,"Jeddah, Saudi Arabia",https://www.formula1.com/en/racing/2027
+2027-04-02,2027-04-04,,,Formula 1,Australian Grand Prix,"Albert Park, Melbourne",https://www.formula1.com/en/racing/2027
+2027-04-09,2027-04-11,,,Formula 1,Japanese Grand Prix,"Suzuka, Japan",https://www.formula1.com/en/racing/2027
+2027-04-16,2027-04-18,,,Formula 1,Chinese Grand Prix,"Shanghai, China",https://www.formula1.com/en/racing/2027
+2027-04-30,2027-05-02,,,Formula 1,Miami Grand Prix,"Miami, USA",https://www.formula1.com/en/racing/2027
+2027-05-21,2027-05-23,,,Formula 1,Canadian Grand Prix,"Montreal, Canada",https://www.formula1.com/en/racing/2027
+2027-06-04,2027-06-06,,,Formula 1,Monaco Grand Prix,"Monte Carlo, Monaco",https://www.formula1.com/en/racing/2027
+2027-06-18,2027-06-20,,,Formula 1,Portuguese Grand Prix,"Portimão, Portugal",https://www.formula1.com/en/racing/2027
+2027-07-02,2027-07-04,,,Formula 1,British Grand Prix,"Silverstone, UK",https://www.formula1.com/en/racing/2027
+2027-07-09,2027-07-11,,,Formula 1,Austrian Grand Prix,"Spielberg, Austria",https://www.formula1.com/en/racing/2027
+2027-07-23,2027-07-25,,,Formula 1,Belgian Grand Prix,"Spa-Francorchamps, Belgium",https://www.formula1.com/en/racing/2027
+2027-07-30,2027-08-01,,,Formula 1,Hungarian Grand Prix,"Budapest, Hungary",https://www.formula1.com/en/racing/2027
+2027-09-03,2027-09-05,,,Formula 1,Italian Grand Prix,"Monza, Italy",https://www.formula1.com/en/racing/2027
+2027-09-10,2027-09-12,,,Formula 1,Spanish Grand Prix,"Madrid, Spain",https://www.formula1.com/en/racing/2027
+2027-09-24,2027-09-26,,,Formula 1,Azerbaijan Grand Prix,"Baku, Azerbaijan",https://www.formula1.com/en/racing/2027
+2027-10-01,2027-10-03,,,Formula 1,Turkish Grand Prix,"Istanbul, Türkiye",https://www.formula1.com/en/racing/2027
+2027-10-08,2027-10-10,,,Formula 1,Singapore Grand Prix,"Marina Bay, Singapore",https://www.formula1.com/en/racing/2027
+2027-10-22,2027-10-24,,,Formula 1,United States Grand Prix,"Austin, USA",https://www.formula1.com/en/racing/2027
+2027-10-29,2027-10-31,,,Formula 1,Mexico City Grand Prix,"Mexico City, Mexico",https://www.formula1.com/en/racing/2027
+2027-11-05,2027-11-07,,,Formula 1,São Paulo Grand Prix,"Interlagos, Brazil",https://www.formula1.com/en/racing/2027
+2027-11-18,2027-11-20,,,Formula 1,Las Vegas Grand Prix,"Las Vegas, USA",https://www.formula1.com/en/racing/2027
+2027-12-03,2027-12-05,,,Formula 1,Qatar Grand Prix,"Lusail, Qatar",https://www.formula1.com/en/racing/2027
+2027-12-10,2027-12-12,,,Formula 1,Abu Dhabi Grand Prix,"Yas Marina, Abu Dhabi",https://www.formula1.com/en/racing/2027
+# --- Formula 2 2027 ---
+2027-03-12,2027-03-14,,,Formula 2,Round 1 – Bahrain,"Sakhir, Bahrain",https://www.planetf1.com/f1-races/f1-calendar-update-f2-f3-canadian-grand-prix
+2027-03-19,2027-03-21,,,Formula 2,Round 2 – Saudi Arabia,"Jeddah, Saudi Arabia",https://www.planetf1.com/f1-races/f1-calendar-update-f2-f3-canadian-grand-prix
+2027-04-02,2027-04-04,,,Formula 2,Round 3 – Australia,"Albert Park, Melbourne",https://www.planetf1.com/f1-races/f1-calendar-update-f2-f3-canadian-grand-prix
+2027-05-21,2027-05-23,,,Formula 2,Round 4 – Canada,"Montreal, Canada",https://www.planetf1.com/f1-races/f1-calendar-update-f2-f3-canadian-grand-prix
+2027-06-03,2027-06-06,,,Formula 2,Round 5 – Monaco,"Monte Carlo, Monaco",https://www.planetf1.com/f1-races/f1-calendar-update-f2-f3-canadian-grand-prix
+2027-07-02,2027-07-04,,,Formula 2,Round 6 – Great Britain,"Silverstone, UK",https://www.planetf1.com/f1-races/f1-calendar-update-f2-f3-canadian-grand-prix
+2027-07-09,2027-07-11,,,Formula 2,Round 7 – Austria,"Spielberg, Austria",https://www.planetf1.com/f1-races/f1-calendar-update-f2-f3-canadian-grand-prix
+2027-09-03,2027-09-05,,,Formula 2,Round 8 – Italy,"Monza, Italy",https://www.planetf1.com/f1-races/f1-calendar-update-f2-f3-canadian-grand-prix
+2027-09-10,2027-09-12,,,Formula 2,Round 9 – Spain,"Madrid, Spain",https://www.planetf1.com/f1-races/f1-calendar-update-f2-f3-canadian-grand-prix
+2027-09-24,2027-09-26,,,Formula 2,Round 10 – Azerbaijan,"Baku, Azerbaijan",https://www.planetf1.com/f1-races/f1-calendar-update-f2-f3-canadian-grand-prix
+2027-10-01,2027-10-03,,,Formula 2,Round 11 – Türkiye,"Istanbul, Türkiye",https://www.planetf1.com/f1-races/f1-calendar-update-f2-f3-canadian-grand-prix
+2027-10-29,2027-10-31,,,Formula 2,Round 12 – Mexico,"Mexico City, Mexico",https://www.planetf1.com/f1-races/f1-calendar-update-f2-f3-canadian-grand-prix
+2027-12-03,2027-12-05,,,Formula 2,Round 13 – Qatar,"Lusail, Qatar",https://www.planetf1.com/f1-races/f1-calendar-update-f2-f3-canadian-grand-prix
+2027-12-10,2027-12-12,,,Formula 2,Round 14 – Abu Dhabi,"Yas Marina, Abu Dhabi",https://www.planetf1.com/f1-races/f1-calendar-update-f2-f3-canadian-grand-prix
+# --- WorldSSP 2027 (every WorldSBK round) and WorldSPB 2027 (8 rounds) ---
+2027-02-19,2027-02-21,,,WorldSSP,Round 1 – Australia,Phillip Island,https://rtrsports.com/en/blog/wsbk-2027-calendar/
+2027-03-19,2027-03-21,,,WorldSSP,Round 2 – Portugal,Autodromo Internacional do Algarve,https://rtrsports.com/en/blog/wsbk-2027-calendar/
+2027-04-02,2027-04-04,,,WorldSSP,Round 3 – Spain,"Circuit Ricardo Tormo, Valencia",https://rtrsports.com/en/blog/wsbk-2027-calendar/
+2027-04-16,2027-04-18,,,WorldSSP,Round 4 – Netherlands,TT Circuit Assen,https://rtrsports.com/en/blog/wsbk-2027-calendar/
+2027-05-21,2027-05-23,,,WorldSSP,Round 5 – Aragon,MotorLand Aragon,https://rtrsports.com/en/blog/wsbk-2027-calendar/
+2027-06-04,2027-06-06,,,WorldSSP,Round 6 – Czechia,Autodrom Most,https://rtrsports.com/en/blog/wsbk-2027-calendar/
+2027-06-18,2027-06-20,,,WorldSSP,Round 7 – Italy,Misano World Circuit,https://rtrsports.com/en/blog/wsbk-2027-calendar/
+2027-07-09,2027-07-11,,,WorldSSP,Round 8 – Great Britain,Donington Park,https://rtrsports.com/en/blog/wsbk-2027-calendar/
+2027-09-03,2027-09-05,,,WorldSSP,Round 9 – France,Magny-Cours,https://rtrsports.com/en/blog/wsbk-2027-calendar/
+2027-09-24,2027-09-26,,,WorldSSP,Round 10 – Italy,Cremona Circuit,https://rtrsports.com/en/blog/wsbk-2027-calendar/
+2027-10-15,2027-10-17,,,WorldSSP,Round 11 – Portugal,Circuito Estoril,https://rtrsports.com/en/blog/wsbk-2027-calendar/
+2027-10-29,2027-10-31,,,WorldSSP,Round 12 – China,Shanghai International Circuit,https://rtrsports.com/en/blog/wsbk-2027-calendar/
+2027-03-19,2027-03-21,,,WorldSPB,Round 2 – Portugal,Autodromo Internacional do Algarve,https://racingcalendar.net/championship/fim-sportbike-world-championship/2027
+2027-04-02,2027-04-04,,,WorldSPB,Round 3 – Spain,"Circuit Ricardo Tormo, Valencia",https://racingcalendar.net/championship/fim-sportbike-world-championship/2027
+2027-04-16,2027-04-18,,,WorldSPB,Round 4 – Netherlands,TT Circuit Assen,https://racingcalendar.net/championship/fim-sportbike-world-championship/2027
+2027-05-21,2027-05-23,,,WorldSPB,Round 5 – Aragon,MotorLand Aragon,https://racingcalendar.net/championship/fim-sportbike-world-championship/2027
+2027-06-18,2027-06-20,,,WorldSPB,Round 7 – Italy,Misano World Circuit,https://racingcalendar.net/championship/fim-sportbike-world-championship/2027
+2027-07-09,2027-07-11,,,WorldSPB,Round 8 – Great Britain,Donington Park,https://racingcalendar.net/championship/fim-sportbike-world-championship/2027
+2027-09-03,2027-09-05,,,WorldSPB,Round 9 – France,Magny-Cours,https://racingcalendar.net/championship/fim-sportbike-world-championship/2027
+2027-10-15,2027-10-17,,,WorldSPB,Round 11 – Portugal,Circuito Estoril,https://racingcalendar.net/championship/fim-sportbike-world-championship/2027
+# --- British Superbikes 2027 (British Supersport runs at the same weekends) ---
+2027-05-01,2027-05-03,,Europe/London,British Superbikes,Round 1 – Oulton Park,"Oulton Park, Cheshire",https://www.crash.net/bsb/news/1107578/1/bsb-reveals-2027-calendar-rare-summer-addition
+2027-05-21,2027-05-23,,Europe/London,British Superbikes,Round 2 – Donington Park,"Donington Park, Leicestershire",https://www.crash.net/bsb/news/1107578/1/bsb-reveals-2027-calendar-rare-summer-addition
+2027-06-18,2027-06-20,,Europe/London,British Superbikes,Round 3 – Knockhill,"Knockhill, Fife",https://www.crash.net/bsb/news/1107578/1/bsb-reveals-2027-calendar-rare-summer-addition
+2027-07-02,2027-07-04,,Europe/London,British Superbikes,Round 4 – Snetterton,"Snetterton, Norfolk",https://www.crash.net/bsb/news/1107578/1/bsb-reveals-2027-calendar-rare-summer-addition
+2027-07-16,2027-07-18,,Europe/London,British Superbikes,Round 5 – Brands Hatch,"Brands Hatch, Kent",https://www.crash.net/bsb/news/1107578/1/bsb-reveals-2027-calendar-rare-summer-addition
+2027-07-30,2027-08-01,,Europe/London,British Superbikes,Round 6 – Oulton Park,"Oulton Park, Cheshire",https://www.crash.net/bsb/news/1107578/1/bsb-reveals-2027-calendar-rare-summer-addition
+2027-08-06,2027-08-08,,Europe/London,British Superbikes,Round 7 – Thruxton,"Thruxton, Hampshire",https://www.crash.net/bsb/news/1107578/1/bsb-reveals-2027-calendar-rare-summer-addition
+2027-08-28,2027-08-30,,Europe/London,British Superbikes,Round 8 – Cadwell Park,"Cadwell Park, Lincolnshire",https://www.crash.net/bsb/news/1107578/1/bsb-reveals-2027-calendar-rare-summer-addition
+2027-09-17,2027-09-19,,Europe/London,British Superbikes,Round 9 – TT Circuit Assen,"Assen, Netherlands",https://www.crash.net/bsb/news/1107578/1/bsb-reveals-2027-calendar-rare-summer-addition
+2027-10-01,2027-10-03,,Europe/London,British Superbikes,Round 10 – Donington Park,"Donington Park, Leicestershire",https://www.crash.net/bsb/news/1107578/1/bsb-reveals-2027-calendar-rare-summer-addition
+2027-10-15,2027-10-17,,Europe/London,British Superbikes,Round 11 – Brands Hatch (finale),"Brands Hatch, Kent",https://www.crash.net/bsb/news/1107578/1/bsb-reveals-2027-calendar-rare-summer-addition
+2027-05-01,2027-05-03,,Europe/London,British Supersport,Round 1 – Oulton Park,"Oulton Park, Cheshire",https://www.crash.net/bsb/news/1107578/1/bsb-reveals-2027-calendar-rare-summer-addition
+2027-05-21,2027-05-23,,Europe/London,British Supersport,Round 2 – Donington Park,"Donington Park, Leicestershire",https://www.crash.net/bsb/news/1107578/1/bsb-reveals-2027-calendar-rare-summer-addition
+2027-06-18,2027-06-20,,Europe/London,British Supersport,Round 3 – Knockhill,"Knockhill, Fife",https://www.crash.net/bsb/news/1107578/1/bsb-reveals-2027-calendar-rare-summer-addition
+2027-07-02,2027-07-04,,Europe/London,British Supersport,Round 4 – Snetterton,"Snetterton, Norfolk",https://www.crash.net/bsb/news/1107578/1/bsb-reveals-2027-calendar-rare-summer-addition
+2027-07-16,2027-07-18,,Europe/London,British Supersport,Round 5 – Brands Hatch,"Brands Hatch, Kent",https://www.crash.net/bsb/news/1107578/1/bsb-reveals-2027-calendar-rare-summer-addition
+2027-07-30,2027-08-01,,Europe/London,British Supersport,Round 6 – Oulton Park,"Oulton Park, Cheshire",https://www.crash.net/bsb/news/1107578/1/bsb-reveals-2027-calendar-rare-summer-addition
+2027-08-06,2027-08-08,,Europe/London,British Supersport,Round 7 – Thruxton,"Thruxton, Hampshire",https://www.crash.net/bsb/news/1107578/1/bsb-reveals-2027-calendar-rare-summer-addition
+2027-08-28,2027-08-30,,Europe/London,British Supersport,Round 8 – Cadwell Park,"Cadwell Park, Lincolnshire",https://www.crash.net/bsb/news/1107578/1/bsb-reveals-2027-calendar-rare-summer-addition
+2027-09-17,2027-09-19,,Europe/London,British Supersport,Round 9 – TT Circuit Assen,"Assen, Netherlands",https://www.crash.net/bsb/news/1107578/1/bsb-reveals-2027-calendar-rare-summer-addition
+2027-10-01,2027-10-03,,Europe/London,British Supersport,Round 10 – Donington Park,"Donington Park, Leicestershire",https://www.crash.net/bsb/news/1107578/1/bsb-reveals-2027-calendar-rare-summer-addition
+2027-10-15,2027-10-17,,Europe/London,British Supersport,Round 11 – Brands Hatch (finale),"Brands Hatch, Kent",https://www.crash.net/bsb/news/1107578/1/bsb-reveals-2027-calendar-rare-summer-addition
+# --- TrialGP 2027 (provisional) ---
+2027-04-16,2027-04-18,,,TrialGP,Round 1 – TrialGP of Spain,"Benahavís, Spain",https://www.cyclenews.com/2026/09/article/2027-fim-trialgp-calendar/
+2027-04-23,2027-04-25,,,TrialGP,Round 2 – TrialGP of Portugal,"Viana do Castelo, Portugal",https://www.cyclenews.com/2026/09/article/2027-fim-trialgp-calendar/
+2027-05-21,2027-05-23,,,TrialGP,Round 3 – TrialGP of USA,"Sequatchie, Tennessee, USA",https://www.cyclenews.com/2026/09/article/2027-fim-trialgp-calendar/
+2027-06-04,2027-06-06,,,TrialGP,Round 4 – TrialGP of Japan,"Motegi, Japan",https://www.cyclenews.com/2026/09/article/2027-fim-trialgp-calendar/
+2027-06-18,2027-06-20,,,TrialGP,Round 5 – TrialGP of Andorra,"Sant Julià de Lòria, Andorra",https://www.cyclenews.com/2026/09/article/2027-fim-trialgp-calendar/
+2027-06-25,2027-06-27,,,TrialGP,Round 6 – TrialGP of Italy,"Fiumalbo, Italy",https://www.cyclenews.com/2026/09/article/2027-fim-trialgp-calendar/
+2027-08-27,2027-08-29,,,TrialGP,Round 7 – TrialGP of Great Britain,"Geddington, UK",https://www.cyclenews.com/2026/09/article/2027-fim-trialgp-calendar/
+2027-09-17,2027-09-19,,,TrialGP,Round 8 – TrialGP of France,"La Bresse, France",https://www.cyclenews.com/2026/09/article/2027-fim-trialgp-calendar/
+2027-09-25,2027-09-26,,,TrialGP,Trial des Nations,"Cahors, France",https://www.cyclenews.com/2026/09/article/2027-fim-trialgp-calendar/
+# --- X-Trial 2026/27 (remaining rounds) ---
+2026-12-27,,,,X-Trial,Round 2 – Pamplona,"Pamplona, Spain",https://www.cyclenews.com/2026/10/article/2027-fim-x-trial-world-championship-calendar/
+2027-01-23,,,,X-Trial,Round 3 – Leeds,"Leeds, UK",https://www.cyclenews.com/2026/10/article/2027-fim-x-trial-world-championship-calendar/
+2027-01-30,,,,X-Trial,Round 4 – Chambéry,"Chambéry, France",https://www.cyclenews.com/2026/10/article/2027-fim-x-trial-world-championship-calendar/
+2027-02-06,,,,X-Trial,Round 5 – Barcelona,"Barcelona, Spain",https://www.cyclenews.com/2026/10/article/2027-fim-x-trial-world-championship-calendar/
+2027-02-19,,,,X-Trial,Round 6 – Marseille,"Marseille, France",https://www.cyclenews.com/2026/10/article/2027-fim-x-trial-world-championship-calendar/
+2027-03-05,,,,X-Trial,Round 7 – Clermont-Ferrand,"Clermont-Ferrand, France",https://www.cyclenews.com/2026/10/article/2027-fim-x-trial-world-championship-calendar/
+2027-04-03,,,,X-Trial,Round 8 – Spain (venue TBA),"Spain",https://www.cyclenews.com/2026/10/article/2027-fim-x-trial-world-championship-calendar/
+# --- EnduroGP 2027 (provisional; Greece venue Loutraki per Nov 2026 update) ---
+2027-04-02,2027-04-04,,,EnduroGP,Round 1 – GP of Spain,"Valverde del Camino, Spain",https://www.mxlarge.com/news/endurogp-2027-calendar
+2027-04-23,2027-04-25,,,EnduroGP,Round 2 – GP of Spain II,"Oliana, Spain",https://www.mxlarge.com/news/endurogp-2027-calendar
+2027-06-11,2027-06-13,,,EnduroGP,Round 3 – GP of Portugal,"Fafe, Portugal",https://www.mxlarge.com/news/endurogp-2027-calendar
+2027-06-18,2027-06-20,,,EnduroGP,Round 4 – GP of Portugal II,"Fafe, Portugal",https://www.mxlarge.com/news/endurogp-2027-calendar
+2027-07-02,2027-07-04,,,EnduroGP,Round 5 – GP of Italy,"Carpineti, Italy",https://www.mxlarge.com/news/endurogp-2027-calendar
+2027-07-30,2027-08-01,,,EnduroGP,Round 6 – GP of Isle of Man,"Douglas, Isle of Man",https://www.mxlarge.com/news/endurogp-2027-calendar
+2027-10-15,2027-10-17,,,EnduroGP,Round 7 – GP of Greece,"Loutraki, Greece",https://www.mxlarge.com/news/endurogp-2027-calendar
+2027-10-22,2027-10-24,,,EnduroGP,Round 8 – GP of Greece II,"Loutraki, Greece",https://www.mxlarge.com/news/endurogp-2027-calendar
+# --- Hard Enduro World Championship 2027 ---
+2027-04-17,2027-04-18,,,Hard Enduro,Round 1 – Tong Hard Enduro,"Tong, Bradford, UK",https://www.cyclenews.com/2026/11/article/2027-fim-hard-enduro-world-championship-calendar/
+2027-04-30,2027-05-02,,,Hard Enduro,Round 2 – Extreme Lagares,"Porto, Portugal",https://www.cyclenews.com/2026/11/article/2027-fim-hard-enduro-world-championship-calendar/
+2027-05-14,2027-05-16,,,Hard Enduro,Round 3 – Italian Hard Enduro,"Siena, Italy",https://www.cyclenews.com/2026/11/article/2027-fim-hard-enduro-world-championship-calendar/
+2027-06-17,2027-06-19,,,Hard Enduro,Round 4 – Silver Kings,"Kellogg, Idaho, USA",https://www.cyclenews.com/2026/11/article/2027-fim-hard-enduro-world-championship-calendar/
+2027-08-19,2027-08-21,,,Hard Enduro,Round 5 – Forza Orza,"Orsa, Sweden",https://www.cyclenews.com/2026/11/article/2027-fim-hard-enduro-world-championship-calendar/
+2027-09-03,2027-09-05,,,Hard Enduro,Round 6 – Abestone Rodeo,"Abetone, Italy",https://www.cyclenews.com/2026/11/article/2027-fim-hard-enduro-world-championship-calendar/
+2027-09-24,2027-09-26,,,Hard Enduro,Round 7 – Hixpania,"Aguilar de Campoo, Spain",https://www.cyclenews.com/2026/11/article/2027-fim-hard-enduro-world-championship-calendar/
+2027-10-08,2027-10-10,,,Hard Enduro,Round 8 – Sea to Sky,"Kemer, Türkiye",https://www.cyclenews.com/2026/11/article/2027-fim-hard-enduro-world-championship-calendar/
+2027-10-22,2027-10-24,,,Hard Enduro,Round 9 – Getzen Rodeo,"Griessbach, Germany",https://www.cyclenews.com/2026/11/article/2027-fim-hard-enduro-world-championship-calendar/
+# --- SuperEnduro 2026/27 (remaining rounds) ---
+2027-01-09,,,,SuperEnduro,Round 2 – GP of Germany,"Riesa, Germany",https://superenduro.org/2026-2027-fim-superenduro-world-championship-calendar/
+2027-01-23,,,,SuperEnduro,Round 3 – GP of Spain,"Bilbao, Spain",https://superenduro.org/2026-2027-fim-superenduro-world-championship-calendar/
+2027-01-30,,,,SuperEnduro,Round 4 – GP of Serbia,"Belgrade, Serbia",https://superenduro.org/2026-2027-fim-superenduro-world-championship-calendar/
+2027-02-06,,,,SuperEnduro,Round 5 – GP of Hungary,"Budapest, Hungary",https://superenduro.org/2026-2027-fim-superenduro-world-championship-calendar/
+2027-02-27,,,,SuperEnduro,Round 6 – GP of France,"Paris, France",https://superenduro.org/2026-2027-fim-superenduro-world-championship-calendar/
+2027-03-06,,,,SuperEnduro,Round 7 – GP of Great Britain (finale),"Newcastle, UK",https://superenduro.org/2026-2027-fim-superenduro-world-championship-calendar/
+# --- American Flat Track 2027 ---
+2027-03-10,,,,American Flat Track,Round 1 – Daytona Short Track I,"Daytona Beach, FL",https://www.cyclenews.com/2026/12/article/2027-american-flat-track-schedule/
+2027-03-11,,,,American Flat Track,Round 2 – Daytona Short Track II,"Daytona Beach, FL",https://www.cyclenews.com/2026/12/article/2027-american-flat-track-schedule/
+2027-03-20,,,,American Flat Track,Round 3 – Senoia Short Track,"Senoia, GA",https://www.cyclenews.com/2026/12/article/2027-american-flat-track-schedule/
+2027-04-03,,,,American Flat Track,Round 4 – Sidewinder Half-Mile,"Casa Grande, AZ",https://www.cyclenews.com/2026/12/article/2027-american-flat-track-schedule/
+2027-04-10,,,,American Flat Track,Round 5 – Ventura Short Track,"Ventura, CA",https://www.cyclenews.com/2026/12/article/2027-american-flat-track-schedule/
+2027-04-17,,,,American Flat Track,Round 6 – Silver Dollar Short Track,"Chico, CA",https://www.cyclenews.com/2026/12/article/2027-american-flat-track-schedule/
+2027-05-01,,,,American Flat Track,Round 7 – Talladega Short Track,"Eastaboga, AL",https://www.cyclenews.com/2026/12/article/2027-american-flat-track-schedule/
+2027-05-22,,,,American Flat Track,Round 8 – Belleville Bull Ring Bash,"Belleville, IL",https://www.cyclenews.com/2026/12/article/2027-american-flat-track-schedule/
+2027-06-12,,,,American Flat Track,Round 9 – Mansfield Half-Mile,"Mansfield, OH",https://www.cyclenews.com/2026/12/article/2027-american-flat-track-schedule/
+2027-06-25,,,,American Flat Track,Round 10 – Lima Half-Mile I,"Lima, OH",https://www.cyclenews.com/2026/12/article/2027-american-flat-track-schedule/
+2027-06-26,,,,American Flat Track,Round 11 – Lima Half-Mile II,"Lima, OH",https://www.cyclenews.com/2026/12/article/2027-american-flat-track-schedule/
+2027-07-10,,,,American Flat Track,Round 12 – Williams Grove Half-Mile,"Mechanicsburg, PA",https://www.cyclenews.com/2026/12/article/2027-american-flat-track-schedule/
+2027-08-21,,,,American Flat Track,Round 13 – Peoria TT,"Peoria, IL",https://www.cyclenews.com/2026/12/article/2027-american-flat-track-schedule/
+2027-09-04,,,,American Flat Track,Round 14 – Springfield Mile I,"Springfield, IL",https://www.cyclenews.com/2026/12/article/2027-american-flat-track-schedule/
+2027-09-05,,,,American Flat Track,Round 15 – Springfield Mile II,"Springfield, IL",https://www.cyclenews.com/2026/12/article/2027-american-flat-track-schedule/
+2027-09-11,,,,American Flat Track,Round 16 – Grand National Finale,"Georgetown, DE",https://www.cyclenews.com/2026/12/article/2027-american-flat-track-schedule/
+# --- World Rally-Raid 2027 (round 1 is the Dakar, listed under its own series) ---
+2027-03-21,2027-03-26,,,World Rally-Raid,Round 2 – Abu Dhabi Desert Challenge,"Abu Dhabi, UAE",https://www.cyclenews.com/2026/08/article/2027-fim-world-rally-raid-championship-calendar/
+2027-06-14,2027-06-19,,,World Rally-Raid,Round 3 – South African Safari Rally,"South Africa",https://www.cyclenews.com/2026/08/article/2027-fim-world-rally-raid-championship-calendar/
+2027-09-21,2027-09-26,,,World Rally-Raid,Round 4 – Rally-Raid Portugal,"Portugal",https://www.cyclenews.com/2026/08/article/2027-fim-world-rally-raid-championship-calendar/
+2027-10-24,2027-10-29,,,World Rally-Raid,Round 5 – Rallye du Maroc,"Morocco",https://www.cyclenews.com/2026/08/article/2027-fim-world-rally-raid-championship-calendar/
+# --- Isle of Man TT / North West 200 / MXoN / Speedway of Nations 2027 ---
+2027-05-31,2027-06-12,,Europe/Isle_of_Man,Isle of Man TT,Isle of Man TT Races,"Mountain Course, Isle of Man",https://www.crash.net/rr/news/1095661
+2027-05-10,2027-05-15,,Europe/London,North West 200,North West 200 (dates provisional),"Triangle circuit, Portstewart, NI",https://www.visitcausewaycoastandglens.com
+2027-10-09,2027-10-10,,Europe/Amsterdam,Motocross des Nations,Motocross of Nations,"TT Circuit Assen, Netherlands",https://www.nbcsports.com/motor-sports/news/2027-motocross-of-nations-to-be-hosted-in-the-netherlands
+2027-08-28,,,Europe/Stockholm,Speedway of Nations,Speedway of Nations Final,"Västervik, Sweden",https://www.flashscore.pl/wiadomosci/kalendarz-fim-peedway-grand-prix-2027-zawody-w-polsce/GrVhoras/
