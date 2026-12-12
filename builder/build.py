@@ -525,12 +525,22 @@ def main():
             uniq.append(e)
     uniq.sort(key=lambda e: e.get("start") or (e["date"] + "T00:00:00Z"))
 
+    # coverage: how many upcoming events each series has, so gaps are easy to spot (and to fill)
+    upcoming = {}
+    for e in uniq:
+        if ev_end(e) >= NOW:
+            upcoming[e["source_series"]] = upcoming.get(e["source_series"], 0) + 1
+    for r in report:
+        r["upcoming"] = upcoming.get(r["series"], 0)
+    needs = [r["series"] for r in report if not r["upcoming"]]
+
     os.makedirs(os.path.dirname(FEED), exist_ok=True)
-    feed = {"generated": iso(NOW), "count": len(uniq), "sources": report, "events": uniq}
+    feed = {"generated": iso(NOW), "count": len(uniq), "needs_dates": needs, "sources": report, "events": uniq}
     with open(FEED, "w", encoding="utf-8") as f:
         json.dump(feed, f, ensure_ascii=False, indent=0, separators=(",", ":"))
     ok = sum(1 for r in report if r["status"] == "ok")
     log(f"\nWrote {len(uniq)} events; {ok}/{len(report)} series refreshed.")
+    log(f"Series with no upcoming events ({len(needs)}): {', '.join(needs)}")
     for r in report:
         if r["status"] != "ok":
             log(f"  {r['status']:5} {r['series']}  {r['error'] or ''}")

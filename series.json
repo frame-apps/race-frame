@@ -1,5 +1,5 @@
 {
- "_help": "Each series: name, group (Bikes/Cars, or a list), disc (discipline filter), source. Sources: jolpica, motogp, wiki (Wikipedia season page found by search; {y} = year, {y2} = 2-digit next year, {yn} = next year), tsdb (TheSportsDB league id, next event only). A series can list several sources; the first that returns events wins.",
+ "_help": "Each series: name, group (Bikes/Cars, or a list), disc (discipline filter), source. Sources: jolpica, motogp, wiki (Wikipedia season page found by search; {y} = year, {y2} = 2-digit next year, {yn} = next year), tsdb (TheSportsDB league id, next event only). A series can list several sources; the first that returns events wins. Optional \"aka\": earlier names of the series (kept for news tagging).",
  "series": [
   {
    "name": "Formula 1",
@@ -320,17 +320,21 @@
    ]
   },
   {
-   "name": "ProMX",
+   "name": "AUSMX",
    "group": "Bikes",
    "disc": "MX",
    "sources": [
     {
      "type": "wiki",
      "q": [
-      "{y} ProMX Championship",
-      "{y} Australian Motocross Championship"
+      "{y} AUSMX Championship",
+      "{y} Australian Motocross Championship",
+      "{y} ProMX Championship"
      ]
     }
+   ],
+   "aka": [
+    "ProMX"
    ]
   },
   {

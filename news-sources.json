@@ -210,9 +210,6 @@
       "MX2",
       "Motocross World Championship"
     ],
-    "ProMX": [
-      "ProMX"
-    ],
     "Motocross des Nations": [
       "Motocross of Nations",
       "Motocross des Nations",
@@ -368,6 +365,11 @@
     ],
     "FIM Flat Track": [
       "Flat Track World Championship"
+    ],
+    "AUSMX": [
+      "AUSMX",
+      "ProMX",
+      "Australian Motocross Championship"
     ]
   }
 }
