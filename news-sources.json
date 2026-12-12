@@ -340,6 +340,34 @@
       "World RX",
       "Rallycross",
       "WRX"
+    ],
+    "King of the Baggers": [
+      "King of the Baggers",
+      "Baggers",
+      "KOTB"
+    ],
+    "Super Hooligans": [
+      "Super Hooligan",
+      "Hooligans"
+    ],
+    "Daytona 200": [
+      "Daytona 200"
+    ],
+    "Red Bull Rookies Cup": [
+      "Rookies Cup",
+      "Red Bull Rookies"
+    ],
+    "British Supersport": [
+      "British Supersport"
+    ],
+    "Australian Off Road": [
+      "Finke",
+      "AORC",
+      "Off Road Championship",
+      "Kalgoorlie Desert Race"
+    ],
+    "FIM Flat Track": [
+      "Flat Track World Championship"
     ]
   }
 }
