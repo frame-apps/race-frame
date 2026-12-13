@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-13T00:08:13Z",
+ "generated": "2026-12-13T00:14:34Z",
  "series": [
   {
    "series": "Formula 1",
@@ -23,6 +23,637 @@
      ]
     }
    ]
+  },
+  {
+   "series": "MotoGP",
+   "groups": [
+    "Bikes"
+   ],
+   "disc": "Circuit",
+   "tables": [
+    {
+     "cls": "MotoGP",
+     "season": "2026",
+     "source": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/2026_MotoGP_World_Championship",
+     "riders": [
+      {
+       "name": "Jack Miller",
+       "pos": 19,
+       "pts": "34",
+       "last": "P20 (VAL)"
+      }
+     ]
+    },
+    {
+     "cls": "Moto2",
+     "season": "2026",
+     "source": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/2026_Moto2_World_Championship",
+     "riders": [
+      {
+       "name": "Senna Agius",
+       "pos": 6,
+       "pts": "216",
+       "last": "P1 (VAL)"
+      },
+      {
+       "name": "Jacob Roulstone",
+       "pos": 34,
+       "pts": "0",
+       "last": "P22 (NED)"
+      }
+     ]
+    },
+    {
+     "cls": "Moto3",
+     "season": "2026",
+     "source": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/2026_Moto3_World_Championship",
+     "riders": [
+      {
+       "name": "Joel Kelso",
+       "pos": 15,
+       "pts": "85",
+       "last": "DNS (VAL)"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "series": "WorldSBK",
+   "groups": [
+    "Bikes"
+   ],
+   "disc": "Circuit",
+   "tables": [
+    {
+     "cls": "Rider changes",
+     "season": "2026",
+     "source": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/2026_Superbike_World_Championship",
+     "riders": [
+      {
+       "name": "Remy Gardner",
+       "pos": 16,
+       "pts": "63",
+       "last": "P19 (JER R2)"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "series": "WorldSSP",
+   "groups": [
+    "Bikes"
+   ],
+   "disc": "Circuit",
+   "tables": [
+    {
+     "cls": "",
+     "season": "2026",
+     "source": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/2026_Supersport_World_Championship",
+     "riders": [
+      {
+       "name": "Oli Bayliss",
+       "pos": 14,
+       "pts": "94",
+       "last": "P19 (EST R2)"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "series": "WorldSPB",
+   "groups": [
+    "Bikes"
+   ],
+   "disc": "Circuit",
+   "tables": [
+    {
+     "cls": "",
+     "season": "2026",
+     "source": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/2026_Sportbike_World_Championship",
+     "riders": [
+      {
+       "name": "Carter Thompson",
+       "pos": 3,
+       "pts": "193",
+       "last": "P1 (JER R2)"
+      },
+      {
+       "name": "Taiyo Aksu",
+       "pos": 24,
+       "pts": "14",
+       "last": "P17 (ARA R2)"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "series": "British Superbikes",
+   "groups": [
+    "Bikes"
+   ],
+   "disc": "Circuit",
+   "tables": [
+    {
+     "cls": "Calendar changes",
+     "season": "2026",
+     "source": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/2026_British_Superbike_Championship",
+     "riders": [
+      {
+       "name": "Jason O'Halloran",
+       "pos": 12,
+       "pts": "178",
+       "last": "P7 (BRH R3)"
+      },
+      {
+       "name": "Josh Brookes",
+       "pos": 15,
+       "pts": "134",
+       "last": "P13 (BRH R3)"
+      },
+      {
+       "name": "Brayden Elliott",
+       "pos": 26,
+       "pts": "1",
+       "last": "P21 (BRH R3)"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "series": "AMA Supercross",
+   "groups": [
+    "Bikes"
+   ],
+   "disc": "SX",
+   "tables": [
+    {
+     "cls": "Entry list",
+     "season": "2026",
+     "source": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/2026_AMA_Supercross_Championship",
+     "riders": [
+      {
+       "name": "Hunter Lawrence",
+       "pos": 2,
+       "pts": "346",
+       "last": "P7 (SLC)"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "series": "AMA Pro Motocross",
+   "groups": [
+    "Bikes"
+   ],
+   "disc": "MX",
+   "tables": [
+    {
+     "cls": "Entry list",
+     "season": "2026",
+     "source": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/2026_AMA_National_Motocross_Championship",
+     "riders": [
+      {
+       "name": "Hunter Lawrence",
+       "pos": 1,
+       "pts": "474",
+       "last": "P4 (IRN)"
+      },
+      {
+       "name": "Jett Lawrence",
+       "pos": 2,
+       "pts": "472",
+       "last": "P3 (IRN)"
+      },
+      {
+       "name": "Jed Beaton",
+       "pos": 22,
+       "pts": "58",
+       "last": "P11 (IRN)"
+      },
+      {
+       "name": "Kyle Webster",
+       "pos": 37,
+       "pts": "16",
+       "last": "DNS (HAN)"
+      },
+      {
+       "name": "Mason Semmens",
+       "pos": 41,
+       "pts": "6",
+       "last": "P19 (HAN)"
+      },
+      {
+       "name": "Angus Riordan",
+       "pos": 46,
+       "pts": "4",
+       "last": "P26 (SPR)"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "series": "MXGP",
+   "groups": [
+    "Bikes"
+   ],
+   "disc": "MX",
+   "tables": [
+    {
+     "cls": "Entry list",
+     "season": "2026",
+     "source": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/2026_FIM_Motocross_World_Championship",
+     "riders": [
+      {
+       "name": "Levi Rogers",
+       "pos": 35,
+       "pts": "19",
+       "last": "P11 (AUS)"
+      },
+      {
+       "name": "Ryley Fitzpatrick",
+       "pos": 36,
+       "pts": "17",
+       "last": "P12 (AUS)"
+      },
+      {
+       "name": "Cooper Holroyd",
+       "pos": 41,
+       "pts": "14",
+       "last": "P13 (AUS)"
+      },
+      {
+       "name": "Rhys Budd",
+       "pos": 45,
+       "pts": "7",
+       "last": "DNS (AUS)"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "series": "AUSMX",
+   "groups": [
+    "Bikes"
+   ],
+   "disc": "MX",
+   "tables": [
+    {
+     "cls": "Participants",
+     "season": "2026",
+     "source": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/2026_ProMX_Championship",
+     "riders": [
+      {
+       "name": "Jed Beaton",
+       "pos": 1,
+       "pts": "373",
+       "last": "P3 (QLD)"
+      },
+      {
+       "name": "Aaron Tanti",
+       "pos": 2,
+       "pts": "321",
+       "last": "P1 (QLD)"
+      },
+      {
+       "name": "Kyle Webster",
+       "pos": 3,
+       "pts": "312",
+       "last": "P4 (QLD)"
+      },
+      {
+       "name": "Nathan Crawford",
+       "pos": 4,
+       "pts": "279",
+       "last": "P18 (WON)"
+      },
+      {
+       "name": "Todd Waters",
+       "pos": 5,
+       "pts": "210",
+       "last": "P10 (QLD)"
+      }
+     ],
+     "top_only": true
+    }
+   ]
+  },
+  {
+   "series": "SMX World Championship",
+   "groups": [
+    "Bikes"
+   ],
+   "disc": "MX",
+   "tables": [
+    {
+     "cls": "Entry list",
+     "season": "2026",
+     "source": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/2026_SuperMotocross_World_Championship",
+     "riders": [
+      {
+       "name": "Hunter Lawrence",
+       "pos": 3,
+       "pts": "136",
+       "last": "P3 (RID)"
+      },
+      {
+       "name": "Jett Lawrence",
+       "pos": 21,
+       "pts": "18",
+       "last": "P18 (Points Reset)"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "series": "World Rally-Raid",
+   "groups": [
+    "Bikes",
+    "Cars"
+   ],
+   "disc": "Rally-raid",
+   "tables": [
+    {
+     "cls": "Entry list",
+     "season": "2026",
+     "source": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/2026_World_Rally-Raid_Championship",
+     "riders": [
+      {
+       "name": "Toby Price",
+       "pos": 18,
+       "pts": "27",
+       "last": "P8 (DAK)"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "series": "EnduroGP",
+   "groups": [
+    "Bikes"
+   ],
+   "disc": "Enduro",
+   "tables": [
+    {
+     "cls": "Participants",
+     "season": "2026",
+     "source": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/2026_FIM_Enduro_World_Championship",
+     "riders": [
+      {
+       "name": "Kyron Bacon",
+       "pos": 15,
+       "pts": "41",
+       "last": "P13 (GBR)"
+      }
+     ]
+    },
+    {
+     "cls": "Enduro 1",
+     "season": "2026",
+     "source": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/2026_FIM_Enduro_World_Championship",
+     "riders": [
+      {
+       "name": "Seton Broomhall",
+       "pos": 14,
+       "pts": "15",
+       "last": "P13 (GBR)"
+      }
+     ]
+    },
+    {
+     "cls": "Enduro 2",
+     "season": "2026",
+     "source": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/2026_FIM_Enduro_World_Championship",
+     "riders": [
+      {
+       "name": "Kyron Bacon",
+       "pos": 6,
+       "pts": "123",
+       "last": "P5 (GBR)"
+      }
+     ]
+    },
+    {
+     "cls": "Junior 2",
+     "season": "2026",
+     "source": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/2026_FIM_Enduro_World_Championship",
+     "riders": [
+      {
+       "name": "William Dennett",
+       "pos": 5,
+       "pts": "148",
+       "last": "P3 (GBR)"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "series": "Speedway GP",
+   "groups": [
+    "Bikes"
+   ],
+   "disc": "Speedway",
+   "tables": [
+    {
+     "cls": "Calendar",
+     "season": "2026",
+     "source": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/2026_Speedway_Grand_Prix",
+     "riders": [
+      {
+       "name": "Max Fricke",
+       "pos": 7,
+       "pts": "97",
+       "last": ""
+      },
+      {
+       "name": "Jason Doyle",
+       "pos": 9,
+       "pts": "73",
+       "last": ""
+      },
+      {
+       "name": "Jack Holder",
+       "pos": 12,
+       "pts": "55",
+       "last": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "series": "Formula 3",
+   "groups": [
+    "Cars"
+   ],
+   "disc": "Open-wheel",
+   "tables": [
+    {
+     "cls": "Season summary",
+     "season": "2026",
+     "source": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/2026_FIA_Formula_3_Championship",
+     "riders": [
+      {
+       "name": "James Wharton",
+       "pos": 17,
+       "pts": "39",
+       "last": "P16 (MAD FR2)"
+      },
+      {
+       "name": "Patrick Heuzenroeder",
+       "pos": 32,
+       "pts": "0",
+       "last": "P17 (ALB FR)"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "series": "IndyCar",
+   "groups": [
+    "Cars"
+   ],
+   "disc": "Open-wheel",
+   "tables": [
+    {
+     "cls": "Closing rounds",
+     "season": "2026",
+     "source": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/2026_IndyCar_Series",
+     "riders": [
+      {
+       "name": "Will Power",
+       "pos": 11,
+       "pts": "368",
+       "last": "P13 (LAG)"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "series": "IMSA",
+   "groups": [
+    "Cars"
+   ],
+   "disc": "Endurance & GT",
+   "tables": [
+    {
+     "cls": "",
+     "season": "2026",
+     "source": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/2026_IMSA_SportsCar_Championship",
+     "riders": [
+      {
+       "name": "Matt Campbell",
+       "pos": 17,
+       "pts": "1030",
+       "last": "P1 (ATL)"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "series": "Supercars",
+   "groups": [
+    "Cars"
+   ],
+   "disc": "Tin-tops",
+   "tables": [
+    {
+     "cls": "Season summary",
+     "season": "2026",
+     "source": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/2026_Supercars_Championship",
+     "riders": [
+      {
+       "name": "Broc Feeney",
+       "pos": 1,
+       "pts": "11",
+       "last": "P23 (SUR)"
+      },
+      {
+       "name": "Brodie Kostecki",
+       "pos": 3,
+       "pts": "7",
+       "last": "P16 (SUR)"
+      },
+      {
+       "name": "Chaz Mostert",
+       "pos": 4,
+       "pts": "1",
+       "last": "P1 (SUR)"
+      },
+      {
+       "name": "Cameron Waters",
+       "pos": 5,
+       "pts": "8",
+       "last": "P14 (SUR)"
+      },
+      {
+       "name": "Kai Allen",
+       "pos": 6,
+       "pts": "24",
+       "last": "P2 (SUR)"
+      }
+     ],
+     "top_only": true
+    }
+   ]
+  },
+  {
+   "series": "WRC",
+   "groups": [
+    "Cars"
+   ],
+   "disc": "Rally",
+   "tables": [
+    {
+     "cls": "Season summary",
+     "season": "2026",
+     "source": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/2026_World_Rally_Championship",
+     "riders": [
+      {
+       "name": "Taylor Gill",
+       "pos": 30,
+       "pts": "1",
+       "last": "11 0+0+0 (CHL)"
+      }
+     ]
+    }
+   ]
   }
  ],
  "report": [
@@ -33,22 +664,23 @@
   },
   {
    "series": "MotoGP",
-   "status": "none"
+   "status": "ok",
+   "aussies": 4
   },
   {
    "series": "WorldSBK",
    "status": "ok",
-   "aussies": 0
+   "aussies": 1
   },
   {
    "series": "WorldSSP",
    "status": "ok",
-   "aussies": 0
+   "aussies": 1
   },
   {
    "series": "WorldSPB",
    "status": "ok",
-   "aussies": 0
+   "aussies": 2
   },
   {
    "series": "WorldWCR",
@@ -62,7 +694,7 @@
   {
    "series": "British Superbikes",
    "status": "ok",
-   "aussies": 0
+   "aussies": 3
   },
   {
    "series": "MotoAmerica",
@@ -94,7 +726,7 @@
   {
    "series": "AMA Supercross",
    "status": "ok",
-   "aussies": 0
+   "aussies": 1
   },
   {
    "series": "World Supercross",
@@ -108,32 +740,32 @@
   {
    "series": "AMA Pro Motocross",
    "status": "ok",
-   "aussies": 0
+   "aussies": 6
   },
   {
    "series": "MXGP",
    "status": "ok",
-   "aussies": 0
+   "aussies": 4
   },
   {
    "series": "AUSMX",
    "status": "ok",
-   "aussies": 0
+   "aussies": 5
   },
   {
    "series": "SMX World Championship",
    "status": "ok",
-   "aussies": 0
+   "aussies": 2
   },
   {
    "series": "World Rally-Raid",
    "status": "ok",
-   "aussies": 0
+   "aussies": 1
   },
   {
    "series": "EnduroGP",
    "status": "ok",
-   "aussies": 0
+   "aussies": 4
   },
   {
    "series": "Hard Enduro",
@@ -150,7 +782,7 @@
   {
    "series": "Speedway GP",
    "status": "ok",
-   "aussies": 0
+   "aussies": 3
   },
   {
    "series": "TrialGP",
@@ -180,7 +812,7 @@
   {
    "series": "Formula 3",
    "status": "ok",
-   "aussies": 0
+   "aussies": 2
   },
   {
    "series": "Formula E",
@@ -190,7 +822,7 @@
   {
    "series": "IndyCar",
    "status": "ok",
-   "aussies": 0
+   "aussies": 1
   },
   {
    "series": "Super Formula",
@@ -205,7 +837,7 @@
   {
    "series": "IMSA",
    "status": "ok",
-   "aussies": 0
+   "aussies": 1
   },
   {
    "series": "GT World Challenge Europe",
@@ -220,7 +852,7 @@
   {
    "series": "Supercars",
    "status": "ok",
-   "aussies": 0
+   "aussies": 5
   },
   {
    "series": "NASCAR Cup",
@@ -240,7 +872,7 @@
   {
    "series": "WRC",
    "status": "ok",
-   "aussies": 0
+   "aussies": 1
   },
   {
    "series": "European Rallycross",

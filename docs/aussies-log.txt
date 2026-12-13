@@ -1,23 +1,31 @@
 Formula 1
   -> 1 Aussies
 MotoGP
-  FAILED: HTTP Error 410: Gone
+  motogp api: HTTP Error 410: Gone; using Wikipedia
+  '2026 MotoGP World Championship': 1 standings tables, 1 Aussie rows
+  '2026 Moto2 World Championship': 1 standings tables, 2 Aussie rows
+  '2026 Moto3 World Championship': 1 standings tables, 1 Aussie rows
+  -> 4 Aussies
 WorldSBK
-  '2026 Superbike World Championship': 1 standings tables, 0 Aussie rows
-  -> 0 Aussies
+  '2026 Superbike World Championship': 1 standings tables, 1 Aussie rows
+  -> 1 Aussies
 WorldSSP
-  '2026 Supersport World Championship': 1 standings tables, 0 Aussie rows
-  -> 0 Aussies
+  '2026 Supersport World Championship': 1 standings tables, 1 Aussie rows
+  -> 1 Aussies
 WorldSPB
-  '2026 Sportbike World Championship': 1 standings tables, 0 Aussie rows
-  -> 0 Aussies
+  '2026 Sportbike World Championship': 1 standings tables, 2 Aussie rows
+  -> 2 Aussies
 WorldWCR
+  debug: AUS flag row without a name match: <tr>
+<th>12
+</th>
+<td align="left"><span class="flagicon"><span class="mw-image-border" typeof="mw:File"><a href="/wiki/Australia" title="Australia"><img alt="Australia" class="mw-file-element" data-file-height="640" data-file-width="1280" decoding="async" height="12" loading="lazy" src="//thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Flag_of_Australia_%28converted%29.svg/40px-Flag_of_Australia_%28converted%29.svg.png?utm_source=en.wikipedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail" srcset="//thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Flag_of_Australia_%28converted%29.svg
   '2026 FIM Women's Circuit Racing World Championship': 1 standings tables, 0 Aussie rows
   -> 0 Aussies
 ASBK
 British Superbikes
-  '2026 British Superbike Championship': 1 standings tables, 0 Aussie rows
-  -> 0 Aussies
+  '2026 British Superbike Championship': 1 standings tables, 3 Aussie rows
+  -> 3 Aussies
 MotoAmerica
   '2026 MotoAmerica Superbike Championship': 2 standings tables, 0 Aussie rows
   -> 0 Aussies
@@ -31,36 +39,36 @@ Red Bull Rookies Cup
   -> 0 Aussies
 British Supersport
 AMA Supercross
-  '2026 AMA Supercross Championship': 3 standings tables, 0 Aussie rows
-  -> 0 Aussies
+  '2026 AMA Supercross Championship': 3 standings tables, 3 Aussie rows
+  -> 1 Aussies
 World Supercross
   '2026 FIM Supercross World Championship': 2 standings tables, 0 Aussie rows
   -> 0 Aussies
 Australian Supercross
 AMA Pro Motocross
-  '2026 AMA National Motocross Championship': 2 standings tables, 0 Aussie rows
-  -> 0 Aussies
+  '2026 AMA National Motocross Championship': 2 standings tables, 9 Aussie rows
+  -> 6 Aussies
 MXGP
-  '2026 FIM Motocross World Championship': 2 standings tables, 0 Aussie rows
-  -> 0 Aussies
+  '2026 FIM Motocross World Championship': 2 standings tables, 9 Aussie rows
+  -> 4 Aussies
 AUSMX
-  '2026 ProMX Championship': 2 standings tables, 0 Aussie rows
-  -> 0 Aussies
+  '2026 ProMX Championship': 2 standings tables, 78 Aussie rows
+  -> 5 Aussies
 SMX World Championship
-  '2026 SuperMotocross World Championship': 2 standings tables, 0 Aussie rows
-  -> 0 Aussies
+  '2026 SuperMotocross World Championship': 2 standings tables, 3 Aussie rows
+  -> 2 Aussies
 World Rally-Raid
-  '2026 World Rally-Raid Championship': 15 standings tables, 0 Aussie rows
-  -> 0 Aussies
+  '2026 World Rally-Raid Championship': 15 standings tables, 5 Aussie rows
+  -> 1 Aussies
 EnduroGP
-  '2026 FIM Enduro World Championship': 8 standings tables, 0 Aussie rows
-  -> 0 Aussies
+  '2026 FIM Enduro World Championship': 8 standings tables, 5 Aussie rows
+  -> 4 Aussies
 Hard Enduro
 AMA EnduroCross
 SuperEnduro
 Speedway GP
-  '2026 Speedway Grand Prix': 1 standings tables, 0 Aussie rows
-  -> 0 Aussies
+  '2026 Speedway Grand Prix': 1 standings tables, 3 Aussie rows
+  -> 3 Aussies
 TrialGP
 X-Trial
 American Flat Track
@@ -70,33 +78,33 @@ Formula 2
   '2026 Formula 2 Championship': 1 standings tables, 0 Aussie rows
   -> 0 Aussies
 Formula 3
-  '2026 FIA Formula 3 Championship': 1 standings tables, 0 Aussie rows
-  -> 0 Aussies
+  '2026 FIA Formula 3 Championship': 1 standings tables, 2 Aussie rows
+  -> 2 Aussies
 Formula E
   '2026–27 Formula E World Championship': 0 standings tables, 0 Aussie rows
   '2025–26 Formula E World Championship': 1 standings tables, 0 Aussie rows
   -> 0 Aussies
 IndyCar
-  '2026 IndyCar Series': 2 standings tables, 0 Aussie rows
-  -> 0 Aussies
+  '2026 IndyCar Series': 2 standings tables, 1 Aussie rows
+  -> 1 Aussies
 Super Formula
   '2026 Super Formula Championship': 2 standings tables, 0 Aussie rows
   -> 0 Aussies
 WEC
-  '2026 FIA World Endurance Championship': 2 standings tables, 0 Aussie rows
+  '2026 FIA World Endurance Championship': 2 standings tables, 2 Aussie rows
   -> 0 Aussies
 IMSA
-  '2026 IMSA SportsCar Championship': 4 standings tables, 0 Aussie rows
-  -> 0 Aussies
+  '2026 IMSA SportsCar Championship': 4 standings tables, 8 Aussie rows
+  -> 1 Aussies
 GT World Challenge Europe
-  '2026 GT World Challenge Europe': 4 standings tables, 0 Aussie rows
+  '2026 GT World Challenge Europe': 4 standings tables, 4 Aussie rows
   -> 0 Aussies
 Super GT
   '2026 Super GT Series': 2 standings tables, 0 Aussie rows
   -> 0 Aussies
 Supercars
-  '2026 Supercars Championship': 1 standings tables, 0 Aussie rows
-  -> 0 Aussies
+  '2026 Supercars Championship': 1 standings tables, 30 Aussie rows
+  -> 5 Aussies
 NASCAR Cup
   '2026 NASCAR Cup Series': 1 standings tables, 0 Aussie rows
   -> 0 Aussies
@@ -107,8 +115,8 @@ DTM
   '2026 Deutsche Tourenwagen Masters': 2 standings tables, 0 Aussie rows
   -> 0 Aussies
 WRC
-  '2026 World Rally Championship': 2 standings tables, 0 Aussie rows
-  -> 0 Aussies
+  '2026 World Rally Championship': 2 standings tables, 2 Aussie rows
+  -> 1 Aussies
 European Rallycross
   '2026 FIA European Rallycross Championship': 4 standings tables, 0 Aussie rows
   -> 0 Aussies
