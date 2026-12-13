@@ -16,12 +16,8 @@ WorldSPB
   '2026 Sportbike World Championship': 1 standings tables, 2 Aussie rows
   -> 2 Aussies
 WorldWCR
-  debug: AUS flag row without a name match: <tr>
-<th>12
-</th>
-<td align="left"><span class="flagicon"><span class="mw-image-border" typeof="mw:File"><a href="/wiki/Australia" title="Australia"><img alt="Australia" class="mw-file-element" data-file-height="640" data-file-width="1280" decoding="async" height="12" loading="lazy" src="//thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Flag_of_Australia_%28converted%29.svg/40px-Flag_of_Australia_%28converted%29.svg.png?utm_source=en.wikipedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail" srcset="//thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Flag_of_Australia_%28converted%29.svg
-  '2026 FIM Women's Circuit Racing World Championship': 1 standings tables, 0 Aussie rows
-  -> 0 Aussies
+  '2026 FIM Women's Circuit Racing World Championship': 1 standings tables, 1 Aussie rows
+  -> 1 Aussies
 ASBK
 British Superbikes
   '2026 British Superbike Championship': 1 standings tables, 3 Aussie rows
@@ -30,13 +26,13 @@ MotoAmerica
   '2026 MotoAmerica Superbike Championship': 2 standings tables, 0 Aussie rows
   -> 0 Aussies
 All Japan Road Race
-  '2026 All Japan Road Race Championship': 2 standings tables, 0 Aussie rows
-  -> 0 Aussies
+  '2026 All Japan Road Race Championship': 4 standings tables, 2 Aussie rows
+  -> 2 Aussies
 King of the Baggers
 Super Hooligans
 Red Bull Rookies Cup
-  '2026 Red Bull MotoGP Rookies Cup': 1 standings tables, 0 Aussie rows
-  -> 0 Aussies
+  '2026 Red Bull MotoGP Rookies Cup': 1 standings tables, 1 Aussie rows
+  -> 1 Aussies
 British Supersport
 AMA Supercross
   '2026 AMA Supercross Championship': 3 standings tables, 3 Aussie rows
@@ -61,8 +57,8 @@ World Rally-Raid
   '2026 World Rally-Raid Championship': 15 standings tables, 5 Aussie rows
   -> 1 Aussies
 EnduroGP
-  '2026 FIM Enduro World Championship': 8 standings tables, 5 Aussie rows
-  -> 4 Aussies
+  '2026 FIM Enduro World Championship': 3 standings tables, 2 Aussie rows
+  -> 1 Aussies
 Hard Enduro
 AMA EnduroCross
 SuperEnduro
@@ -98,7 +94,7 @@ IMSA
   -> 1 Aussies
 GT World Challenge Europe
   '2026 GT World Challenge Europe': 4 standings tables, 4 Aussie rows
-  -> 0 Aussies
+  -> 4 Aussies
 Super GT
   '2026 Super GT Series': 2 standings tables, 0 Aussie rows
   -> 0 Aussies
