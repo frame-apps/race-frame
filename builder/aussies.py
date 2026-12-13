@@ -116,17 +116,47 @@ def motogp(series):
 
 # ---------------------------------------------------------------- Wikipedia standings tables
 def heading_context(table):
-    heads = []
-    for h in table.find_all_previous(["h2", "h3", "h4"], limit=4):
-        heads.append(" ".join(h.get_text(" ", strip=True).split()))
+    """Outline ancestry of the table: nearest heading, then each enclosing higher-level heading."""
+    heads, level = [], 9
+    for h in table.find_all_previous(["h2", "h3", "h4", "h5"], limit=12):
+        lv = int(h.name[1])
+        if lv < level:
+            heads.append(" ".join(h.get_text(" ", strip=True).split()))
+            level = lv
+        if lv == 2:
+            break
     return heads
 
 
 def class_label(heads):
-    for h in heads:
-        if not GENERIC_HEAD.search(h) and len(h) < 40:
-            return h
+    """A class heading (MX2, Moto2, Enduro 1) only counts if it sits inside the standings section."""
+    for i, h in enumerate(heads):
+        if not GENERIC_HEAD.search(h):
+            return h if len(h) < 30 and any(WANT_HEAD.search(x) for x in heads[i + 1:]) else ""
     return ""
+
+
+def num(v):
+    m = re.match(r"^\s*(\d+(?:\.\d+)?)\s*$", re.sub(r"\[.*?\]", "", v or ""))
+    return float(m.group(1)) if m else None
+
+
+def points_column(data, pts_c, ncols, name_c):
+    """Pick the column whose numbers fall as position rises (the real points total)."""
+    def score(c):
+        vals = [num(r[c][0]) if c < len(r) else None for _, r in data]
+        vals = [v for v in vals if v is not None]
+        if len(vals) < max(3, len(data) * 0.6):
+            return 0
+        ok = sum(1 for a, b in zip(vals, vals[1:]) if a >= b)
+        return ok / max(1, len(vals) - 1)
+    best = pts_c
+    if score(pts_c) >= 0.9:
+        return pts_c
+    for c in range(ncols - 1, name_c, -1):
+        if score(c) >= 0.9:
+            return c
+    return best
 
 
 def parse_standings(html):
@@ -156,6 +186,17 @@ def parse_standings(html):
             if row and all(c[1] for c in row):
                 last_hdr = [c[0] for c in row]
         round_cols = [i for i in range(name_c + 1, pts_c) if i < len(hdr) and not NOT_ROUND_H.match(hdr[i])]
+        data = []
+        for r, tr in enumerate(trs):
+            if r <= hdr_i or r >= len(grid):
+                continue
+            row = grid[r]
+            if len(row) <= max(pos_c, name_c) or all(c[1] for c in row) or as_pos(row[pos_c][0]) is None:
+                continue
+            data.append((as_pos(row[pos_c][0]), row))
+        data.sort(key=lambda x: x[0])
+        pts_c = points_column(data, pts_c, max(len(r) for _, r in data) if data else 0, name_c)
+        round_cols = [i for i in round_cols if i < pts_c]
         rows, total = [], 0
         for r, tr in enumerate(trs):
             if r <= hdr_i or r >= len(grid):
@@ -183,6 +224,10 @@ def parse_standings(html):
                     if nm and nm in namecell:
                         names.append(nm)
                     break
+            if not names and str(tr).count(FLAG) - str(tr).count(FLAG + "_%28converted%29.svg/") // 2 >= 1 and namecell.count(" ") <= 4:
+                lone = clean_name(namecell)
+                if lone and not re.search(r"\d", lone):
+                    names.append(lone)
             if not names:
                 if not DEBUG_DONE:
                     DEBUG_DONE.append(1)
@@ -192,6 +237,7 @@ def parse_standings(html):
             last = ""
             for i in reversed(round_cols):
                 v = row[i][0].strip() if i < len(row) else ""
+                v = v.split(" ")[0] if re.match(r"^\d+\s", v) else v
                 if v and v not in ("-", "—", "–"):
                     top = hdr[i] if i < len(hdr) else ""
                     sub = last_hdr[i] if i < len(last_hdr) else ""
