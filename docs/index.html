@@ -176,12 +176,14 @@
   .nw-meta { font-size: 1.5vmin; color: var(--muted); margin-top: 0.5vmin; }
   .nw-note { font-size: 1.6vmin; color: var(--muted); padding: 1.2vmin 0; }
   #vNews { display: none; }
+  .wk-s { display: none; }
+  @media (max-width: 480px) { .wk-l { display: none; } .wk-s { display: inline; } }
   @media (max-width: 1099px) {
     #news { display: none; }
     #vNews { display: inline-block; }
-    .seg #vWeek { border-radius: 0; }
+    .seg #vAus { border-radius: 0; }
   }
-  @media (min-width: 1100px) { .seg #vWeek { border-radius: 0 1vmin 1vmin 0; } }
+  @media (min-width: 1100px) { .seg #vAus { border-radius: 0 1vmin 1vmin 0; } }
   #view .nw-item { padding: 12px 0; }
   #view .nw-tags { font-size: 11px; } #view .nw-title { font-size: 16px; } #view .nw-meta, #view .nw-note { font-size: 12px; }
 
@@ -236,6 +238,7 @@
     #bar { padding: 8px 10px 0; flex-wrap: wrap; }
     #tabs { flex: 1 1 100%; order: 2; margin-top: 6px; }
     .seg { margin-left: 0; margin-right: 8px; margin-bottom: 0; }
+    .seg button { padding: 7px 10px; }
     .tab { font-size: 15px; padding: 8px 10px 10px; border-bottom-width: 3px; }
     .tab .n { font-size: 12px; }
     #subtabs { padding: 8px 10px 6px; }
@@ -489,6 +492,31 @@
   .es.live .es-t { color: var(--live); }
   .es.pinned { background: linear-gradient(90deg, var(--sct), transparent); }
 
+  /* ===== Aussies view ===== */
+  .au-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(30vmin, 1fr)); gap: 1.1vmin; }
+  .au-card { position: relative; display: flex; gap: 1.6vmin; background: linear-gradient(170deg, #141922, #0e1218); border: 1px solid rgba(255,255,255,0.06);
+    border-radius: 1.4vmin; padding: 1.3vmin 1.6vmin 1.3vmin 2vmin; overflow: hidden; }
+  .au-card::before { content: ""; position: absolute; left: 0; top: 0; bottom: 0; width: 0.5vmin; background: var(--sc); box-shadow: 0 0 1.6vmin var(--scg); }
+  .au-pos { width: 8vmin; flex: none; display: flex; flex-direction: column; justify-content: center; }
+  .au-pos b { font-family: var(--cond); font-weight: 700; font-size: 4.6vmin; line-height: 1; color: var(--sc); }
+  .au-pos span { font-family: var(--cond); font-size: 1.6vmin; color: var(--muted); letter-spacing: 0.06em; text-transform: uppercase; margin-top: 0.3vmin; }
+  .au-b { flex: 1; min-width: 0; }
+  .au-n { font-family: var(--cond); font-weight: 600; font-size: 2.8vmin; line-height: 1.05; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+  .au-l, .au-x { font-size: 1.75vmin; color: var(--muted); margin-top: 0.4vmin; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .au-l b, .au-x b { color: #cdd4de; font-weight: 600; }
+  .au-x.soon b { color: var(--accent); }
+  .au-nw { font-size: 1.65vmin; margin-top: 0.6vmin; color: #cdd4de; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+  .au-nw i { font-style: normal; color: var(--sc); font-weight: 700; margin-right: 0.6vmin; }
+  .au-tag { margin-left: 0.9vmin; padding: 0.2vmin 0.9vmin; border-radius: 99px; background: rgba(0,132,61,0.22); color: #ffcd00; font-size: 1.55vmin; font-weight: 600; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; max-width: 100%; }
+  .au-tag b { color: #7ee0a3; font-weight: 800; letter-spacing: 0.08em; margin-right: 0.6vmin; }
+  .au-note { font-size: 1.6vmin; color: var(--muted); margin: 2vmin 0 0; }
+  @media (max-width: 1099px) {
+    .au-grid { grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 10px; }
+    .au-pos { width: 56px; } .au-pos b { font-size: 30px; } .au-pos span { font-size: 11px; }
+    .au-tag { font-size: 11px; padding: 2px 7px; margin-left: 6px; }
+    .au-n { font-size: 19px; } .au-l, .au-x { font-size: 13px; } .au-nw { font-size: 12.5px; } .au-note { font-size: 12px; }
+  }
+
   /* ===== This week view ===== */
   .tw-span { display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)); gap: 0.6vmin 0.4vmin; margin: 1.4vmin 0 0.4vmin; padding: 1.2vmin;
     background: linear-gradient(170deg, #141922, #0e1218); border: 1px solid rgba(255,255,255,0.06); border-radius: 1.4vmin; }
@@ -623,7 +651,7 @@
     <div id="controls">
     <div id="bar">
       <div id="tabs"></div>
-      <div class="seg"><button id="vList">Events</button><button id="vWeek">This week</button><button id="vNews">News</button></div>
+      <div class="seg"><button id="vList">Events</button><button id="vWeek"><span class="wk-l">This week</span><span class="wk-s">Week</span></button><button id="vAus">Aussies</button><button id="vNews">News</button></div>
       <div class="seg"><button id="btnSeries">Series</button></div>
     </div>
     <div id="subtabs"></div>
@@ -667,8 +695,10 @@
         <p>All times are shown in your local time.</p>
       </section>
 
-      <section><h3>Two schedule views</h3>
+      <section><h3>Three views</h3>
         <p><span class="hk">Events</span> What's coming up, by race weekend and month. Each card holds the weekend's timetable; the main race is highlighted and counted down.</p>
+        <p><span class="hk">Aussies</span> Every Australian rider and driver in the standings of the series you follow: championship position, points, last result and their next race. It follows the tab you're on, so <span class="hk">Bikes</span> shows only the bike riders, and the news panel switches to stories about them.</p>
+        <p>On international events, a green-and-gold <span class="hk">AUS</span> tag lists the Australians in that series' standings.</p>
         <p><span class="hk">This week</span> The next 7 days, by the hour. Each day's bar shows when sessions run; multi-day events (e.g. Dakar) sit as bars across the top.</p>
       </section>
 
@@ -1166,9 +1196,14 @@
     if (tab.indexOf('g:') === 0) return tab.slice(2);
     return tab.slice(2).replace('|', ' · ');
   }
+  function ausMode() { return cfg.view === 'aus'; }
+  function isAusNews(it) { return !!it.aus; }
   function newsHtml(tab, limit) {
-    var list = news.filter(function (it) { return newsMatches(it, tab); }), note = '';
-    if (!list.length && news.length && tab !== 'all') { note = '<div class="nw-note">No recent news for ' + esc(tabLabel(tab)) + ' – showing everything.</div>'; list = news.filter(function (it) { return newsMatches(it, 'all'); }); }
+    var am = ausMode(), pool = am ? news.filter(isAusNews) : news;
+    var list = pool.filter(function (it) { return newsMatches(it, tab); }), note = '';
+    if (am && !pool.length && news.length) return '<div class="nw-note">No recent headlines about Australian riders or drivers.</div>';
+    if (am && !list.length && pool.length) return '<div class="nw-note">No recent headlines about Aussies in ' + esc(tabLabel(tab)) + '.</div>';
+    if (!list.length && pool.length && tab !== 'all') { note = '<div class="nw-note">No recent news for ' + esc(tabLabel(tab)) + ' – showing everything.</div>'; list = pool.filter(function (it) { return newsMatches(it, 'all'); }); }
     if (!list.length) return newsErr ? '<div class="empty">Couldn’t load news.</div>' : '<div class="empty">No news yet.</div>';
     return note + list.slice(0, limit || 60).map(function (it) {
       var tags = (it.tags || []).filter(function (t) { return t.series; }).slice(0, 3).map(function (t) { return '<span style="color:' + colorFor(t.series) + '">' + esc(t.series) + '</span>'; }).join(' · ');
@@ -1187,10 +1222,10 @@
   function renderNews() {
     if (!cfg.newsCollapsed) cfg.newsSeen = Date.now();
     applyNewsCollapsed();
-    $('newsFilter').textContent = tabLabel(currentTab);
+    $('newsFilter').textContent = tabLabel(currentTab) + (ausMode() ? ' · Aussies' : '');
     $('newsList').innerHTML = newsHtml(currentTab);
     $('newsStatus').textContent = newsGenerated ? 'Headlines updated ' + ago(Date.parse(newsGenerated)) + ' · tap to read' : '';
-    if (cfg.view === 'news' && window.innerWidth < 1100) renderView();
+    if ((cfg.view === 'news' && window.innerWidth < 1100) || cfg.view === 'aus') renderView();
   }
 
   // ---------- refresh ----------
@@ -1224,6 +1259,7 @@
       }
       status.text = [fs.text, f1s.text, tss.text, icss.text].filter(Boolean).join(' &nbsp;·&nbsp; ');
     }).then(function () { refreshing = false; render(); }, function () { refreshing = false; render(); });
+    loadAus();
   }
 
   // ---------- filtering ----------
@@ -1326,6 +1362,7 @@
     var tab = validTab(cfg.tab, c) ? cfg.tab : (tabGroup(cfg.tab) && c.g[tabGroup(cfg.tab)] ? 'g:' + tabGroup(cfg.tab) : 'all');
     var vis = applyTab(base, tab), grp = tabGroup(tab);
     var tabChanged = currentTab !== tab; currentTab = tab;
+    var viewChanged = lastView !== cfg.view; lastView = cfg.view;
 
     $('tabs').innerHTML = topTabs(base, c).map(function (t) {
       var on = t.id === tab || (grp && t.id === 'g:' + grp);
@@ -1338,12 +1375,13 @@
     $('vList').className = cfg.view === 'list' ? 'on' : '';
     $('vWeek').className = cfg.view === 'week' ? 'on' : '';
     $('vNews').className = cfg.view === 'news' ? 'on' : '';
+    $('vAus').className = cfg.view === 'aus' ? 'on' : '';
     lastVis = vis;
 
     renderHero(vis, now, rules);
     renderLater(vis, now);
     renderView();
-    if (tabChanged) renderNews(); else $('newsFilter').textContent = tabLabel(tab);
+    if (tabChanged || viewChanged) renderNews(); else $('newsFilter').textContent = tabLabel(tab) + (ausMode() ? ' · Aussies' : '');
 
     var upd = lastUpdated ? 'updated ' + fmtTime(lastUpdated) + (dateKeyOf(lastUpdated) !== dateKeyOf(now) ? ' ' + fmtDay(lastUpdated) : '') : 'not yet updated';
     $('status').innerHTML = (status.text ? status.text + ' &nbsp;·&nbsp; ' : '') + upd;
@@ -1353,11 +1391,102 @@
   function evById(id) { for (var i = 0; i < events.length; i++) if (evId(events[i]) === id) return events[i]; return null; }
   function evFinished(e, now) { return e.tbc ? (e.endKey || e.dateKey) < todayKeyCache : e.end <= now; }
 
-  var lastVis = [];
+  var lastVis = [], lastView = null;
   function renderView() {
     var now = Date.now();
     if (cfg.view === 'news' && window.innerWidth < 1100) { var v = $('view'); v.innerHTML = '<div style="padding-top:4px">' + newsHtml(currentTab) + '</div>'; return; }
-    if (cfg.view === 'week') renderWeek(lastVis, now); else renderList(lastVis, now, parseWatch());
+    if (cfg.view === 'aus') renderAus(now); else if (cfg.view === 'week') renderWeek(lastVis, now); else renderList(lastVis, now, parseWatch());
+  }
+
+  // ---------- Aussies: every Australian in the standings, found by the nightly build ----------
+  var ausData = null, ausErr = false;
+  try { ausData = load('raceframe.aus.v1'); } catch (e) {}
+  function ausUrl() { return (cfg.feedUrl || DEFAULTS.feedUrl).replace(/feed\.json.*$/, 'aussies.json'); }
+  function loadAus() {
+    getJSON(ausUrl() + '?t=' + Math.floor(Date.now() / 1800e3)).then(function (j) {
+      ausData = j; ausErr = false; save('raceframe.aus.v1', j); renderView();
+    }, function () { ausErr = true; if (cfg.view === 'aus') renderView(); });
+  }
+  // Australians to flag on event cards: international series only (domestic ones are nearly all Aussies)
+  var AUS_DOMESTIC = ['ASBK', 'AUSMX', 'Supercars', 'Australian Supercross', 'Australian Off Road'];
+  var AUS_ALIAS = { 'Dakar Rally': 'World Rally-Raid' };   // the Dakar is round 1 of the W2RC
+  var ausIdx = null, ausIdxSrc = null;
+  function ausIndex() {
+    if (ausIdxSrc === ausData && ausIdx) return ausIdx;
+    ausIdx = {}; ausIdxSrc = ausData;
+    ((ausData && ausData.series) || []).forEach(function (s) {
+      if (AUS_DOMESTIC.indexOf(s.series) >= 0) return;
+      (s.tables || []).forEach(function (t) {
+        if (t.top_only) return;
+        var key = s.series === 'MotoGP' && t.cls ? t.cls : s.series;
+        ausIdx[key] = (ausIdx[key] || []).concat(t.riders || []);
+      });
+    });
+    return ausIdx;
+  }
+  function ausTag(seriesList) {
+    var idx = ausIndex(), seen = {}, list = [];
+    seriesList = seriesList.map(function (sr) { return AUS_ALIAS[sr] || sr; });
+    if (seriesList.indexOf('MotoGP') >= 0) seriesList = seriesList.concat(['Moto2', 'Moto3']);   // a MotoGP weekend runs all three classes
+    seriesList.forEach(function (sr) { (idx[sr] || []).forEach(function (r) { if (!seen[r.name]) { seen[r.name] = 1; list.push({ r: r, s: sr }); } }); });
+    if (!list.length) return '';
+    var multi = seriesList.filter(function (sr) { return idx[sr]; }).length > 1;
+    function sur(n) { var p = n.split(' '); return p[p.length - 1]; }
+    var names = list.map(function (x) {
+      var p = x.r.name.split(' '), sn = sur(x.r.name);
+      var clash = list.some(function (y) { return y !== x && sur(y.r.name) === sn; });
+      return (clash ? p[0].charAt(0) + '. ' : '') + sn + (multi && x.s !== seriesList[0] ? ' (' + x.s + ')' : '');
+    });
+    var shown = names.slice(0, 4).join(' · ') + (names.length > 4 ? ' +' + (names.length - 4) : '');
+    return '<span class="au-tag" title="' + esc(list.map(function (x) { return x.r.name; }).join(', ')) + '"><b>AUS</b>' + esc(shown) + '</span>';
+  }
+  function metaMatches(series, groups, disc, tab) {
+    if (isHidden(series)) return false;
+    if (tab === 'all') return true;
+    if (tab === 'fav') return isFav(series);
+    if (tab.indexOf('g:') === 0) return groups.indexOf(tab.slice(2)) >= 0;
+    var p = tab.slice(2).split('|');
+    return groups.indexOf(p[0]) >= 0 && disc === p[1];
+  }
+  function nextEventFor(name, now) {
+    var best = null, bk = null;
+    events.forEach(function (e) {
+      if (e.series !== name || evFinished(e, now) || isPractice(e.title)) return;
+      var k = e.tbc ? e.dateKey : dateKeyOf(e.start);
+      if (bk === null || k < bk || (k === bk && !e.tbc && best.tbc)) { best = e; bk = k; }
+    });
+    return best;
+  }
+  function renderAus(now) {
+    var v = $('view');
+    if (!ausData) { v.innerHTML = '<div class="empty">' + (ausErr ? 'Couldn’t load the Aussie standings.' : 'Loading Aussie standings…') + '</div>'; return; }
+    var html = '', shown = 0, tab = currentTab;
+    (ausData.series || []).forEach(function (s) {
+      (s.tables || []).forEach(function (t) {
+        var isClass = s.series === 'MotoGP' && t.cls && t.cls !== 'MotoGP';
+        var name = isClass ? t.cls : s.series;
+        if (!metaMatches(s.series, s.groups || [], s.disc || '', tab) || isHidden(name)) return;
+        var riders = t.riders || []; if (!riders.length) return;
+        var label = name + (t.cls && !isClass && t.cls !== s.series ? ' · ' + t.cls : '');
+        var nx = nextEventFor(name, now) || (isClass ? nextEventFor(s.series, now) : null);
+        var nextTxt = nx ? '<b>' + esc(roundOf(nx)) + '</b> · ' + esc(nx.tbc ? rangeLabel(nx) : fmtDay(nx.start)) : '';
+        var soon = nx && daysBetween(todayKeyCache, nx.tbc ? nx.dateKey : dateKeyOf(nx.start)) <= 7;
+        html += '<div class="ev-month">' + esc(label) + (isFav(name) || isFav(s.series) ? ' ★' : '') + '<em>' + esc(t.season) + (t.top_only ? ' · top Aussies' : '') + '</em></div><div class="au-grid">';
+        riders.forEach(function (r) {
+          var nws = news.filter(function (it) { return it.aus && it.aus.indexOf(r.name) >= 0; });
+          shown++;
+          html += '<div class="au-card" style="' + scVars(name) + '"><div class="au-pos"><b>' + (r.pos ? 'P' + r.pos : '–') + '</b>' +
+            (r.pts !== '' && r.pts != null ? '<span>' + esc(r.pts) + ' pts</span>' : '') + '</div><div class="au-b"><div class="au-n">' + esc(r.name) + '</div>' +
+            (r.last ? '<div class="au-l">Last <b>' + esc(r.last) + '</b></div>' : '') +
+            (nextTxt ? '<div class="au-x' + (soon ? ' soon' : '') + '">Next ' + nextTxt + '</div>' : '') +
+            (nws.length ? '<div class="au-nw"><i>NEWS</i>' + esc(nws[0].title) + '</div>' : '') + '</div></div>';
+        });
+        html += '</div>';
+      });
+    });
+    if (!shown) html = '<div class="empty">No Australians in the current standings for ' + esc(tabLabel(tab)) + '.<br>Try another tab.</div>';
+    else html += '<div class="au-note">Found automatically from each series’ standings' + (ausData.generated ? ' · updated ' + ago(Date.parse(ausData.generated)) : '') + '. Off-season shows last season’s final table.</div>';
+    v.innerHTML = '<div class="ev-wrap">' + html + '</div>';
   }
 
   function heroBlock(e, label, labelClass, lines, rules) {
@@ -1490,7 +1619,7 @@
     return '<div class="er' + (pin ? ' pinned' : '') + (e.practice ? ' practice' : '') + '" style="' + scVars(e.series) + '" data-id="' + esc(evId(e)) + '">' +
       dateBlock(e.dateKey || dayOf(e), e.tbc ? e.endKey : null, ongo) +
       '<div class="er-b"><div class="er-top"><span class="pill">' + esc(e.series) + '</span><span class="disc">' + esc(catOf(e).disc) + '</span>' +
-      (isFav(e.series) ? '<span class="fav">★</span>' : '') + (pin ? '<span class="pin">📌</span>' : '') + '</div>' +
+      (isFav(e.series) ? '<span class="fav">★</span>' : '') + (pin ? '<span class="pin">📌</span>' : '') + ausTag([e.series]) + '</div>' +
       '<div class="er-t">' + esc(e.title) + '</div>' +
       '<div class="er-m"><span>' + when + '</span>' + (e.location ? '<span>' + esc(e.location) + '</span>' : '') + (w ? '<span class="wp">📺 ' + esc(w) + '</span>' : '') + '</div></div></div>';
   }
@@ -1516,7 +1645,7 @@
     return '<div class="ec' + (anyPin ? ' pinned' : '') + '" style="' + scVars(main.series) + '">' +
       '<div class="ec-h" data-id="' + esc(evId(main)) + '">' + dateBlock(g.first, g.last, live.length > 0) +
       '<div class="er-b"><div class="er-top"><span class="pill">' + esc(g.fam) + '</span><span class="disc">' + esc(catOf(main).disc) + '</span>' +
-      (isFav(g.fam) ? '<span class="fav">★</span>' : '') + '</div>' +
+      (isFav(g.fam) ? '<span class="fav">★</span>' : '') + ausTag([g.fam].concat(items.map(function (e) { return e.series; }).filter(function (x, i, a) { return x !== g.fam && a.indexOf(x) === i; }))) + '</div>' +
       '<div class="er-t big">' + esc(g.round) + '</div>' +
       '<div class="er-m">' + (status ? '<span>' + status + '</span>' : '') + (main.location ? '<span>' + esc(main.location) + '</span>' : '') +
       (w ? '<span class="wp">📺 ' + esc(w) + '</span>' : '') + '</div></div></div>' +
@@ -1801,6 +1930,7 @@
   $('vList').onclick = function () { cfg.view = 'list'; saveCfg(); userTouched(); render(); };
   $('vWeek').onclick = function () { cfg.view = 'week'; saveCfg(); userTouched(); render(); };
   $('vNews').onclick = function () { cfg.view = 'news'; saveCfg(); userTouched(); render(); };
+  $('vAus').onclick = function () { cfg.view = 'aus'; saveCfg(); userTouched(); render(); if (!ausData) loadAus(); };
   $('btnSeries').onclick = function () { renderSeries(); $('series').classList.add('open'); };
   $('sDone').onclick = function () { $('series').classList.remove('open'); render(); };
   $('sAll').onclick = function () { cfg.hidden = []; saveCfg(); renderSeries(); };
@@ -1834,7 +1964,7 @@
   setInterval(tickClock, 5000);
   setInterval(render, 30000);
   scheduleRefresh(); setupRotate(); requestWake(); refresh();
-  renderNews(); loadNews();
+  renderNews(); loadNews(); loadAus();
   setInterval(loadNews, 15 * 60e3);
   setInterval(function () { $('newsStatus').textContent = newsGenerated ? 'Headlines updated ' + ago(Date.parse(newsGenerated)) + ' · tap to read' : ''; }, 60e3);
 
