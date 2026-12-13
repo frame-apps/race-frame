@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-13T00:21:15Z",
+ "generated": "2026-12-13T00:29:57Z",
  "series": [
   {
    "series": "Formula 1",
@@ -674,7 +674,7 @@
       {
        "name": "Broc Feeney",
        "pos": 1,
-       "pts": "0",
+       "pts": "",
        "last": "P23 (SUR)"
       },
       {
