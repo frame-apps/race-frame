@@ -111,6 +111,36 @@ def tag(title, matchers):
     return tags
 
 
+AUS_WORD = re.compile(r"\b(Aussies?|Australian)\b(?!\s+(Grand Prix|GP|MotoGP|Superbikes?|Supercross|Motocross|Off.Road|round|leg|event|race|championship|series))", re.I)
+
+
+def aus_matchers():
+    """Names come from docs/aussies.json, which the nightly build fills from the standings."""
+    try:
+        data = json.load(open(os.path.join(ROOT, "docs", "aussies.json"), encoding="utf-8"))
+    except Exception:
+        return []
+    out = {}
+    for s in data.get("series", []):
+        for t in s.get("tables", []):
+            for r in t.get("riders", []):
+                nm = r["name"]
+                o = out.setdefault(nm, {"series": set(), "full": re.compile(r"\b" + re.escape(nm) + r"\b", re.I),
+                                        "last": re.compile(r"\b" + re.escape(nm.split()[-1]) + r"\b")})
+                o["series"].add(s["series"])
+    return [(nm, o) for nm, o in out.items()]
+
+
+def aus_tag(title, tags, amatch):
+    """Riders named in a headline: full name anywhere, or surname when the story is about one of their series."""
+    tagged = {t["series"] for t in tags}
+    hits = []
+    for nm, o in amatch:
+        if o["full"].search(title) or (o["last"].search(title) and (tagged & o["series"] or AUS_WORD.search(title))):
+            hits.append(nm)
+    return hits
+
+
 def norm(t):
     return re.sub(r"[^a-z0-9]+", " ", t.lower()).strip()
 
@@ -119,6 +149,8 @@ def main():
     cfg = json.load(open(os.path.join(ROOT, "news-sources.json"), encoding="utf-8"))
     series_cfg = json.load(open(os.path.join(ROOT, "series.json"), encoding="utf-8"))
     matchers = build_matchers(series_cfg, cfg.get("aliases", {}))
+    amatch = aus_matchers()
+    print(f"{len(amatch)} Australian riders/drivers known from standings")
 
     items, report = [], []
     for f in cfg["feeds"]:
@@ -144,9 +176,15 @@ def main():
         if it["url"] in seen_url or k in seen_title:
             continue
         seen_url.add(it["url"]); seen_title.add(k)
-        out.append({"title": it["title"], "url": it["url"], "source": it["source"],
-                    "time": (it["time"] or NOW).strftime("%Y-%m-%dT%H:%M:%SZ"),
-                    "tags": tag(it["title"], matchers) or ([{"series": "", "groups": [it["group"]], "disc": ""}] if it.get("group") else [])})
+        tags = tag(it["title"], matchers) or ([{"series": "", "groups": [it["group"]], "disc": ""}] if it.get("group") else [])
+        row = {"title": it["title"], "url": it["url"], "source": it["source"],
+               "time": (it["time"] or NOW).strftime("%Y-%m-%dT%H:%M:%SZ"), "tags": tags}
+        hits = aus_tag(it["title"], tags, amatch)
+        if hits:
+            row["aus"] = hits
+        elif AUS_WORD.search(it["title"]):
+            row["aus"] = []          # about Australians generally, no named rider
+        out.append(row)
         if len(out) >= MAX_ITEMS:
             break
 
