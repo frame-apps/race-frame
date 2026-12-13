@@ -1,5 +1,5 @@
 {
-"generated":"2026-12-12T23:56:17Z",
+"generated":"2026-12-13T00:04:58Z",
 "count":468,
 "needs_dates":[
 "All Japan Road Race",
@@ -128,9 +128,9 @@
 },
 {
 "series":"British Supersport",
-"status":"none",
+"status":"kept",
 "source":null,
-"events":0,
+"events":11,
 "error":null,
 "upcoming":11
 },
@@ -144,9 +144,9 @@
 },
 {
 "series":"North West 200",
-"status":"none",
+"status":"kept",
 "source":null,
-"events":0,
+"events":1,
 "error":null,
 "upcoming":1
 },
@@ -216,9 +216,9 @@
 },
 {
 "series":"Motocross des Nations",
-"status":"none",
+"status":"kept",
 "source":null,
-"events":0,
+"events":1,
 "error":null,
 "upcoming":1
 },
@@ -256,9 +256,9 @@
 },
 {
 "series":"Hard Enduro",
-"status":"none",
+"status":"kept",
 "source":null,
-"events":0,
+"events":9,
 "error":null,
 "upcoming":9
 },
@@ -280,9 +280,9 @@
 },
 {
 "series":"SuperEnduro",
-"status":"none",
+"status":"kept",
 "source":null,
-"events":0,
+"events":6,
 "error":null,
 "upcoming":6
 },
@@ -304,25 +304,25 @@
 },
 {
 "series":"TrialGP",
-"status":"none",
+"status":"kept",
 "source":null,
-"events":0,
+"events":9,
 "error":null,
 "upcoming":9
 },
 {
 "series":"X-Trial",
-"status":"none",
+"status":"kept",
 "source":null,
-"events":0,
+"events":7,
 "error":null,
 "upcoming":7
 },
 {
 "series":"American Flat Track",
-"status":"none",
+"status":"kept",
 "source":null,
-"events":0,
+"events":16,
 "error":null,
 "upcoming":16
 },
@@ -490,18 +490,6 @@
 "disc":"Rally-raid"
 },
 {
-"series":"AMA Supercross",
-"title":"Round 1 – Anaheim 1",
-"date":"2027-01-09",
-"endDate":"2027-01-09",
-"location":"Angel Stadium, Anaheim",
-"source_series":"AMA Supercross",
-"groups":[
-"Bikes"
-],
-"disc":"SX"
-},
-{
 "series":"SuperEnduro",
 "title":"Round 2 – GP of Germany",
 "date":"2027-01-09",
@@ -512,6 +500,18 @@
 "Bikes"
 ],
 "disc":"EnduroCross"
+},
+{
+"series":"AMA Supercross",
+"title":"Round 1 – Anaheim 1",
+"date":"2027-01-09",
+"endDate":"2027-01-09",
+"location":"Angel Stadium, Anaheim",
+"source_series":"AMA Supercross",
+"groups":[
+"Bikes"
+],
+"disc":"SX"
 },
 {
 "series":"ASBK",
@@ -562,16 +562,16 @@
 "disc":"Rally"
 },
 {
-"series":"AMA Supercross",
-"title":"Round 3 – Anaheim 2",
+"series":"SuperEnduro",
+"title":"Round 3 – GP of Spain",
 "date":"2027-01-23",
 "endDate":"2027-01-23",
-"location":"Angel Stadium, Anaheim",
-"source_series":"AMA Supercross",
+"location":"Bilbao, Spain",
+"source_series":"SuperEnduro",
 "groups":[
 "Bikes"
 ],
-"disc":"SX"
+"disc":"EnduroCross"
 },
 {
 "series":"X-Trial",
@@ -586,16 +586,16 @@
 "disc":"Trials"
 },
 {
-"series":"SuperEnduro",
-"title":"Round 3 – GP of Spain",
+"series":"AMA Supercross",
+"title":"Round 3 – Anaheim 2",
 "date":"2027-01-23",
 "endDate":"2027-01-23",
-"location":"Bilbao, Spain",
-"source_series":"SuperEnduro",
+"location":"Angel Stadium, Anaheim",
+"source_series":"AMA Supercross",
 "groups":[
 "Bikes"
 ],
-"disc":"EnduroCross"
+"disc":"SX"
 },
 {
 "series":"MotoGP",
@@ -609,6 +609,30 @@
 "Bikes"
 ],
 "disc":"Circuit"
+},
+{
+"series":"SuperEnduro",
+"title":"Round 4 – GP of Serbia",
+"date":"2027-01-30",
+"endDate":"2027-01-30",
+"location":"Belgrade, Serbia",
+"source_series":"SuperEnduro",
+"groups":[
+"Bikes"
+],
+"disc":"EnduroCross"
+},
+{
+"series":"X-Trial",
+"title":"Round 4 – Chambéry",
+"date":"2027-01-30",
+"endDate":"2027-01-30",
+"location":"Chambéry, France",
+"source_series":"X-Trial",
+"groups":[
+"Bikes"
+],
+"disc":"Trials"
 },
 {
 "series":"IMSA",
@@ -635,28 +659,28 @@
 "disc":"SX"
 },
 {
-"series":"X-Trial",
-"title":"Round 4 – Chambéry",
-"date":"2027-01-30",
-"endDate":"2027-01-30",
-"location":"Chambéry, France",
-"source_series":"X-Trial",
-"groups":[
-"Bikes"
-],
-"disc":"Trials"
-},
-{
 "series":"SuperEnduro",
-"title":"Round 4 – GP of Serbia",
-"date":"2027-01-30",
-"endDate":"2027-01-30",
-"location":"Belgrade, Serbia",
+"title":"Round 5 – GP of Hungary",
+"date":"2027-02-06",
+"endDate":"2027-02-06",
+"location":"Budapest, Hungary",
 "source_series":"SuperEnduro",
 "groups":[
 "Bikes"
 ],
 "disc":"EnduroCross"
+},
+{
+"series":"X-Trial",
+"title":"Round 5 – Barcelona",
+"date":"2027-02-06",
+"endDate":"2027-02-06",
+"location":"Barcelona, Spain",
+"source_series":"X-Trial",
+"groups":[
+"Bikes"
+],
+"disc":"Trials"
 },
 {
 "series":"Formula E",
@@ -681,30 +705,6 @@
 "Bikes"
 ],
 "disc":"SX"
-},
-{
-"series":"X-Trial",
-"title":"Round 5 – Barcelona",
-"date":"2027-02-06",
-"endDate":"2027-02-06",
-"location":"Barcelona, Spain",
-"source_series":"X-Trial",
-"groups":[
-"Bikes"
-],
-"disc":"Trials"
-},
-{
-"series":"SuperEnduro",
-"title":"Round 5 – GP of Hungary",
-"date":"2027-02-06",
-"endDate":"2027-02-06",
-"location":"Budapest, Hungary",
-"source_series":"SuperEnduro",
-"groups":[
-"Bikes"
-],
-"disc":"EnduroCross"
 },
 {
 "series":"NASCAR Cup",
@@ -767,6 +767,18 @@
 "disc":"Circuit"
 },
 {
+"series":"X-Trial",
+"title":"Round 6 – Marseille",
+"date":"2027-02-19",
+"endDate":"2027-02-19",
+"location":"Marseille, France",
+"source_series":"X-Trial",
+"groups":[
+"Bikes"
+],
+"disc":"Trials"
+},
+{
 "series":"WorldSBK",
 "title":"Round 1 – Australia",
 "date":"2027-02-19",
@@ -789,18 +801,6 @@
 "Bikes"
 ],
 "disc":"Circuit"
-},
-{
-"series":"X-Trial",
-"title":"Round 6 – Marseille",
-"date":"2027-02-19",
-"endDate":"2027-02-19",
-"location":"Marseille, France",
-"source_series":"X-Trial",
-"groups":[
-"Bikes"
-],
-"disc":"Trials"
 },
 {
 "series":"Formula E",
@@ -863,18 +863,6 @@
 "disc":"Tin-tops"
 },
 {
-"series":"AMA Supercross",
-"title":"Round 8 – Arlington",
-"date":"2027-02-27",
-"endDate":"2027-02-27",
-"location":"AT&T Stadium, Arlington",
-"source_series":"AMA Supercross",
-"groups":[
-"Bikes"
-],
-"disc":"SX"
-},
-{
 "series":"SuperEnduro",
 "title":"Round 6 – GP of France",
 "date":"2027-02-27",
@@ -885,6 +873,18 @@
 "Bikes"
 ],
 "disc":"EnduroCross"
+},
+{
+"series":"AMA Supercross",
+"title":"Round 8 – Arlington",
+"date":"2027-02-27",
+"endDate":"2027-02-27",
+"location":"AT&T Stadium, Arlington",
+"source_series":"AMA Supercross",
+"groups":[
+"Bikes"
+],
+"disc":"SX"
 },
 {
 "series":"MXGP",
@@ -935,6 +935,18 @@
 "disc":"Trials"
 },
 {
+"series":"SuperEnduro",
+"title":"Round 7 – GP of Great Britain (finale)",
+"date":"2027-03-06",
+"endDate":"2027-03-06",
+"location":"Newcastle, UK",
+"source_series":"SuperEnduro",
+"groups":[
+"Bikes"
+],
+"disc":"EnduroCross"
+},
+{
 "series":"AMA Supercross",
 "title":"Round 9 – Daytona",
 "date":"2027-03-06",
@@ -957,18 +969,6 @@
 "Bikes"
 ],
 "disc":"MX"
-},
-{
-"series":"SuperEnduro",
-"title":"Round 7 – GP of Great Britain (finale)",
-"date":"2027-03-06",
-"endDate":"2027-03-06",
-"location":"Newcastle, UK",
-"source_series":"SuperEnduro",
-"groups":[
-"Bikes"
-],
-"disc":"EnduroCross"
 },
 {
 "series":"IndyCar",
@@ -1271,6 +1271,18 @@
 "disc":"Circuit"
 },
 {
+"series":"American Flat Track",
+"title":"Round 3 – Senoia Short Track",
+"date":"2027-03-20",
+"endDate":"2027-03-20",
+"location":"Senoia, GA",
+"source_series":"American Flat Track",
+"groups":[
+"Bikes"
+],
+"disc":"Flat track"
+},
+{
 "series":"Formula 3",
 "title":"Jeddah Corniche Circuit , Jeddah",
 "date":"2027-03-20",
@@ -1317,18 +1329,6 @@
 "Bikes"
 ],
 "disc":"MX"
-},
-{
-"series":"American Flat Track",
-"title":"Round 3 – Senoia Short Track",
-"date":"2027-03-20",
-"endDate":"2027-03-20",
-"location":"Senoia, GA",
-"source_series":"American Flat Track",
-"groups":[
-"Bikes"
-],
-"disc":"Flat track"
 },
 {
 "series":"IndyCar",
@@ -1512,6 +1512,30 @@
 "disc":"Enduro"
 },
 {
+"series":"X-Trial",
+"title":"Round 8 – Spain (venue TBA)",
+"date":"2027-04-03",
+"endDate":"2027-04-03",
+"location":"Spain",
+"source_series":"X-Trial",
+"groups":[
+"Bikes"
+],
+"disc":"Trials"
+},
+{
+"series":"American Flat Track",
+"title":"Round 4 – Sidewinder Half-Mile",
+"date":"2027-04-03",
+"endDate":"2027-04-03",
+"location":"Casa Grande, AZ",
+"source_series":"American Flat Track",
+"groups":[
+"Bikes"
+],
+"disc":"Flat track"
+},
+{
 "series":"Formula 3",
 "title":"Albert Park Circuit , Melbourne",
 "date":"2027-04-03",
@@ -1570,30 +1594,6 @@
 "Bikes"
 ],
 "disc":"MX"
-},
-{
-"series":"X-Trial",
-"title":"Round 8 – Spain (venue TBA)",
-"date":"2027-04-03",
-"endDate":"2027-04-03",
-"location":"Spain",
-"source_series":"X-Trial",
-"groups":[
-"Bikes"
-],
-"disc":"Trials"
-},
-{
-"series":"American Flat Track",
-"title":"Round 4 – Sidewinder Half-Mile",
-"date":"2027-04-03",
-"endDate":"2027-04-03",
-"location":"Casa Grande, AZ",
-"source_series":"American Flat Track",
-"groups":[
-"Bikes"
-],
-"disc":"Flat track"
 },
 {
 "series":"MXGP",
@@ -1681,6 +1681,18 @@
 "disc":"Open-wheel"
 },
 {
+"series":"American Flat Track",
+"title":"Round 5 – Ventura Short Track",
+"date":"2027-04-10",
+"endDate":"2027-04-10",
+"location":"Ventura, CA",
+"source_series":"American Flat Track",
+"groups":[
+"Bikes"
+],
+"disc":"Flat track"
+},
+{
 "series":"BTCC",
 "title":"Donington Park (National Circuit, Leicestershire )",
 "date":"2027-04-10",
@@ -1703,18 +1715,6 @@
 "Bikes"
 ],
 "disc":"SX"
-},
-{
-"series":"American Flat Track",
-"title":"Round 5 – Ventura Short Track",
-"date":"2027-04-10",
-"endDate":"2027-04-10",
-"location":"Ventura, CA",
-"source_series":"American Flat Track",
-"groups":[
-"Bikes"
-],
-"disc":"Flat track"
 },
 {
 "series":"WEC",
@@ -1763,6 +1763,18 @@
 "Bikes"
 ],
 "disc":"Circuit"
+},
+{
+"series":"TrialGP",
+"title":"Round 1 – TrialGP of Spain",
+"date":"2027-04-16",
+"endDate":"2027-04-18",
+"location":"Benahavís, Spain",
+"source_series":"TrialGP",
+"groups":[
+"Bikes"
+],
+"disc":"Trials"
 },
 {
 "series":"Formula E",
@@ -1825,16 +1837,28 @@
 "disc":"Circuit"
 },
 {
-"series":"TrialGP",
-"title":"Round 1 – TrialGP of Spain",
-"date":"2027-04-16",
+"series":"Hard Enduro",
+"title":"Round 1 – Tong Hard Enduro",
+"date":"2027-04-17",
 "endDate":"2027-04-18",
-"location":"Benahavís, Spain",
-"source_series":"TrialGP",
+"location":"Tong, Bradford, UK",
+"source_series":"Hard Enduro",
 "groups":[
 "Bikes"
 ],
-"disc":"Trials"
+"disc":"Enduro"
+},
+{
+"series":"American Flat Track",
+"title":"Round 6 – Silver Dollar Short Track",
+"date":"2027-04-17",
+"endDate":"2027-04-17",
+"location":"Chico, CA",
+"source_series":"American Flat Track",
+"groups":[
+"Bikes"
+],
+"disc":"Flat track"
 },
 {
 "series":"Formula E",
@@ -1895,30 +1919,6 @@
 "Bikes"
 ],
 "disc":"MX"
-},
-{
-"series":"Hard Enduro",
-"title":"Round 1 – Tong Hard Enduro",
-"date":"2027-04-17",
-"endDate":"2027-04-18",
-"location":"Tong, Bradford, UK",
-"source_series":"Hard Enduro",
-"groups":[
-"Bikes"
-],
-"disc":"Enduro"
-},
-{
-"series":"American Flat Track",
-"title":"Round 6 – Silver Dollar Short Track",
-"date":"2027-04-17",
-"endDate":"2027-04-17",
-"location":"Chico, CA",
-"source_series":"American Flat Track",
-"groups":[
-"Bikes"
-],
-"disc":"Flat track"
 },
 {
 "series":"MXGP",
@@ -2053,18 +2053,6 @@
 "disc":"Tin-tops"
 },
 {
-"series":"Formula 1",
-"title":"Miami Grand Prix",
-"date":"2027-04-30",
-"endDate":"2027-05-02",
-"location":"Miami, USA",
-"source_series":"Formula 1",
-"groups":[
-"Cars"
-],
-"disc":"Open-wheel"
-},
-{
 "series":"Hard Enduro",
 "title":"Round 2 – Extreme Lagares",
 "date":"2027-04-30",
@@ -2077,6 +2065,30 @@
 "disc":"Enduro"
 },
 {
+"series":"Formula 1",
+"title":"Miami Grand Prix",
+"date":"2027-04-30",
+"endDate":"2027-05-02",
+"location":"Miami, USA",
+"source_series":"Formula 1",
+"groups":[
+"Cars"
+],
+"disc":"Open-wheel"
+},
+{
+"series":"British Supersport",
+"title":"Round 1 – Oulton Park",
+"date":"2027-05-01",
+"endDate":"2027-05-03",
+"location":"Oulton Park, Cheshire",
+"source_series":"British Supersport",
+"groups":[
+"Bikes"
+],
+"disc":"Circuit"
+},
+{
 "series":"Speedway GP",
 "title":"Goričan , Croatia Donji Kraljevec",
 "date":"2027-05-01",
@@ -2087,6 +2099,18 @@
 "Bikes"
 ],
 "disc":"Speedway"
+},
+{
+"series":"American Flat Track",
+"title":"Round 7 – Talladega Short Track",
+"date":"2027-05-01",
+"endDate":"2027-05-01",
+"location":"Eastaboga, AL",
+"source_series":"American Flat Track",
+"groups":[
+"Bikes"
+],
+"disc":"Flat track"
 },
 {
 "series":"Formula E",
@@ -2123,30 +2147,6 @@
 "Bikes"
 ],
 "disc":"Circuit"
-},
-{
-"series":"British Supersport",
-"title":"Round 1 – Oulton Park",
-"date":"2027-05-01",
-"endDate":"2027-05-03",
-"location":"Oulton Park, Cheshire",
-"source_series":"British Supersport",
-"groups":[
-"Bikes"
-],
-"disc":"Circuit"
-},
-{
-"series":"American Flat Track",
-"title":"Round 7 – Talladega Short Track",
-"date":"2027-05-01",
-"endDate":"2027-05-01",
-"location":"Eastaboga, AL",
-"source_series":"American Flat Track",
-"groups":[
-"Bikes"
-],
-"disc":"Flat track"
 },
 {
 "series":"MXGP",
@@ -2377,6 +2377,18 @@
 "disc":"Circuit"
 },
 {
+"series":"Hard Enduro",
+"title":"Round 3 – Italian Hard Enduro",
+"date":"2027-05-14",
+"endDate":"2027-05-16",
+"location":"Siena, Italy",
+"source_series":"Hard Enduro",
+"groups":[
+"Bikes"
+],
+"disc":"Enduro"
+},
+{
 "series":"Supercars",
 "title":"Taupō International Motorsport Park",
 "date":"2027-05-14",
@@ -2399,18 +2411,6 @@
 "Bikes"
 ],
 "disc":"Circuit"
-},
-{
-"series":"Hard Enduro",
-"title":"Round 3 – Italian Hard Enduro",
-"date":"2027-05-14",
-"endDate":"2027-05-16",
-"location":"Siena, Italy",
-"source_series":"Hard Enduro",
-"groups":[
-"Bikes"
-],
-"disc":"Enduro"
 },
 {
 "series":"Speedway GP",
@@ -2483,6 +2483,30 @@
 "Cars"
 ],
 "disc":"Tin-tops"
+},
+{
+"series":"British Supersport",
+"title":"Round 2 – Donington Park",
+"date":"2027-05-21",
+"endDate":"2027-05-23",
+"location":"Donington Park, Leicestershire",
+"source_series":"British Supersport",
+"groups":[
+"Bikes"
+],
+"disc":"Circuit"
+},
+{
+"series":"TrialGP",
+"title":"Round 3 – TrialGP of USA",
+"date":"2027-05-21",
+"endDate":"2027-05-23",
+"location":"Sequatchie, Tennessee, USA",
+"source_series":"TrialGP",
+"groups":[
+"Bikes"
+],
+"disc":"Trials"
 },
 {
 "series":"GT World Challenge Europe",
@@ -2569,28 +2593,16 @@
 "disc":"Circuit"
 },
 {
-"series":"British Supersport",
-"title":"Round 2 – Donington Park",
-"date":"2027-05-21",
-"endDate":"2027-05-23",
-"location":"Donington Park, Leicestershire",
-"source_series":"British Supersport",
+"series":"American Flat Track",
+"title":"Round 8 – Belleville Bull Ring Bash",
+"date":"2027-05-22",
+"endDate":"2027-05-22",
+"location":"Belleville, IL",
+"source_series":"American Flat Track",
 "groups":[
 "Bikes"
 ],
-"disc":"Circuit"
-},
-{
-"series":"TrialGP",
-"title":"Round 3 – TrialGP of USA",
-"date":"2027-05-21",
-"endDate":"2027-05-23",
-"location":"Sequatchie, Tennessee, USA",
-"source_series":"TrialGP",
-"groups":[
-"Bikes"
-],
-"disc":"Trials"
+"disc":"Flat track"
 },
 {
 "series":"FIM Flat Track",
@@ -2615,18 +2627,6 @@
 "Cars"
 ],
 "disc":"Open-wheel"
-},
-{
-"series":"American Flat Track",
-"title":"Round 8 – Belleville Bull Ring Bash",
-"date":"2027-05-22",
-"endDate":"2027-05-22",
-"location":"Belleville, IL",
-"source_series":"American Flat Track",
-"groups":[
-"Bikes"
-],
-"disc":"Flat track"
 },
 {
 "series":"MXGP",
@@ -2833,6 +2833,18 @@
 "disc":"Circuit"
 },
 {
+"series":"TrialGP",
+"title":"Round 4 – TrialGP of Japan",
+"date":"2027-06-04",
+"endDate":"2027-06-06",
+"location":"Motegi, Japan",
+"source_series":"TrialGP",
+"groups":[
+"Bikes"
+],
+"disc":"Trials"
+},
+{
 "series":"WorldSBK",
 "title":"Round 6 – Czechia",
 "date":"2027-06-04",
@@ -2867,18 +2879,6 @@
 "Bikes"
 ],
 "disc":"Circuit"
-},
-{
-"series":"TrialGP",
-"title":"Round 4 – TrialGP of Japan",
-"date":"2027-06-04",
-"endDate":"2027-06-06",
-"location":"Motegi, Japan",
-"source_series":"TrialGP",
-"groups":[
-"Bikes"
-],
-"disc":"Trials"
 },
 {
 "series":"FIM Flat Track",
@@ -2990,6 +2990,18 @@
 "disc":"Enduro"
 },
 {
+"series":"American Flat Track",
+"title":"Round 9 – Mansfield Half-Mile",
+"date":"2027-06-12",
+"endDate":"2027-06-12",
+"location":"Mansfield, OH",
+"source_series":"American Flat Track",
+"groups":[
+"Bikes"
+],
+"disc":"Flat track"
+},
+{
 "series":"FIM Flat Track",
 "title":"Round 4 – Meissen",
 "date":"2027-06-12",
@@ -3036,18 +3048,6 @@
 "Bikes"
 ],
 "disc":"MX"
-},
-{
-"series":"American Flat Track",
-"title":"Round 9 – Mansfield Half-Mile",
-"date":"2027-06-12",
-"endDate":"2027-06-12",
-"location":"Mansfield, OH",
-"source_series":"American Flat Track",
-"groups":[
-"Bikes"
-],
-"disc":"Flat track"
 },
 {
 "series":"MXGP",
@@ -3121,6 +3121,30 @@
 "Bikes"
 ],
 "disc":"Circuit"
+},
+{
+"series":"British Supersport",
+"title":"Round 3 – Knockhill",
+"date":"2027-06-18",
+"endDate":"2027-06-20",
+"location":"Knockhill, Fife",
+"source_series":"British Supersport",
+"groups":[
+"Bikes"
+],
+"disc":"Circuit"
+},
+{
+"series":"TrialGP",
+"title":"Round 5 – TrialGP of Andorra",
+"date":"2027-06-18",
+"endDate":"2027-06-20",
+"location":"Sant Julià de Lòria, Andorra",
+"source_series":"TrialGP",
+"groups":[
+"Bikes"
+],
+"disc":"Trials"
 },
 {
 "series":"Formula E",
@@ -3217,30 +3241,6 @@
 "Bikes"
 ],
 "disc":"Circuit"
-},
-{
-"series":"British Supersport",
-"title":"Round 3 – Knockhill",
-"date":"2027-06-18",
-"endDate":"2027-06-20",
-"location":"Knockhill, Fife",
-"source_series":"British Supersport",
-"groups":[
-"Bikes"
-],
-"disc":"Circuit"
-},
-{
-"series":"TrialGP",
-"title":"Round 5 – TrialGP of Andorra",
-"date":"2027-06-18",
-"endDate":"2027-06-20",
-"location":"Sant Julià de Lòria, Andorra",
-"source_series":"TrialGP",
-"groups":[
-"Bikes"
-],
-"disc":"Trials"
 },
 {
 "series":"EnduroGP",
@@ -3363,18 +3363,6 @@
 "disc":"Circuit"
 },
 {
-"series":"Red Bull Rookies Cup",
-"title":"Round 4 – Assen",
-"date":"2027-06-25",
-"endDate":"2027-06-27",
-"location":"Assen, Netherlands",
-"source_series":"Red Bull Rookies Cup",
-"groups":[
-"Bikes"
-],
-"disc":"Circuit"
-},
-{
 "series":"TrialGP",
 "title":"Round 6 – TrialGP of Italy",
 "date":"2027-06-25",
@@ -3391,6 +3379,30 @@
 "title":"Round 10 – Lima Half-Mile I",
 "date":"2027-06-25",
 "endDate":"2027-06-25",
+"location":"Lima, OH",
+"source_series":"American Flat Track",
+"groups":[
+"Bikes"
+],
+"disc":"Flat track"
+},
+{
+"series":"Red Bull Rookies Cup",
+"title":"Round 4 – Assen",
+"date":"2027-06-25",
+"endDate":"2027-06-27",
+"location":"Assen, Netherlands",
+"source_series":"Red Bull Rookies Cup",
+"groups":[
+"Bikes"
+],
+"disc":"Circuit"
+},
+{
+"series":"American Flat Track",
+"title":"Round 11 – Lima Half-Mile II",
+"date":"2027-06-26",
+"endDate":"2027-06-26",
 "location":"Lima, OH",
 "source_series":"American Flat Track",
 "groups":[
@@ -3421,18 +3433,6 @@
 "Cars"
 ],
 "disc":"Open-wheel"
-},
-{
-"series":"American Flat Track",
-"title":"Round 11 – Lima Half-Mile II",
-"date":"2027-06-26",
-"endDate":"2027-06-26",
-"location":"Lima, OH",
-"source_series":"American Flat Track",
-"groups":[
-"Bikes"
-],
-"disc":"Flat track"
 },
 {
 "series":"MXGP",
@@ -3495,6 +3495,18 @@
 "disc":"Tin-tops"
 },
 {
+"series":"British Supersport",
+"title":"Round 4 – Snetterton",
+"date":"2027-07-02",
+"endDate":"2027-07-04",
+"location":"Snetterton, Norfolk",
+"source_series":"British Supersport",
+"groups":[
+"Bikes"
+],
+"disc":"Circuit"
+},
+{
 "series":"Formula 1",
 "title":"British Grand Prix",
 "date":"2027-07-02",
@@ -3525,18 +3537,6 @@
 "endDate":"2027-07-04",
 "location":"Snetterton, Norfolk",
 "source_series":"British Superbikes",
-"groups":[
-"Bikes"
-],
-"disc":"Circuit"
-},
-{
-"series":"British Supersport",
-"title":"Round 4 – Snetterton",
-"date":"2027-07-02",
-"endDate":"2027-07-04",
-"location":"Snetterton, Norfolk",
-"source_series":"British Supersport",
 "groups":[
 "Bikes"
 ],
@@ -3759,6 +3759,18 @@
 "disc":"Circuit"
 },
 {
+"series":"American Flat Track",
+"title":"Round 12 – Williams Grove Half-Mile",
+"date":"2027-07-10",
+"endDate":"2027-07-10",
+"location":"Mechanicsburg, PA",
+"source_series":"American Flat Track",
+"groups":[
+"Bikes"
+],
+"disc":"Flat track"
+},
+{
 "series":"Formula 3",
 "title":"Red Bull Ring , Spielberg",
 "date":"2027-07-10",
@@ -3793,18 +3805,6 @@
 "Bikes"
 ],
 "disc":"MX"
-},
-{
-"series":"American Flat Track",
-"title":"Round 12 – Williams Grove Half-Mile",
-"date":"2027-07-10",
-"endDate":"2027-07-10",
-"location":"Mechanicsburg, PA",
-"source_series":"American Flat Track",
-"groups":[
-"Bikes"
-],
-"disc":"Flat track"
 },
 {
 "series":"Formula E",
@@ -3867,6 +3867,18 @@
 "disc":"Circuit"
 },
 {
+"series":"British Supersport",
+"title":"Round 5 – Brands Hatch",
+"date":"2027-07-16",
+"endDate":"2027-07-18",
+"location":"Brands Hatch, Kent",
+"source_series":"British Supersport",
+"groups":[
+"Bikes"
+],
+"disc":"Circuit"
+},
+{
 "series":"GT World Challenge Europe",
 "title":"Misano World Circuit",
 "date":"2027-07-16",
@@ -3885,18 +3897,6 @@
 "endDate":"2027-07-18",
 "location":"Brands Hatch, Kent",
 "source_series":"British Superbikes",
-"groups":[
-"Bikes"
-],
-"disc":"Circuit"
-},
-{
-"series":"British Supersport",
-"title":"Round 5 – Brands Hatch",
-"date":"2027-07-16",
-"endDate":"2027-07-18",
-"location":"Brands Hatch, Kent",
-"source_series":"British Supersport",
 "groups":[
 "Bikes"
 ],
@@ -4120,6 +4120,18 @@
 "disc":"Circuit"
 },
 {
+"series":"British Supersport",
+"title":"Round 6 – Oulton Park",
+"date":"2027-07-30",
+"endDate":"2027-08-01",
+"location":"Oulton Park, Cheshire",
+"source_series":"British Supersport",
+"groups":[
+"Bikes"
+],
+"disc":"Circuit"
+},
+{
 "series":"GT World Challenge Europe",
 "title":"Circuit de Nevers Magny-Cours",
 "date":"2027-07-30",
@@ -4150,18 +4162,6 @@
 "endDate":"2027-08-01",
 "location":"Oulton Park, Cheshire",
 "source_series":"British Superbikes",
-"groups":[
-"Bikes"
-],
-"disc":"Circuit"
-},
-{
-"series":"British Supersport",
-"title":"Round 6 – Oulton Park",
-"date":"2027-07-30",
-"endDate":"2027-08-01",
-"location":"Oulton Park, Cheshire",
-"source_series":"British Supersport",
 "groups":[
 "Bikes"
 ],
@@ -4228,6 +4228,18 @@
 "disc":"Tin-tops"
 },
 {
+"series":"British Supersport",
+"title":"Round 7 – Thruxton",
+"date":"2027-08-06",
+"endDate":"2027-08-08",
+"location":"Thruxton, Hampshire",
+"source_series":"British Supersport",
+"groups":[
+"Bikes"
+],
+"disc":"Circuit"
+},
+{
 "series":"Supercars",
 "title":"Wanneroo Raceway",
 "date":"2027-08-06",
@@ -4246,18 +4258,6 @@
 "endDate":"2027-08-08",
 "location":"Thruxton, Hampshire",
 "source_series":"British Superbikes",
-"groups":[
-"Bikes"
-],
-"disc":"Circuit"
-},
-{
-"series":"British Supersport",
-"title":"Round 7 – Thruxton",
-"date":"2027-08-06",
-"endDate":"2027-08-08",
-"location":"Thruxton, Hampshire",
-"source_series":"British Supersport",
 "groups":[
 "Bikes"
 ],
@@ -4445,6 +4445,18 @@
 "disc":"Off-road"
 },
 {
+"series":"American Flat Track",
+"title":"Round 13 – Peoria TT",
+"date":"2027-08-21",
+"endDate":"2027-08-21",
+"location":"Peoria, IL",
+"source_series":"American Flat Track",
+"groups":[
+"Bikes"
+],
+"disc":"Flat track"
+},
+{
 "series":"FIM Flat Track",
 "title":"Round 6 – Scheeßel",
 "date":"2027-08-21",
@@ -4479,18 +4491,6 @@
 "Bikes"
 ],
 "disc":"MX"
-},
-{
-"series":"American Flat Track",
-"title":"Round 13 – Peoria TT",
-"date":"2027-08-21",
-"endDate":"2027-08-21",
-"location":"Peoria, IL",
-"source_series":"American Flat Track",
-"groups":[
-"Bikes"
-],
-"disc":"Flat track"
 },
 {
 "series":"MXGP",
@@ -4553,6 +4553,18 @@
 "disc":"Circuit"
 },
 {
+"series":"TrialGP",
+"title":"Round 7 – TrialGP of Great Britain",
+"date":"2027-08-27",
+"endDate":"2027-08-29",
+"location":"Geddington, UK",
+"source_series":"TrialGP",
+"groups":[
+"Bikes"
+],
+"disc":"Trials"
+},
+{
 "series":"GT World Challenge Europe",
 "title":"Nürburgring",
 "date":"2027-08-27",
@@ -4589,16 +4601,16 @@
 "disc":"Circuit"
 },
 {
-"series":"TrialGP",
-"title":"Round 7 – TrialGP of Great Britain",
-"date":"2027-08-27",
-"endDate":"2027-08-29",
-"location":"Geddington, UK",
-"source_series":"TrialGP",
+"series":"British Supersport",
+"title":"Round 8 – Cadwell Park",
+"date":"2027-08-28",
+"endDate":"2027-08-30",
+"location":"Cadwell Park, Lincolnshire",
+"source_series":"British Supersport",
 "groups":[
 "Bikes"
 ],
-"disc":"Trials"
+"disc":"Circuit"
 },
 {
 "series":"IndyCar",
@@ -4649,18 +4661,6 @@
 "disc":"Circuit"
 },
 {
-"series":"British Supersport",
-"title":"Round 8 – Cadwell Park",
-"date":"2027-08-28",
-"endDate":"2027-08-30",
-"location":"Cadwell Park, Lincolnshire",
-"source_series":"British Supersport",
-"groups":[
-"Bikes"
-],
-"disc":"Circuit"
-},
-{
 "series":"Speedway of Nations",
 "title":"Speedway of Nations Final",
 "date":"2027-08-28",
@@ -4695,6 +4695,18 @@
 "Bikes"
 ],
 "disc":"Circuit"
+},
+{
+"series":"Hard Enduro",
+"title":"Round 6 – Abestone Rodeo",
+"date":"2027-09-03",
+"endDate":"2027-09-05",
+"location":"Abetone, Italy",
+"source_series":"Hard Enduro",
+"groups":[
+"Bikes"
+],
+"disc":"Enduro"
 },
 {
 "series":"WorldSBK",
@@ -4757,16 +4769,16 @@
 "disc":"Circuit"
 },
 {
-"series":"Hard Enduro",
-"title":"Round 6 – Abestone Rodeo",
-"date":"2027-09-03",
-"endDate":"2027-09-05",
-"location":"Abetone, Italy",
-"source_series":"Hard Enduro",
+"series":"American Flat Track",
+"title":"Round 14 – Springfield Mile I",
+"date":"2027-09-04",
+"endDate":"2027-09-04",
+"location":"Springfield, IL",
+"source_series":"American Flat Track",
 "groups":[
 "Bikes"
 ],
-"disc":"Enduro"
+"disc":"Flat track"
 },
 {
 "series":"Formula 3",
@@ -4793,18 +4805,6 @@
 "disc":"Endurance & GT"
 },
 {
-"series":"American Flat Track",
-"title":"Round 14 – Springfield Mile I",
-"date":"2027-09-04",
-"endDate":"2027-09-04",
-"location":"Springfield, IL",
-"source_series":"American Flat Track",
-"groups":[
-"Bikes"
-],
-"disc":"Flat track"
-},
-{
 "series":"MXGP",
 "title":"MXGP of Türkiye",
 "date":"2027-09-05",
@@ -4815,6 +4815,18 @@
 "Bikes"
 ],
 "disc":"MX"
+},
+{
+"series":"American Flat Track",
+"title":"Round 15 – Springfield Mile II",
+"date":"2027-09-05",
+"endDate":"2027-09-05",
+"location":"Springfield, IL",
+"source_series":"American Flat Track",
+"groups":[
+"Bikes"
+],
+"disc":"Flat track"
 },
 {
 "series":"IndyCar",
@@ -4839,18 +4851,6 @@
 "Cars"
 ],
 "disc":"Tin-tops"
-},
-{
-"series":"American Flat Track",
-"title":"Round 15 – Springfield Mile II",
-"date":"2027-09-05",
-"endDate":"2027-09-05",
-"location":"Springfield, IL",
-"source_series":"American Flat Track",
-"groups":[
-"Bikes"
-],
-"disc":"Flat track"
 },
 {
 "series":"MotoGP",
@@ -4925,6 +4925,18 @@
 "disc":"Speedway"
 },
 {
+"series":"American Flat Track",
+"title":"Round 16 – Grand National Finale",
+"date":"2027-09-11",
+"endDate":"2027-09-11",
+"location":"Georgetown, DE",
+"source_series":"American Flat Track",
+"groups":[
+"Bikes"
+],
+"disc":"Flat track"
+},
+{
 "series":"Formula 3",
 "title":"Madring , Madrid",
 "date":"2027-09-11",
@@ -4959,18 +4971,6 @@
 "Cars"
 ],
 "disc":"Tin-tops"
-},
-{
-"series":"American Flat Track",
-"title":"Round 16 – Grand National Finale",
-"date":"2027-09-11",
-"endDate":"2027-09-11",
-"location":"Georgetown, DE",
-"source_series":"American Flat Track",
-"groups":[
-"Bikes"
-],
-"disc":"Flat track"
 },
 {
 "series":"MXGP",
@@ -5009,6 +5009,30 @@
 "disc":"Circuit"
 },
 {
+"series":"British Supersport",
+"title":"Round 9 – TT Circuit Assen",
+"date":"2027-09-17",
+"endDate":"2027-09-19",
+"location":"Assen, Netherlands",
+"source_series":"British Supersport",
+"groups":[
+"Bikes"
+],
+"disc":"Circuit"
+},
+{
+"series":"TrialGP",
+"title":"Round 8 – TrialGP of France",
+"date":"2027-09-17",
+"endDate":"2027-09-19",
+"location":"La Bresse, France",
+"source_series":"TrialGP",
+"groups":[
+"Bikes"
+],
+"disc":"Trials"
+},
+{
 "series":"GT World Challenge Europe",
 "title":"Circuit Zandvoort",
 "date":"2027-09-17",
@@ -5043,30 +5067,6 @@
 "Bikes"
 ],
 "disc":"Circuit"
-},
-{
-"series":"British Supersport",
-"title":"Round 9 – TT Circuit Assen",
-"date":"2027-09-17",
-"endDate":"2027-09-19",
-"location":"Assen, Netherlands",
-"source_series":"British Supersport",
-"groups":[
-"Bikes"
-],
-"disc":"Circuit"
-},
-{
-"series":"TrialGP",
-"title":"Round 8 – TrialGP of France",
-"date":"2027-09-17",
-"endDate":"2027-09-19",
-"location":"La Bresse, France",
-"source_series":"TrialGP",
-"groups":[
-"Bikes"
-],
-"disc":"Trials"
 },
 {
 "series":"Super GT",
@@ -5154,6 +5154,18 @@
 "disc":"Circuit"
 },
 {
+"series":"Hard Enduro",
+"title":"Round 7 – Hixpania",
+"date":"2027-09-24",
+"endDate":"2027-09-26",
+"location":"Aguilar de Campoo, Spain",
+"source_series":"Hard Enduro",
+"groups":[
+"Bikes"
+],
+"disc":"Enduro"
+},
+{
 "series":"WorldSBK",
 "title":"Round 10 – Italy",
 "date":"2027-09-24",
@@ -5202,18 +5214,6 @@
 "disc":"Circuit"
 },
 {
-"series":"Hard Enduro",
-"title":"Round 7 – Hixpania",
-"date":"2027-09-24",
-"endDate":"2027-09-26",
-"location":"Aguilar de Campoo, Spain",
-"source_series":"Hard Enduro",
-"groups":[
-"Bikes"
-],
-"disc":"Enduro"
-},
-{
 "series":"Speedway GP",
 "title":"Toruń , Poland MotoArena Toruń",
 "date":"2027-09-25",
@@ -5224,6 +5224,18 @@
 "Bikes"
 ],
 "disc":"Speedway"
+},
+{
+"series":"TrialGP",
+"title":"Trial des Nations",
+"date":"2027-09-25",
+"endDate":"2027-09-26",
+"location":"Cahors, France",
+"source_series":"TrialGP",
+"groups":[
+"Bikes"
+],
+"disc":"Trials"
 },
 {
 "series":"BTCC",
@@ -5248,18 +5260,6 @@
 "Cars"
 ],
 "disc":"Tin-tops"
-},
-{
-"series":"TrialGP",
-"title":"Trial des Nations",
-"date":"2027-09-25",
-"endDate":"2027-09-26",
-"location":"Cahors, France",
-"source_series":"TrialGP",
-"groups":[
-"Bikes"
-],
-"disc":"Trials"
 },
 {
 "series":"WEC",
@@ -5310,6 +5310,18 @@
 "disc":"Circuit"
 },
 {
+"series":"British Supersport",
+"title":"Round 10 – Donington Park",
+"date":"2027-10-01",
+"endDate":"2027-10-03",
+"location":"Donington Park, Leicestershire",
+"source_series":"British Supersport",
+"groups":[
+"Bikes"
+],
+"disc":"Circuit"
+},
+{
 "series":"GT World Challenge Europe",
 "title":"Hungaroring",
 "date":"2027-10-01",
@@ -5352,18 +5364,6 @@
 "endDate":"2027-10-03",
 "location":"Donington Park, Leicestershire",
 "source_series":"British Superbikes",
-"groups":[
-"Bikes"
-],
-"disc":"Circuit"
-},
-{
-"series":"British Supersport",
-"title":"Round 10 – Donington Park",
-"date":"2027-10-01",
-"endDate":"2027-10-03",
-"location":"Donington Park, Leicestershire",
-"source_series":"British Supersport",
 "groups":[
 "Bikes"
 ],
@@ -5430,6 +5430,18 @@
 "disc":"Tin-tops"
 },
 {
+"series":"Hard Enduro",
+"title":"Round 8 – Sea to Sky",
+"date":"2027-10-08",
+"endDate":"2027-10-10",
+"location":"Kemer, Türkiye",
+"source_series":"Hard Enduro",
+"groups":[
+"Bikes"
+],
+"disc":"Enduro"
+},
+{
 "series":"Formula 1",
 "title":"Singapore Grand Prix",
 "date":"2027-10-08",
@@ -5442,16 +5454,16 @@
 "disc":"Open-wheel"
 },
 {
-"series":"Hard Enduro",
-"title":"Round 8 – Sea to Sky",
-"date":"2027-10-08",
+"series":"Motocross des Nations",
+"title":"Motocross of Nations",
+"date":"2027-10-09",
 "endDate":"2027-10-10",
-"location":"Kemer, Türkiye",
-"source_series":"Hard Enduro",
+"location":"TT Circuit Assen, Netherlands",
+"source_series":"Motocross des Nations",
 "groups":[
 "Bikes"
 ],
-"disc":"Enduro"
+"disc":"MX"
 },
 {
 "series":"Super Formula",
@@ -5502,18 +5514,6 @@
 "disc":"Tin-tops"
 },
 {
-"series":"Motocross des Nations",
-"title":"Motocross of Nations",
-"date":"2027-10-09",
-"endDate":"2027-10-10",
-"location":"TT Circuit Assen, Netherlands",
-"source_series":"Motocross des Nations",
-"groups":[
-"Bikes"
-],
-"disc":"MX"
-},
-{
 "series":"NASCAR Cup",
 "title":"South Point 400",
 "date":"2027-10-10",
@@ -5544,6 +5544,18 @@
 "endDate":"2027-10-17",
 "location":"",
 "source_series":"MotoAmerica",
+"groups":[
+"Bikes"
+],
+"disc":"Circuit"
+},
+{
+"series":"British Supersport",
+"title":"Round 11 – Brands Hatch (finale)",
+"date":"2027-10-15",
+"endDate":"2027-10-17",
+"location":"Brands Hatch, Kent",
+"source_series":"British Supersport",
 "groups":[
 "Bikes"
 ],
@@ -5592,18 +5604,6 @@
 "endDate":"2027-10-17",
 "location":"Brands Hatch, Kent",
 "source_series":"British Superbikes",
-"groups":[
-"Bikes"
-],
-"disc":"Circuit"
-},
-{
-"series":"British Supersport",
-"title":"Round 11 – Brands Hatch (finale)",
-"date":"2027-10-15",
-"endDate":"2027-10-17",
-"location":"Brands Hatch, Kent",
-"source_series":"British Supersport",
 "groups":[
 "Bikes"
 ],
@@ -5683,6 +5683,18 @@
 "disc":"Circuit"
 },
 {
+"series":"Hard Enduro",
+"title":"Round 9 – Getzen Rodeo",
+"date":"2027-10-22",
+"endDate":"2027-10-24",
+"location":"Griessbach, Germany",
+"source_series":"Hard Enduro",
+"groups":[
+"Bikes"
+],
+"disc":"Enduro"
+},
+{
 "series":"GT World Challenge Europe",
 "title":"Circuit de Barcelona-Catalunya",
 "date":"2027-10-22",
@@ -5725,18 +5737,6 @@
 "endDate":"2027-10-24",
 "location":"Loutraki, Greece",
 "source_series":"EnduroGP",
-"groups":[
-"Bikes"
-],
-"disc":"Enduro"
-},
-{
-"series":"Hard Enduro",
-"title":"Round 9 – Getzen Rodeo",
-"date":"2027-10-22",
-"endDate":"2027-10-24",
-"location":"Griessbach, Germany",
-"source_series":"Hard Enduro",
 "groups":[
 "Bikes"
 ],

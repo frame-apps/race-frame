@@ -1,0 +1,251 @@
+{
+ "generated": "2026-12-13T00:08:13Z",
+ "series": [
+  {
+   "series": "Formula 1",
+   "groups": [
+    "Cars"
+   ],
+   "disc": "Open-wheel",
+   "tables": [
+    {
+     "cls": "",
+     "season": "2026",
+     "source": "Jolpica (Ergast)",
+     "url": "https://www.formula1.com/en/results/2026/drivers",
+     "riders": [
+      {
+       "name": "Oscar Piastri",
+       "pos": 7,
+       "pts": "200",
+       "last": "P2 Abu Dhabi GP"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "report": [
+  {
+   "series": "Formula 1",
+   "status": "ok",
+   "aussies": 1
+  },
+  {
+   "series": "MotoGP",
+   "status": "none"
+  },
+  {
+   "series": "WorldSBK",
+   "status": "ok",
+   "aussies": 0
+  },
+  {
+   "series": "WorldSSP",
+   "status": "ok",
+   "aussies": 0
+  },
+  {
+   "series": "WorldSPB",
+   "status": "ok",
+   "aussies": 0
+  },
+  {
+   "series": "WorldWCR",
+   "status": "ok",
+   "aussies": 0
+  },
+  {
+   "series": "ASBK",
+   "status": "none"
+  },
+  {
+   "series": "British Superbikes",
+   "status": "ok",
+   "aussies": 0
+  },
+  {
+   "series": "MotoAmerica",
+   "status": "ok",
+   "aussies": 0
+  },
+  {
+   "series": "All Japan Road Race",
+   "status": "ok",
+   "aussies": 0
+  },
+  {
+   "series": "King of the Baggers",
+   "status": "none"
+  },
+  {
+   "series": "Super Hooligans",
+   "status": "none"
+  },
+  {
+   "series": "Red Bull Rookies Cup",
+   "status": "ok",
+   "aussies": 0
+  },
+  {
+   "series": "British Supersport",
+   "status": "none"
+  },
+  {
+   "series": "AMA Supercross",
+   "status": "ok",
+   "aussies": 0
+  },
+  {
+   "series": "World Supercross",
+   "status": "ok",
+   "aussies": 0
+  },
+  {
+   "series": "Australian Supercross",
+   "status": "none"
+  },
+  {
+   "series": "AMA Pro Motocross",
+   "status": "ok",
+   "aussies": 0
+  },
+  {
+   "series": "MXGP",
+   "status": "ok",
+   "aussies": 0
+  },
+  {
+   "series": "AUSMX",
+   "status": "ok",
+   "aussies": 0
+  },
+  {
+   "series": "SMX World Championship",
+   "status": "ok",
+   "aussies": 0
+  },
+  {
+   "series": "World Rally-Raid",
+   "status": "ok",
+   "aussies": 0
+  },
+  {
+   "series": "EnduroGP",
+   "status": "ok",
+   "aussies": 0
+  },
+  {
+   "series": "Hard Enduro",
+   "status": "none"
+  },
+  {
+   "series": "AMA EnduroCross",
+   "status": "none"
+  },
+  {
+   "series": "SuperEnduro",
+   "status": "none"
+  },
+  {
+   "series": "Speedway GP",
+   "status": "ok",
+   "aussies": 0
+  },
+  {
+   "series": "TrialGP",
+   "status": "none"
+  },
+  {
+   "series": "X-Trial",
+   "status": "none"
+  },
+  {
+   "series": "American Flat Track",
+   "status": "none"
+  },
+  {
+   "series": "Australian Off Road",
+   "status": "none"
+  },
+  {
+   "series": "FIM Flat Track",
+   "status": "none"
+  },
+  {
+   "series": "Formula 2",
+   "status": "ok",
+   "aussies": 0
+  },
+  {
+   "series": "Formula 3",
+   "status": "ok",
+   "aussies": 0
+  },
+  {
+   "series": "Formula E",
+   "status": "ok",
+   "aussies": 0
+  },
+  {
+   "series": "IndyCar",
+   "status": "ok",
+   "aussies": 0
+  },
+  {
+   "series": "Super Formula",
+   "status": "ok",
+   "aussies": 0
+  },
+  {
+   "series": "WEC",
+   "status": "ok",
+   "aussies": 0
+  },
+  {
+   "series": "IMSA",
+   "status": "ok",
+   "aussies": 0
+  },
+  {
+   "series": "GT World Challenge Europe",
+   "status": "ok",
+   "aussies": 0
+  },
+  {
+   "series": "Super GT",
+   "status": "ok",
+   "aussies": 0
+  },
+  {
+   "series": "Supercars",
+   "status": "ok",
+   "aussies": 0
+  },
+  {
+   "series": "NASCAR Cup",
+   "status": "ok",
+   "aussies": 0
+  },
+  {
+   "series": "BTCC",
+   "status": "ok",
+   "aussies": 0
+  },
+  {
+   "series": "DTM",
+   "status": "ok",
+   "aussies": 0
+  },
+  {
+   "series": "WRC",
+   "status": "ok",
+   "aussies": 0
+  },
+  {
+   "series": "European Rallycross",
+   "status": "ok",
+   "aussies": 0
+  }
+ ]
+}
