@@ -238,7 +238,7 @@ def parse_standings(html):
             for i in reversed(round_cols):
                 v = row[i][0].strip() if i < len(row) else ""
                 v = v.split(" ")[0] if re.match(r"^\d+\s", v) else v
-                if v and v not in ("-", "—", "–"):
+                if v and v not in ("-", "—", "–") and (v.isdigit() or re.fullmatch(r"(?i)ret|dns|dnf|dsq|dnq|nc|wd|ex|inj|c", v)):
                     top = hdr[i] if i < len(hdr) else ""
                     sub = last_hdr[i] if i < len(last_hdr) else ""
                     col = top if not sub or sub == top else (f"{top} {sub}" if len(top) <= 5 else sub)
@@ -332,6 +332,11 @@ def main():
             continue
         for t in res:
             t["riders"].sort(key=lambda r: (r["pos"] is None, r["pos"] or 0))
+            vals = [num(str(r.get("pts", ""))) for r in t["riders"]]
+            for i, r in enumerate(t["riders"]):   # a points value that breaks the order is a misread cell: hide it
+                v = vals[i]
+                if v is not None and any(w is not None and w > v for w in vals[i + 1:]):
+                    r["pts"] = ""
             if name in DOMESTIC:
                 t["riders"] = t["riders"][:DOMESTIC_TOP]
                 t["top_only"] = True
