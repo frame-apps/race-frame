@@ -40,6 +40,7 @@ NOT_ROUND_H = re.compile(r"(?i)^(no\.?|#|team|teams|bike|motorcycle|manufacturer
 GENERIC_HEAD = re.compile(r"(?i)standing|championship|classification|results|scoring|points|riders|drivers|overall")
 WANT_HEAD = re.compile(r"(?i)standing|championship|classification")
 FLAG = "Flag_of_Australia"
+DEBUG_DONE = []
 
 
 def log(m):
@@ -173,12 +174,19 @@ def parse_standings(html):
             for img in tr.find_all("img"):
                 if FLAG not in (img.get("src") or "") + (img.get("srcset") or ""):
                     continue
-                flag = img.find_parent("span", class_="flagicon") or img
-                a = flag.find_next("a")
-                nm = clean_name(a.get_text(" ", strip=True)) if a else ""
-                if nm and nm in namecell:
-                    names.append(nm)
+                flag = img.find_parent("span", class_="flagicon") or img.find_parent("a") or img
+                inside = set(id(x) for x in flag.find_all("a"))
+                for a in flag.find_all_next("a", limit=5):
+                    if id(a) in inside or a.find("img"):
+                        continue
+                    nm = clean_name(a.get_text(" ", strip=True))
+                    if nm and nm in namecell:
+                        names.append(nm)
+                    break
             if not names:
+                if not DEBUG_DONE:
+                    DEBUG_DONE.append(1)
+                    log("  debug: AUS flag row without a name match: " + str(tr)[:600])
                 continue
             pts = row[pts_c][0] if pts_c < len(row) else ""
             last = ""
@@ -250,7 +258,17 @@ def main():
             if "jolpica" in types:
                 res = f1(s)
             elif "motogp" in types:
-                res = motogp(s)
+                try:
+                    res = motogp(s)
+                except Exception as e:
+                    log(f"  motogp api: {e}; using Wikipedia")
+                    res = []
+                    for cls in ("MotoGP", "Moto2", "Moto3"):
+                        r = wiki_standings(s, {"q": ["{y} " + cls + " World Championship"]}) or []
+                        for t in r[:1]:
+                            t["cls"] = cls
+                            res.append(t)
+                    res = res or None
             else:
                 wcfg = next((x for x in s.get("sources", []) if x["type"] == "wiki"), None)
                 if wcfg:
