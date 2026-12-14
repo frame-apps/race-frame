@@ -1,6 +1,6 @@
 {
-"generated":"2026-12-13T16:19:04Z",
-"count":468,
+"generated":"2026-12-14T16:52:36Z",
+"count":473,
 "needs_dates":[
 "All Japan Road Race",
 "Super Hooligans",
@@ -26,9 +26,9 @@
 "series":"MotoGP",
 "status":"ok",
 "source":"motogp",
-"events":501,
+"events":506,
 "error":null,
-"upcoming":23
+"upcoming":28
 },
 {
 "series":"WorldSBK",
@@ -911,18 +911,6 @@
 "disc":"Tin-tops"
 },
 {
-"series":"MotoGP",
-"title":"Thailand GP",
-"date":"2027-03-05",
-"endDate":"2027-03-07",
-"location":"Chang International Circuit, Thailand",
-"source_series":"MotoGP",
-"groups":[
-"Bikes"
-],
-"disc":"Circuit"
-},
-{
 "series":"X-Trial",
 "title":"Round 7 – Clermont-Ferrand",
 "date":"2027-03-05",
@@ -933,6 +921,84 @@
 "Bikes"
 ],
 "disc":"Trials"
+},
+{
+"series":"Moto3",
+"title":"Thailand GP – Free Practice 1",
+"start":"2027-03-05T03:15:00Z",
+"end":"2027-03-05T03:50:00Z",
+"location":"Chang International Circuit, Thailand",
+"session":"practice",
+"source_series":"MotoGP",
+"groups":[
+"Bikes"
+],
+"disc":"Circuit"
+},
+{
+"series":"Moto2",
+"title":"Thailand GP – Free Practice 1",
+"start":"2027-03-05T04:05:00Z",
+"end":"2027-03-05T04:45:00Z",
+"location":"Chang International Circuit, Thailand",
+"session":"practice",
+"source_series":"MotoGP",
+"groups":[
+"Bikes"
+],
+"disc":"Circuit"
+},
+{
+"series":"MotoGP",
+"title":"Thailand GP – Free Practice 1",
+"start":"2027-03-05T05:00:00Z",
+"end":"2027-03-05T05:45:00Z",
+"location":"Chang International Circuit, Thailand",
+"session":"practice",
+"source_series":"MotoGP",
+"groups":[
+"Bikes"
+],
+"disc":"Circuit"
+},
+{
+"series":"Moto3",
+"title":"Thailand GP – Free Practice 2",
+"start":"2027-03-05T06:30:00Z",
+"end":"2027-03-05T07:05:00Z",
+"location":"Chang International Circuit, Thailand",
+"session":"practice",
+"source_series":"MotoGP",
+"groups":[
+"Bikes"
+],
+"disc":"Circuit"
+},
+{
+"series":"Moto2",
+"title":"Thailand GP – Free Practice 2",
+"start":"2027-03-05T07:20:00Z",
+"end":"2027-03-05T08:00:00Z",
+"location":"Chang International Circuit, Thailand",
+"session":"practice",
+"source_series":"MotoGP",
+"groups":[
+"Bikes"
+],
+"disc":"Circuit"
+},
+{
+"series":"MotoGP",
+"title":"Thailand GP – Free Practice 2",
+"start":"2027-03-05T08:15:00Z",
+"end":"2027-03-05T08:45:00Z",
+"location":"Chang International Circuit, Thailand",
+"session":"practice",
+"source_series":"MotoGP",
+"groups":[
+"Bikes"
+],
+"disc":"Circuit"
 },
 {
 "series":"SuperEnduro",

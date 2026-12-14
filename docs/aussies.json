@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-13T16:22:24Z",
+ "generated": "2026-12-14T16:55:44Z",
  "series": [
   {
    "series": "Formula 1",
@@ -632,25 +632,25 @@
      "riders": [
       {
        "name": "Calan Williams",
-       "pos": 16,
+       "pos": 15,
        "pts": "49",
        "last": "P3 (POR)"
       },
       {
        "name": "Garnet Patterson",
-       "pos": 37,
+       "pos": 36,
        "pts": "16",
        "last": "P5 (SPA 24hrs)"
       },
       {
        "name": "Bayley Hall",
-       "pos": 53,
+       "pos": 52,
        "pts": "2",
        "last": "P9 (SPA 24hrs)"
       },
       {
        "name": "Tobias Müller",
-       "pos": 53,
+       "pos": 52,
        "pts": "2",
        "last": "P9 (SPA 24hrs)"
       }
