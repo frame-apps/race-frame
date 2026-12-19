@@ -1,7 +1,7 @@
 Formula 1
   -> 1 Aussies
 MotoGP
-  motogp api: HTTP Error 410: Gone; using Wikipedia
+  motogp api: HTTP Error 401: Unauthorized; using Wikipedia
   '2026 MotoGP World Championship': 1 standings tables, 1 Aussie rows
   '2026 Moto2 World Championship': 1 standings tables, 2 Aussie rows
   '2026 Moto3 World Championship': 1 standings tables, 1 Aussie rows

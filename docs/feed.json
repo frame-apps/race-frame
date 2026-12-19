@@ -1,5 +1,5 @@
 {
-"generated":"2026-12-18T15:48:22Z",
+"generated":"2026-12-19T15:43:40Z",
 "count":487,
 "needs_dates":[
 "All Japan Road Race",
@@ -24,9 +24,9 @@
 },
 {
 "series":"MotoGP",
-"status":"ok",
-"source":"motogp",
-"events":520,
+"status":"kept",
+"source":null,
+"events":42,
 "error":null,
 "upcoming":42
 },
