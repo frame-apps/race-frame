@@ -81,7 +81,7 @@ Formula E
   '2025–26 Formula E World Championship': 1 standings tables, 0 Aussie rows
   -> 0 Aussies
 IndyCar
-  '2026 IndyCar Series': 2 standings tables, 1 Aussie rows
+  '2026 IndyCar Series': 1 standings tables, 1 Aussie rows
   -> 1 Aussies
 Super Formula
   '2026 Super Formula Championship': 2 standings tables, 0 Aussie rows
