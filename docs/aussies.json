@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-24T16:00:05Z",
+ "generated": "2026-12-25T15:56:36Z",
  "series": [
   {
    "series": "Formula 1",
@@ -298,39 +298,45 @@
    "tables": [
     {
      "cls": "",
-     "season": "2025",
+     "season": "2026",
      "source": "Wikipedia",
-     "url": "https://en.wikipedia.org/wiki/2025_AMA_National_Motocross_Championship",
+     "url": "https://en.wikipedia.org/wiki/2026_AMA_National_Motocross_Championship",
      "riders": [
       {
-       "name": "Jett Lawrence",
+       "name": "Hunter Lawrence",
        "pos": 1,
-       "pts": "509",
-       "last": "P2 (BUD)"
+       "pts": "474",
+       "last": "P4 (IRN)"
       },
       {
-       "name": "Hunter Lawrence",
+       "name": "Jett Lawrence",
        "pos": 2,
-       "pts": "454",
-       "last": "P1 (BUD)"
+       "pts": "472",
+       "last": "P3 (IRN)"
+      },
+      {
+       "name": "Jed Beaton",
+       "pos": 22,
+       "pts": "58",
+       "last": "P11 (IRN)"
       },
       {
        "name": "Kyle Webster",
-       "pos": 26,
-       "pts": "45",
-       "last": "P9 (BUD)"
+       "pos": 37,
+       "pts": "16",
+       "last": "DNS (HAN)"
       },
       {
        "name": "Mason Semmens",
-       "pos": 40,
-       "pts": "9",
-       "last": "P26 (HAN)"
+       "pos": 41,
+       "pts": "6",
+       "last": "P19 (HAN)"
       },
       {
-       "name": "Brad West",
-       "pos": 43,
-       "pts": "7",
-       "last": "Ret (WAS)"
+       "name": "Angus Riordan",
+       "pos": 46,
+       "pts": "4",
+       "last": "P26 (SPR)"
       }
      ]
     }
@@ -808,7 +814,7 @@
   {
    "series": "AMA Pro Motocross",
    "status": "ok",
-   "aussies": 5
+   "aussies": 6
   },
   {
    "series": "MXGP",

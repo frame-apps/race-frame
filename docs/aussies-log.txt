@@ -42,8 +42,8 @@ World Supercross
   -> 0 Aussies
 Australian Supercross
 AMA Pro Motocross
-  '2025 AMA National Motocross Championship': 2 standings tables, 6 Aussie rows
-  -> 5 Aussies
+  '2026 AMA National Motocross Championship': 2 standings tables, 9 Aussie rows
+  -> 6 Aussies
 MXGP
   '2026 FIM Motocross World Championship': 2 standings tables, 9 Aussie rows
   -> 4 Aussies
