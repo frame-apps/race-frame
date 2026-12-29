@@ -1,6 +1,6 @@
 {
-"generated":"2026-12-28T15:58:14Z",
-"count":499,
+"generated":"2026-12-29T15:58:14Z",
+"count":500,
 "needs_dates":[
 "All Japan Road Race",
 "Super Hooligans",
@@ -242,9 +242,9 @@
 "series":"World Rally-Raid",
 "status":"ok",
 "source":"wiki",
-"events":5,
+"events":10,
 "error":null,
-"upcoming":4
+"upcoming":5
 },
 {
 "series":"EnduroGP",
@@ -483,6 +483,19 @@
 "endDate":"2027-01-23",
 "location":"Portugal Morocco / Western Sahara",
 "source_series":"Dakar Rally",
+"groups":[
+"Bikes",
+"Cars"
+],
+"disc":"Rally-raid"
+},
+{
+"series":"World Rally-Raid",
+"title":"Dakar Rally",
+"date":"2027-01-09",
+"endDate":"2027-01-23",
+"location":"",
+"source_series":"World Rally-Raid",
 "groups":[
 "Bikes",
 "Cars"
@@ -1603,6 +1616,19 @@
 "disc":"Circuit"
 },
 {
+"series":"World Rally-Raid",
+"title":"Abu Dhabi Desert Challenge",
+"date":"2027-03-21",
+"endDate":"2027-03-26",
+"location":"",
+"source_series":"World Rally-Raid",
+"groups":[
+"Bikes",
+"Cars"
+],
+"disc":"Rally-raid"
+},
+{
 "series":"IndyCar",
 "title":"Java House Grand Prix of Arlington",
 "date":"2027-03-21",
@@ -1637,19 +1663,6 @@
 "Cars"
 ],
 "disc":"Tin-tops"
-},
-{
-"series":"World Rally-Raid",
-"title":"Round 2 – Abu Dhabi Desert Challenge",
-"date":"2027-03-21",
-"endDate":"2027-03-26",
-"location":"Abu Dhabi, UAE",
-"source_series":"World Rally-Raid",
-"groups":[
-"Bikes",
-"Cars"
-],
-"disc":"Rally-raid"
 },
 {
 "series":"WEC",
@@ -3407,10 +3420,10 @@
 },
 {
 "series":"World Rally-Raid",
-"title":"Round 3 – South African Safari Rally",
+"title":"South Africa Safari Rally",
 "date":"2027-06-14",
 "endDate":"2027-06-19",
-"location":"South Africa",
+"location":"",
 "source_series":"World Rally-Raid",
 "groups":[
 "Bikes",
@@ -5474,10 +5487,10 @@
 },
 {
 "series":"World Rally-Raid",
-"title":"Round 4 – Rally-Raid Portugal",
+"title":"BP Ultimate Rally - Raid Portugal",
 "date":"2027-09-21",
 "endDate":"2027-09-26",
-"location":"Portugal",
+"location":"",
 "source_series":"World Rally-Raid",
 "groups":[
 "Bikes",
@@ -6123,6 +6136,19 @@
 "disc":"Enduro"
 },
 {
+"series":"World Rally-Raid",
+"title":"Rallye du Maroc",
+"date":"2027-10-24",
+"endDate":"2027-10-29",
+"location":"",
+"source_series":"World Rally-Raid",
+"groups":[
+"Bikes",
+"Cars"
+],
+"disc":"Rally-raid"
+},
+{
 "series":"NASCAR Cup",
 "title":"Freeway Insurance 500",
 "date":"2027-10-24",
@@ -6133,19 +6159,6 @@
 "Cars"
 ],
 "disc":"Tin-tops"
-},
-{
-"series":"World Rally-Raid",
-"title":"Round 5 – Rallye du Maroc",
-"date":"2027-10-24",
-"endDate":"2027-10-29",
-"location":"Morocco",
-"source_series":"World Rally-Raid",
-"groups":[
-"Bikes",
-"Cars"
-],
-"disc":"Rally-raid"
 },
 {
 "series":"MotoGP",
