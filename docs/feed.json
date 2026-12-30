@@ -1,6 +1,6 @@
 {
-"generated":"2026-12-29T15:58:14Z",
-"count":500,
+"generated":"2026-12-30T15:58:06Z",
+"count":517,
 "needs_dates":[
 "All Japan Road Race",
 "Super Hooligans",
@@ -8,7 +8,6 @@
 "Macau Grand Prix",
 "World Supercross",
 "Australian Supercross",
-"SMX World Championship",
 "ISDE",
 "AMA EnduroCross",
 "European Rallycross"
@@ -226,9 +225,9 @@
 "series":"SMX World Championship",
 "status":"ok",
 "source":"wiki",
-"events":17,
+"events":34,
 "error":null,
-"upcoming":0
+"upcoming":17
 },
 {
 "series":"Dakar Rally",
@@ -477,6 +476,18 @@
 "disc":"Trials"
 },
 {
+"series":"SMX World Championship",
+"title":"Anaheim",
+"date":"2027-01-09",
+"endDate":"2027-01-09",
+"location":"",
+"source_series":"SMX World Championship",
+"groups":[
+"Bikes"
+],
+"disc":"MX"
+},
+{
 "series":"Dakar Rally",
 "title":"Dakar Rally",
 "date":"2027-01-09",
@@ -539,6 +550,18 @@
 "disc":"Circuit"
 },
 {
+"series":"SMX World Championship",
+"title":"San Diego",
+"date":"2027-01-16",
+"endDate":"2027-01-16",
+"location":"",
+"source_series":"SMX World Championship",
+"groups":[
+"Bikes"
+],
+"disc":"MX"
+},
+{
 "series":"Formula E",
 "title":"Autódromo Hermanos Rodríguez",
 "date":"2027-01-16",
@@ -573,6 +596,18 @@
 "Cars"
 ],
 "disc":"Rally"
+},
+{
+"series":"SMX World Championship",
+"title":"Anaheim",
+"date":"2027-01-23",
+"endDate":"2027-01-23",
+"location":"",
+"source_series":"SMX World Championship",
+"groups":[
+"Bikes"
+],
+"disc":"MX"
 },
 {
 "series":"SuperEnduro",
@@ -624,6 +659,18 @@
 "disc":"Circuit"
 },
 {
+"series":"SMX World Championship",
+"title":"San Antonio",
+"date":"2027-01-30",
+"endDate":"2027-01-30",
+"location":"",
+"source_series":"SMX World Championship",
+"groups":[
+"Bikes"
+],
+"disc":"MX"
+},
+{
 "series":"SuperEnduro",
 "title":"Round 4 – GP of Serbia",
 "date":"2027-01-30",
@@ -672,6 +719,18 @@
 "disc":"SX"
 },
 {
+"series":"SMX World Championship",
+"title":"Tampa",
+"date":"2027-02-06",
+"endDate":"2027-02-06",
+"location":"",
+"source_series":"SMX World Championship",
+"groups":[
+"Bikes"
+],
+"disc":"MX"
+},
+{
 "series":"SuperEnduro",
 "title":"Round 5 – GP of Hungary",
 "date":"2027-02-06",
@@ -718,6 +777,18 @@
 "Bikes"
 ],
 "disc":"SX"
+},
+{
+"series":"SMX World Championship",
+"title":"Glendale",
+"date":"2027-02-13",
+"endDate":"2027-02-13",
+"location":"",
+"source_series":"SMX World Championship",
+"groups":[
+"Bikes"
+],
+"disc":"MX"
 },
 {
 "series":"NASCAR Cup",
@@ -816,6 +887,18 @@
 "disc":"Circuit"
 },
 {
+"series":"SMX World Championship",
+"title":"Detroit",
+"date":"2027-02-20",
+"endDate":"2027-02-20",
+"location":"",
+"source_series":"SMX World Championship",
+"groups":[
+"Bikes"
+],
+"disc":"MX"
+},
+{
 "series":"Formula E",
 "title":"Miami International Autodrome",
 "date":"2027-02-20",
@@ -886,6 +969,18 @@
 "Cars"
 ],
 "disc":"Tin-tops"
+},
+{
+"series":"SMX World Championship",
+"title":"Arlington",
+"date":"2027-02-27",
+"endDate":"2027-02-27",
+"location":"",
+"source_series":"SMX World Championship",
+"groups":[
+"Bikes"
+],
+"disc":"MX"
 },
 {
 "series":"SuperEnduro",
@@ -1037,6 +1132,18 @@
 "Bikes"
 ],
 "disc":"Circuit"
+},
+{
+"series":"SMX World Championship",
+"title":"Daytona",
+"date":"2027-03-06",
+"endDate":"2027-03-06",
+"location":"",
+"source_series":"SMX World Championship",
+"groups":[
+"Bikes"
+],
+"disc":"MX"
 },
 {
 "series":"SuperEnduro",
@@ -1364,6 +1471,18 @@
 "disc":"Open-wheel"
 },
 {
+"series":"SMX World Championship",
+"title":"Indianapolis",
+"date":"2027-03-13",
+"endDate":"2027-03-13",
+"location":"",
+"source_series":"SMX World Championship",
+"groups":[
+"Bikes"
+],
+"disc":"MX"
+},
+{
 "series":"Formula 3",
 "title":"Bahrain International Circuit , Sakhir",
 "date":"2027-03-13",
@@ -1542,6 +1661,18 @@
 "Bikes"
 ],
 "disc":"Circuit"
+},
+{
+"series":"SMX World Championship",
+"title":"Seattle",
+"date":"2027-03-20",
+"endDate":"2027-03-20",
+"location":"",
+"source_series":"SMX World Championship",
+"groups":[
+"Bikes"
+],
+"disc":"MX"
 },
 {
 "series":"American Flat Track",
@@ -1797,6 +1928,18 @@
 "disc":"Circuit"
 },
 {
+"series":"SMX World Championship",
+"title":"Foxborough",
+"date":"2027-04-03",
+"endDate":"2027-04-03",
+"location":"",
+"source_series":"SMX World Championship",
+"groups":[
+"Bikes"
+],
+"disc":"MX"
+},
+{
 "series":"X-Trial",
 "title":"Round 8 – Spain (venue TBA)",
 "date":"2027-04-03",
@@ -1978,6 +2121,18 @@
 "disc":"Open-wheel"
 },
 {
+"series":"SMX World Championship",
+"title":"Baltimore",
+"date":"2027-04-10",
+"endDate":"2027-04-10",
+"location":"",
+"source_series":"SMX World Championship",
+"groups":[
+"Bikes"
+],
+"disc":"MX"
+},
+{
 "series":"American Flat Track",
 "title":"Round 5 – Ventura Short Track",
 "date":"2027-04-10",
@@ -2132,6 +2287,18 @@
 "Bikes"
 ],
 "disc":"Circuit"
+},
+{
+"series":"SMX World Championship",
+"title":"East Rutherford",
+"date":"2027-04-17",
+"endDate":"2027-04-17",
+"location":"",
+"source_series":"SMX World Championship",
+"groups":[
+"Bikes"
+],
+"disc":"MX"
 },
 {
 "series":"Hard Enduro",
@@ -2300,6 +2467,18 @@
 "Bikes"
 ],
 "disc":"Enduro"
+},
+{
+"series":"SMX World Championship",
+"title":"Pittsburgh",
+"date":"2027-04-24",
+"endDate":"2027-04-24",
+"location":"",
+"source_series":"SMX World Championship",
+"groups":[
+"Bikes"
+],
+"disc":"MX"
 },
 {
 "series":"DTM",
@@ -2566,6 +2745,18 @@
 "disc":"Circuit"
 },
 {
+"series":"SMX World Championship",
+"title":"Denver",
+"date":"2027-05-08",
+"endDate":"2027-05-08",
+"location":"",
+"source_series":"SMX World Championship",
+"groups":[
+"Bikes"
+],
+"disc":"MX"
+},
+{
 "series":"FIM Flat Track",
 "title":"Round 1 – Terenzano",
 "date":"2027-05-08",
@@ -2720,6 +2911,18 @@
 "Bikes"
 ],
 "disc":"Circuit"
+},
+{
+"series":"SMX World Championship",
+"title":"Salt Lake City",
+"date":"2027-05-15",
+"endDate":"2027-05-15",
+"location":"",
+"source_series":"SMX World Championship",
+"groups":[
+"Bikes"
+],
+"disc":"MX"
 },
 {
 "series":"Speedway GP",
