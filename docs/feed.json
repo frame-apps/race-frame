@@ -1,6 +1,6 @@
 {
-"generated":"2026-12-30T15:58:06Z",
-"count":517,
+"generated":"2026-12-31T15:56:59Z",
+"count":516,
 "needs_dates":[
 "All Japan Road Race",
 "Super Hooligans",
@@ -169,7 +169,7 @@
 "series":"AMA Supercross",
 "status":"ok",
 "source":"wiki",
-"events":17,
+"events":34,
 "error":null,
 "upcoming":17
 },
@@ -464,16 +464,16 @@
 ],
 "events":[
 {
-"series":"X-Trial",
-"title":"Round 2 – Pamplona",
-"date":"2026-12-27",
-"endDate":"2026-12-27",
-"location":"Pamplona, Spain",
-"source_series":"X-Trial",
+"series":"AMA Supercross",
+"title":"Anaheim",
+"date":"2027-01-09",
+"endDate":"2027-01-09",
+"location":"",
+"source_series":"AMA Supercross",
 "groups":[
 "Bikes"
 ],
-"disc":"Trials"
+"disc":"SX"
 },
 {
 "series":"SMX World Championship",
@@ -526,18 +526,6 @@
 "disc":"EnduroCross"
 },
 {
-"series":"AMA Supercross",
-"title":"Round 1 – Anaheim 1",
-"date":"2027-01-09",
-"endDate":"2027-01-09",
-"location":"Angel Stadium, Anaheim",
-"source_series":"AMA Supercross",
-"groups":[
-"Bikes"
-],
-"disc":"SX"
-},
-{
 "series":"ASBK",
 "title":"Round 4 – Queensland Raceway",
 "date":"2027-01-15",
@@ -548,6 +536,18 @@
 "Bikes"
 ],
 "disc":"Circuit"
+},
+{
+"series":"AMA Supercross",
+"title":"San Diego",
+"date":"2027-01-16",
+"endDate":"2027-01-16",
+"location":"",
+"source_series":"AMA Supercross",
+"groups":[
+"Bikes"
+],
+"disc":"SX"
 },
 {
 "series":"SMX World Championship",
@@ -574,18 +574,6 @@
 "disc":"Open-wheel"
 },
 {
-"series":"AMA Supercross",
-"title":"Round 2 – San Diego",
-"date":"2027-01-16",
-"endDate":"2027-01-16",
-"location":"Snapdragon Stadium, San Diego",
-"source_series":"AMA Supercross",
-"groups":[
-"Bikes"
-],
-"disc":"SX"
-},
-{
 "series":"WRC",
 "title":"Rallye Automobile Monte Carlo",
 "date":"2027-01-21",
@@ -596,6 +584,18 @@
 "Cars"
 ],
 "disc":"Rally"
+},
+{
+"series":"AMA Supercross",
+"title":"Anaheim",
+"date":"2027-01-23",
+"endDate":"2027-01-23",
+"location":"",
+"source_series":"AMA Supercross",
+"groups":[
+"Bikes"
+],
+"disc":"SX"
 },
 {
 "series":"SMX World Championship",
@@ -634,18 +634,6 @@
 "disc":"Trials"
 },
 {
-"series":"AMA Supercross",
-"title":"Round 3 – Anaheim 2",
-"date":"2027-01-23",
-"endDate":"2027-01-23",
-"location":"Angel Stadium, Anaheim",
-"source_series":"AMA Supercross",
-"groups":[
-"Bikes"
-],
-"disc":"SX"
-},
-{
 "series":"MotoGP",
 "title":"Shakedown Test – Day 1",
 "start":"2027-01-29T02:00:00Z",
@@ -657,6 +645,18 @@
 "Bikes"
 ],
 "disc":"Circuit"
+},
+{
+"series":"AMA Supercross",
+"title":"San Antonio",
+"date":"2027-01-30",
+"endDate":"2027-01-30",
+"location":"",
+"source_series":"AMA Supercross",
+"groups":[
+"Bikes"
+],
+"disc":"SX"
 },
 {
 "series":"SMX World Championship",
@@ -708,10 +708,10 @@
 },
 {
 "series":"AMA Supercross",
-"title":"Round 4 – San Antonio",
-"date":"2027-01-30",
-"endDate":"2027-01-30",
-"location":"Alamodome, San Antonio",
+"title":"Tampa",
+"date":"2027-02-06",
+"endDate":"2027-02-06",
+"location":"",
 "source_series":"AMA Supercross",
 "groups":[
 "Bikes"
@@ -768,10 +768,10 @@
 },
 {
 "series":"AMA Supercross",
-"title":"Round 5 – Tampa",
-"date":"2027-02-06",
-"endDate":"2027-02-06",
-"location":"Raymond James Stadium, Tampa",
+"title":"Glendale",
+"date":"2027-02-13",
+"endDate":"2027-02-13",
+"location":"",
 "source_series":"AMA Supercross",
 "groups":[
 "Bikes"
@@ -801,18 +801,6 @@
 "Cars"
 ],
 "disc":"Tin-tops"
-},
-{
-"series":"AMA Supercross",
-"title":"Round 6 – Glendale",
-"date":"2027-02-13",
-"endDate":"2027-02-13",
-"location":"State Farm Stadium, Glendale",
-"source_series":"AMA Supercross",
-"groups":[
-"Bikes"
-],
-"disc":"SX"
 },
 {
 "series":"NASCAR Cup",
@@ -887,6 +875,18 @@
 "disc":"Circuit"
 },
 {
+"series":"AMA Supercross",
+"title":"Detroit",
+"date":"2027-02-20",
+"endDate":"2027-02-20",
+"location":"",
+"source_series":"AMA Supercross",
+"groups":[
+"Bikes"
+],
+"disc":"SX"
+},
+{
 "series":"SMX World Championship",
 "title":"Detroit",
 "date":"2027-02-20",
@@ -909,18 +909,6 @@
 "Cars"
 ],
 "disc":"Open-wheel"
-},
-{
-"series":"AMA Supercross",
-"title":"Round 7 – Detroit",
-"date":"2027-02-20",
-"endDate":"2027-02-20",
-"location":"Ford Field, Detroit",
-"source_series":"AMA Supercross",
-"groups":[
-"Bikes"
-],
-"disc":"SX"
 },
 {
 "series":"WorldSBK",
@@ -971,6 +959,18 @@
 "disc":"Tin-tops"
 },
 {
+"series":"AMA Supercross",
+"title":"Arlington",
+"date":"2027-02-27",
+"endDate":"2027-02-27",
+"location":"",
+"source_series":"AMA Supercross",
+"groups":[
+"Bikes"
+],
+"disc":"SX"
+},
+{
 "series":"SMX World Championship",
 "title":"Arlington",
 "date":"2027-02-27",
@@ -993,18 +993,6 @@
 "Bikes"
 ],
 "disc":"EnduroCross"
-},
-{
-"series":"AMA Supercross",
-"title":"Round 8 – Arlington",
-"date":"2027-02-27",
-"endDate":"2027-02-27",
-"location":"AT&T Stadium, Arlington",
-"source_series":"AMA Supercross",
-"groups":[
-"Bikes"
-],
-"disc":"SX"
 },
 {
 "series":"MXGP",
@@ -1134,6 +1122,18 @@
 "disc":"Circuit"
 },
 {
+"series":"AMA Supercross",
+"title":"Daytona",
+"date":"2027-03-06",
+"endDate":"2027-03-06",
+"location":"",
+"source_series":"AMA Supercross",
+"groups":[
+"Bikes"
+],
+"disc":"SX"
+},
+{
 "series":"SMX World Championship",
 "title":"Daytona",
 "date":"2027-03-06",
@@ -1156,18 +1156,6 @@
 "Bikes"
 ],
 "disc":"EnduroCross"
-},
-{
-"series":"AMA Supercross",
-"title":"Round 9 – Daytona",
-"date":"2027-03-06",
-"endDate":"2027-03-06",
-"location":"Daytona International Speedway",
-"source_series":"AMA Supercross",
-"groups":[
-"Bikes"
-],
-"disc":"SX"
 },
 {
 "series":"AUSMX",
@@ -1471,6 +1459,18 @@
 "disc":"Open-wheel"
 },
 {
+"series":"AMA Supercross",
+"title":"Indianapolis",
+"date":"2027-03-13",
+"endDate":"2027-03-13",
+"location":"",
+"source_series":"AMA Supercross",
+"groups":[
+"Bikes"
+],
+"disc":"SX"
+},
+{
 "series":"SMX World Championship",
 "title":"Indianapolis",
 "date":"2027-03-13",
@@ -1529,18 +1529,6 @@
 "Cars"
 ],
 "disc":"Open-wheel"
-},
-{
-"series":"AMA Supercross",
-"title":"Round 10 – Indianapolis",
-"date":"2027-03-13",
-"endDate":"2027-03-13",
-"location":"Lucas Oil Stadium, Indianapolis",
-"source_series":"AMA Supercross",
-"groups":[
-"Bikes"
-],
-"disc":"SX"
 },
 {
 "series":"MXGP",
@@ -1663,6 +1651,18 @@
 "disc":"Circuit"
 },
 {
+"series":"AMA Supercross",
+"title":"Seattle",
+"date":"2027-03-20",
+"endDate":"2027-03-20",
+"location":"",
+"source_series":"AMA Supercross",
+"groups":[
+"Bikes"
+],
+"disc":"SX"
+},
+{
 "series":"SMX World Championship",
 "title":"Seattle",
 "date":"2027-03-20",
@@ -1709,18 +1709,6 @@
 "Cars"
 ],
 "disc":"Endurance & GT"
-},
-{
-"series":"AMA Supercross",
-"title":"Round 11 – Seattle",
-"date":"2027-03-20",
-"endDate":"2027-03-20",
-"location":"Lumen Field, Seattle",
-"source_series":"AMA Supercross",
-"groups":[
-"Bikes"
-],
-"disc":"SX"
 },
 {
 "series":"AUSMX",
@@ -1928,6 +1916,18 @@
 "disc":"Circuit"
 },
 {
+"series":"AMA Supercross",
+"title":"Foxborough",
+"date":"2027-04-03",
+"endDate":"2027-04-03",
+"location":"",
+"source_series":"AMA Supercross",
+"groups":[
+"Bikes"
+],
+"disc":"SX"
+},
+{
 "series":"SMX World Championship",
 "title":"Foxborough",
 "date":"2027-04-03",
@@ -1998,18 +1998,6 @@
 "Cars"
 ],
 "disc":"Endurance & GT"
-},
-{
-"series":"AMA Supercross",
-"title":"Round 12 – Foxborough",
-"date":"2027-04-03",
-"endDate":"2027-04-03",
-"location":"Gillette Stadium, Foxborough",
-"source_series":"AMA Supercross",
-"groups":[
-"Bikes"
-],
-"disc":"SX"
 },
 {
 "series":"AUSMX",
@@ -2121,6 +2109,18 @@
 "disc":"Open-wheel"
 },
 {
+"series":"AMA Supercross",
+"title":"Baltimore",
+"date":"2027-04-10",
+"endDate":"2027-04-10",
+"location":"",
+"source_series":"AMA Supercross",
+"groups":[
+"Bikes"
+],
+"disc":"SX"
+},
+{
 "series":"SMX World Championship",
 "title":"Baltimore",
 "date":"2027-04-10",
@@ -2155,18 +2155,6 @@
 "Cars"
 ],
 "disc":"Tin-tops"
-},
-{
-"series":"AMA Supercross",
-"title":"Round 13 – Baltimore",
-"date":"2027-04-10",
-"endDate":"2027-04-10",
-"location":"M&T Bank Stadium, Baltimore",
-"source_series":"AMA Supercross",
-"groups":[
-"Bikes"
-],
-"disc":"SX"
 },
 {
 "series":"WEC",
@@ -2289,6 +2277,18 @@
 "disc":"Circuit"
 },
 {
+"series":"AMA Supercross",
+"title":"East Rutherford",
+"date":"2027-04-17",
+"endDate":"2027-04-17",
+"location":"",
+"source_series":"AMA Supercross",
+"groups":[
+"Bikes"
+],
+"disc":"SX"
+},
+{
 "series":"SMX World Championship",
 "title":"East Rutherford",
 "date":"2027-04-17",
@@ -2359,18 +2359,6 @@
 "Cars"
 ],
 "disc":"Endurance & GT"
-},
-{
-"series":"AMA Supercross",
-"title":"Round 14 – East Rutherford",
-"date":"2027-04-17",
-"endDate":"2027-04-17",
-"location":"MetLife Stadium, East Rutherford",
-"source_series":"AMA Supercross",
-"groups":[
-"Bikes"
-],
-"disc":"SX"
 },
 {
 "series":"AUSMX",
@@ -2469,6 +2457,18 @@
 "disc":"Enduro"
 },
 {
+"series":"AMA Supercross",
+"title":"Pittsburgh",
+"date":"2027-04-24",
+"endDate":"2027-04-24",
+"location":"",
+"source_series":"AMA Supercross",
+"groups":[
+"Bikes"
+],
+"disc":"SX"
+},
+{
 "series":"SMX World Championship",
 "title":"Pittsburgh",
 "date":"2027-04-24",
@@ -2491,18 +2491,6 @@
 "Cars"
 ],
 "disc":"Tin-tops"
-},
-{
-"series":"AMA Supercross",
-"title":"Round 15 – Pittsburgh",
-"date":"2027-04-24",
-"endDate":"2027-04-24",
-"location":"Acrisure Stadium, Pittsburgh",
-"source_series":"AMA Supercross",
-"groups":[
-"Bikes"
-],
-"disc":"SX"
 },
 {
 "series":"MXGP",
@@ -2745,6 +2733,18 @@
 "disc":"Circuit"
 },
 {
+"series":"AMA Supercross",
+"title":"Denver",
+"date":"2027-05-08",
+"endDate":"2027-05-08",
+"location":"",
+"source_series":"AMA Supercross",
+"groups":[
+"Bikes"
+],
+"disc":"SX"
+},
+{
 "series":"SMX World Championship",
 "title":"Denver",
 "date":"2027-05-08",
@@ -2815,18 +2815,6 @@
 "Cars"
 ],
 "disc":"Tin-tops"
-},
-{
-"series":"AMA Supercross",
-"title":"Round 16 – Denver",
-"date":"2027-05-08",
-"endDate":"2027-05-08",
-"location":"Empower Field at Mile High, Denver",
-"source_series":"AMA Supercross",
-"groups":[
-"Bikes"
-],
-"disc":"SX"
 },
 {
 "series":"Formula E",
@@ -2913,6 +2901,18 @@
 "disc":"Circuit"
 },
 {
+"series":"AMA Supercross",
+"title":"Salt Lake City",
+"date":"2027-05-15",
+"endDate":"2027-05-15",
+"location":"",
+"source_series":"AMA Supercross",
+"groups":[
+"Bikes"
+],
+"disc":"SX"
+},
+{
 "series":"SMX World Championship",
 "title":"Salt Lake City",
 "date":"2027-05-15",
@@ -2971,18 +2971,6 @@
 "Cars"
 ],
 "disc":"Endurance & GT"
-},
-{
-"series":"AMA Supercross",
-"title":"Round 17 – Salt Lake City",
-"date":"2027-05-15",
-"endDate":"2027-05-15",
-"location":"Rice-Eccles Stadium, Salt Lake City",
-"source_series":"AMA Supercross",
-"groups":[
-"Bikes"
-],
-"disc":"SX"
 },
 {
 "series":"NASCAR Cup",
