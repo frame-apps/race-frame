@@ -1,6 +1,6 @@
 {
-"generated":"2026-12-31T15:56:59Z",
-"count":516,
+"generated":"2027-01-01T15:56:38Z",
+"count":496,
 "needs_dates":[
 "All Japan Road Race",
 "Super Hooligans",
@@ -15,9 +15,9 @@
 "sources":[
 {
 "series":"Formula 1",
-"status":"ok",
-"source":"jolpica",
-"events":115,
+"status":"kept",
+"source":null,
+"events":25,
 "error":null,
 "upcoming":25
 },
@@ -25,7 +25,7 @@
 "series":"MotoGP",
 "status":"ok",
 "source":"motogp",
-"events":520,
+"events":44,
 "error":null,
 "upcoming":42
 },
@@ -33,23 +33,23 @@
 "series":"WorldSBK",
 "status":"ok",
 "source":"wiki",
-"events":48,
+"events":24,
 "error":null,
 "upcoming":24
 },
 {
 "series":"WorldSSP",
-"status":"ok",
-"source":"wiki",
-"events":24,
+"status":"kept",
+"source":null,
+"events":12,
 "error":null,
 "upcoming":12
 },
 {
 "series":"WorldSPB",
-"status":"ok",
-"source":"wiki",
-"events":16,
+"status":"kept",
+"source":null,
+"events":8,
 "error":null,
 "upcoming":8
 },
@@ -57,7 +57,7 @@
 "series":"WorldWCR",
 "status":"ok",
 "source":"wiki",
-"events":12,
+"events":6,
 "error":null,
 "upcoming":6
 },
@@ -71,8 +71,8 @@
 },
 {
 "series":"British Superbikes",
-"status":"ok",
-"source":"wiki",
+"status":"kept",
+"source":null,
 "events":11,
 "error":null,
 "upcoming":11
@@ -81,15 +81,15 @@
 "series":"MotoAmerica",
 "status":"ok",
 "source":"wiki",
-"events":18,
+"events":9,
 "error":null,
 "upcoming":9
 },
 {
 "series":"All Japan Road Race",
-"status":"ok",
-"source":"wiki",
-"events":7,
+"status":"none",
+"source":null,
+"events":0,
 "error":null,
 "upcoming":0
 },
@@ -119,9 +119,9 @@
 },
 {
 "series":"Red Bull Rookies Cup",
-"status":"ok",
-"source":"wiki",
-"events":14,
+"status":"kept",
+"source":null,
+"events":7,
 "error":null,
 "upcoming":7
 },
@@ -137,7 +137,7 @@
 "series":"Isle of Man TT",
 "status":"ok",
 "source":"wiki",
-"events":2,
+"events":1,
 "error":null,
 "upcoming":1
 },
@@ -159,9 +159,9 @@
 },
 {
 "series":"Macau Grand Prix",
-"status":"ok",
-"source":"wiki",
-"events":1,
+"status":"none",
+"source":null,
+"events":0,
 "error":null,
 "upcoming":0
 },
@@ -169,15 +169,15 @@
 "series":"AMA Supercross",
 "status":"ok",
 "source":"wiki",
-"events":34,
+"events":17,
 "error":null,
 "upcoming":17
 },
 {
 "series":"World Supercross",
-"status":"ok",
-"source":"wiki",
-"events":5,
+"status":"none",
+"source":null,
+"events":0,
 "error":null,
 "upcoming":0
 },
@@ -191,8 +191,8 @@
 },
 {
 "series":"AMA Pro Motocross",
-"status":"ok",
-"source":"wiki",
+"status":"kept",
+"source":null,
 "events":11,
 "error":null,
 "upcoming":11
@@ -201,14 +201,14 @@
 "series":"MXGP",
 "status":"ok",
 "source":"wiki",
-"events":39,
+"events":20,
 "error":null,
 "upcoming":20
 },
 {
 "series":"AUSMX",
-"status":"ok",
-"source":"wiki",
+"status":"kept",
+"source":null,
 "events":8,
 "error":null,
 "upcoming":8
@@ -225,7 +225,7 @@
 "series":"SMX World Championship",
 "status":"ok",
 "source":"wiki",
-"events":34,
+"events":17,
 "error":null,
 "upcoming":17
 },
@@ -233,7 +233,7 @@
 "series":"Dakar Rally",
 "status":"ok",
 "source":"wiki",
-"events":2,
+"events":1,
 "error":null,
 "upcoming":1
 },
@@ -241,15 +241,15 @@
 "series":"World Rally-Raid",
 "status":"ok",
 "source":"wiki",
-"events":10,
+"events":5,
 "error":null,
 "upcoming":5
 },
 {
 "series":"EnduroGP",
-"status":"ok",
-"source":"wiki",
-"events":7,
+"status":"kept",
+"source":null,
+"events":8,
 "error":null,
 "upcoming":8
 },
@@ -289,14 +289,14 @@
 "series":"Speedway GP",
 "status":"ok",
 "source":"wiki",
-"events":20,
+"events":10,
 "error":null,
 "upcoming":10
 },
 {
 "series":"Speedway of Nations",
-"status":"ok",
-"source":"wiki",
+"status":"kept",
+"source":null,
 "events":1,
 "error":null,
 "upcoming":1
@@ -313,7 +313,7 @@
 "series":"X-Trial",
 "status":"kept",
 "source":null,
-"events":7,
+"events":6,
 "error":null,
 "upcoming":6
 },
@@ -343,8 +343,8 @@
 },
 {
 "series":"Formula 2",
-"status":"ok",
-"source":"wiki",
+"status":"kept",
+"source":null,
 "events":14,
 "error":null,
 "upcoming":14
@@ -353,23 +353,23 @@
 "series":"Formula 3",
 "status":"ok",
 "source":"wiki",
-"events":19,
+"events":10,
 "error":null,
 "upcoming":10
 },
 {
 "series":"Formula E",
 "status":"ok",
-"source":"wiki",
-"events":21,
+"source":"tsdb",
+"events":1,
 "error":null,
-"upcoming":21
+"upcoming":1
 },
 {
 "series":"IndyCar",
 "status":"ok",
 "source":"wiki",
-"events":36,
+"events":18,
 "error":null,
 "upcoming":18
 },
@@ -377,7 +377,7 @@
 "series":"Super Formula",
 "status":"ok",
 "source":"wiki",
-"events":19,
+"events":7,
 "error":null,
 "upcoming":7
 },
@@ -385,7 +385,7 @@
 "series":"WEC",
 "status":"ok",
 "source":"wiki",
-"events":21,
+"events":10,
 "error":null,
 "upcoming":10
 },
@@ -393,7 +393,7 @@
 "series":"IMSA",
 "status":"ok",
 "source":"wiki",
-"events":22,
+"events":11,
 "error":null,
 "upcoming":11
 },
@@ -401,7 +401,7 @@
 "series":"GT World Challenge Europe",
 "status":"ok",
 "source":"wiki",
-"events":20,
+"events":10,
 "error":null,
 "upcoming":10
 },
@@ -409,7 +409,7 @@
 "series":"Super GT",
 "status":"ok",
 "source":"wiki",
-"events":18,
+"events":9,
 "error":null,
 "upcoming":9
 },
@@ -417,7 +417,7 @@
 "series":"Supercars",
 "status":"ok",
 "source":"wiki",
-"events":28,
+"events":14,
 "error":null,
 "upcoming":14
 },
@@ -425,7 +425,7 @@
 "series":"NASCAR Cup",
 "status":"ok",
 "source":"wiki",
-"events":78,
+"events":39,
 "error":null,
 "upcoming":39
 },
@@ -433,7 +433,7 @@
 "series":"BTCC",
 "status":"ok",
 "source":"wiki",
-"events":20,
+"events":10,
 "error":null,
 "upcoming":10
 },
@@ -441,7 +441,7 @@
 "series":"DTM",
 "status":"ok",
 "source":"wiki",
-"events":16,
+"events":8,
 "error":null,
 "upcoming":8
 },
@@ -449,15 +449,15 @@
 "series":"WRC",
 "status":"ok",
 "source":"wiki",
-"events":28,
+"events":15,
 "error":null,
 "upcoming":15
 },
 {
 "series":"European Rallycross",
-"status":"ok",
-"source":"wiki",
-"events":7,
+"status":"none",
+"source":null,
+"events":0,
 "error":null,
 "upcoming":0
 }
@@ -538,6 +538,19 @@
 "disc":"Circuit"
 },
 {
+"series":"Formula E",
+"title":"Mexico City ePrix Free Practice 1",
+"start":"2027-01-15T22:15:00Z",
+"end":null,
+"location":"Autódromo Hermanos Rodríguez, Mexico",
+"session":"",
+"source_series":"Formula E",
+"groups":[
+"Cars"
+],
+"disc":"Open-wheel"
+},
+{
 "series":"AMA Supercross",
 "title":"San Diego",
 "date":"2027-01-16",
@@ -560,18 +573,6 @@
 "Bikes"
 ],
 "disc":"MX"
-},
-{
-"series":"Formula E",
-"title":"Autódromo Hermanos Rodríguez",
-"date":"2027-01-16",
-"endDate":"2027-01-16",
-"location":"Mexico",
-"source_series":"Formula E",
-"groups":[
-"Cars"
-],
-"disc":"Open-wheel"
 },
 {
 "series":"WRC",
@@ -755,18 +756,6 @@
 "disc":"Trials"
 },
 {
-"series":"Formula E",
-"title":"Circuit of the Americas",
-"date":"2027-02-06",
-"endDate":"2027-02-06",
-"location":"United States",
-"source_series":"Formula E",
-"groups":[
-"Cars"
-],
-"disc":"Open-wheel"
-},
-{
 "series":"AMA Supercross",
 "title":"Glendale",
 "date":"2027-02-13",
@@ -827,6 +816,18 @@
 "disc":"Rally"
 },
 {
+"series":"WorldSSP",
+"title":"Round 1 – Australia",
+"date":"2027-02-19",
+"endDate":"2027-02-21",
+"location":"Phillip Island",
+"source_series":"WorldSSP",
+"groups":[
+"Bikes"
+],
+"disc":"Circuit"
+},
+{
 "series":"ASBK",
 "title":"Round 5 – Phillip Island (with WorldSBK)",
 "date":"2027-02-19",
@@ -849,18 +850,6 @@
 "Bikes"
 ],
 "disc":"Trials"
-},
-{
-"series":"WorldSSP",
-"title":"Round 1 – Australia",
-"date":"2027-02-19",
-"endDate":"2027-02-21",
-"location":"Phillip Island",
-"source_series":"WorldSSP",
-"groups":[
-"Bikes"
-],
-"disc":"Circuit"
 },
 {
 "series":"WorldSBK",
@@ -897,18 +886,6 @@
 "Bikes"
 ],
 "disc":"MX"
-},
-{
-"series":"Formula E",
-"title":"Miami International Autodrome",
-"date":"2027-02-20",
-"endDate":"2027-02-20",
-"location":"United States",
-"source_series":"Formula E",
-"groups":[
-"Cars"
-],
-"disc":"Open-wheel"
 },
 {
 "series":"WorldSBK",
@@ -1134,6 +1111,18 @@
 "disc":"SX"
 },
 {
+"series":"AUSMX",
+"title":"Round 1 – Ride Park",
+"date":"2027-03-06",
+"endDate":"2027-03-07",
+"location":"Ride Park, Parwan, Vic",
+"source_series":"AUSMX",
+"groups":[
+"Bikes"
+],
+"disc":"MX"
+},
+{
 "series":"SMX World Championship",
 "title":"Daytona",
 "date":"2027-03-06",
@@ -1156,18 +1145,6 @@
 "Bikes"
 ],
 "disc":"EnduroCross"
-},
-{
-"series":"AUSMX",
-"title":"Round 1 – Ride Park",
-"date":"2027-03-06",
-"endDate":"2027-03-07",
-"location":"Ride Park, Parwan, Vic",
-"source_series":"AUSMX",
-"groups":[
-"Bikes"
-],
-"disc":"MX"
 },
 {
 "series":"Moto3",
@@ -1411,30 +1388,6 @@
 "disc":"Flat track"
 },
 {
-"series":"MotoGP",
-"title":"Qatar GP",
-"date":"2027-03-12",
-"endDate":"2027-03-14",
-"location":"Lusail International Circuit, Qatar",
-"source_series":"MotoGP",
-"groups":[
-"Bikes"
-],
-"disc":"Circuit"
-},
-{
-"series":"Supercars",
-"title":"Symmons Plains Raceway",
-"date":"2027-03-12",
-"endDate":"2027-03-14",
-"location":"Launceston, Tasmania",
-"source_series":"Supercars",
-"groups":[
-"Cars"
-],
-"disc":"Tin-tops"
-},
-{
 "series":"Formula 1",
 "title":"Bahrain Grand Prix",
 "date":"2027-03-12",
@@ -1447,6 +1400,18 @@
 "disc":"Open-wheel"
 },
 {
+"series":"MotoGP",
+"title":"Qatar GP",
+"date":"2027-03-12",
+"endDate":"2027-03-14",
+"location":"Lusail International Circuit, Qatar",
+"source_series":"MotoGP",
+"groups":[
+"Bikes"
+],
+"disc":"Circuit"
+},
+{
 "series":"Formula 2",
 "title":"Round 1 – Bahrain",
 "date":"2027-03-12",
@@ -1457,6 +1422,18 @@
 "Cars"
 ],
 "disc":"Open-wheel"
+},
+{
+"series":"Supercars",
+"title":"Symmons Plains Raceway",
+"date":"2027-03-12",
+"endDate":"2027-03-14",
+"location":"Launceston, Tasmania",
+"source_series":"Supercars",
+"groups":[
+"Cars"
+],
+"disc":"Tin-tops"
 },
 {
 "series":"AMA Supercross",
@@ -1489,18 +1466,6 @@
 "endDate":"2027-03-13",
 "location":"",
 "source_series":"Formula 3",
-"groups":[
-"Cars"
-],
-"disc":"Open-wheel"
-},
-{
-"series":"Formula E",
-"title":"São Paulo Street Circuit",
-"date":"2027-03-13",
-"endDate":"2027-03-13",
-"location":"Brazil",
-"source_series":"Formula E",
 "groups":[
 "Cars"
 ],
@@ -1567,48 +1532,12 @@
 "disc":"Rally"
 },
 {
-"series":"WorldWCR",
-"title":"Algarve International Circuit",
-"date":"2027-03-19",
-"endDate":"2027-03-21",
-"location":"",
-"source_series":"WorldWCR",
-"groups":[
-"Bikes"
-],
-"disc":"Circuit"
-},
-{
-"series":"ASBK",
-"title":"Grand Finale – Sydney Motorsport Park",
-"date":"2027-03-19",
-"endDate":"2027-03-20",
-"location":"Sydney Motorsport Park, NSW",
-"source_series":"ASBK",
-"groups":[
-"Bikes"
-],
-"disc":"Circuit"
-},
-{
 "series":"Formula 1",
 "title":"Saudi Arabian Grand Prix",
 "date":"2027-03-19",
 "endDate":"2027-03-21",
 "location":"Jeddah, Saudi Arabia",
 "source_series":"Formula 1",
-"groups":[
-"Cars"
-],
-"disc":"Open-wheel"
-},
-{
-"series":"Formula 2",
-"title":"Round 2 – Saudi Arabia",
-"date":"2027-03-19",
-"endDate":"2027-03-21",
-"location":"Jeddah, Saudi Arabia",
-"source_series":"Formula 2",
 "groups":[
 "Cars"
 ],
@@ -1639,6 +1568,42 @@
 "disc":"Circuit"
 },
 {
+"series":"WorldWCR",
+"title":"Algarve International Circuit",
+"date":"2027-03-19",
+"endDate":"2027-03-21",
+"location":"",
+"source_series":"WorldWCR",
+"groups":[
+"Bikes"
+],
+"disc":"Circuit"
+},
+{
+"series":"ASBK",
+"title":"Grand Finale – Sydney Motorsport Park",
+"date":"2027-03-19",
+"endDate":"2027-03-20",
+"location":"Sydney Motorsport Park, NSW",
+"source_series":"ASBK",
+"groups":[
+"Bikes"
+],
+"disc":"Circuit"
+},
+{
+"series":"Formula 2",
+"title":"Round 2 – Saudi Arabia",
+"date":"2027-03-19",
+"endDate":"2027-03-21",
+"location":"Jeddah, Saudi Arabia",
+"source_series":"Formula 2",
+"groups":[
+"Cars"
+],
+"disc":"Open-wheel"
+},
+{
 "series":"WorldSBK",
 "title":"Round",
 "date":"2027-03-20",
@@ -1661,6 +1626,18 @@
 "Bikes"
 ],
 "disc":"SX"
+},
+{
+"series":"AUSMX",
+"title":"Round 2 – Bega",
+"date":"2027-03-20",
+"endDate":"2027-03-21",
+"location":"Bega, NSW",
+"source_series":"AUSMX",
+"groups":[
+"Bikes"
+],
+"disc":"MX"
 },
 {
 "series":"SMX World Championship",
@@ -1709,18 +1686,6 @@
 "Cars"
 ],
 "disc":"Endurance & GT"
-},
-{
-"series":"AUSMX",
-"title":"Round 2 – Bega",
-"date":"2027-03-20",
-"endDate":"2027-03-21",
-"location":"Bega, NSW",
-"source_series":"AUSMX",
-"groups":[
-"Bikes"
-],
-"disc":"MX"
 },
 {
 "series":"WorldSBK",
@@ -1820,30 +1785,6 @@
 "disc":"Tin-tops"
 },
 {
-"series":"MotoGP",
-"title":"Brazil GP",
-"date":"2027-04-02",
-"endDate":"2027-04-04",
-"location":"Autódromo Internacional de Goiânia – Ayrton Senna, Brazil",
-"source_series":"MotoGP",
-"groups":[
-"Bikes"
-],
-"disc":"Circuit"
-},
-{
-"series":"WorldWCR",
-"title":"Circuit Ricardo Tormo",
-"date":"2027-04-02",
-"endDate":"2027-04-04",
-"location":"",
-"source_series":"WorldWCR",
-"groups":[
-"Bikes"
-],
-"disc":"Circuit"
-},
-{
 "series":"Formula 1",
 "title":"Australian Grand Prix",
 "date":"2027-04-02",
@@ -1856,16 +1797,16 @@
 "disc":"Open-wheel"
 },
 {
-"series":"Formula 2",
-"title":"Round 3 – Australia",
+"series":"MotoGP",
+"title":"Brazil GP",
 "date":"2027-04-02",
 "endDate":"2027-04-04",
-"location":"Albert Park, Melbourne",
-"source_series":"Formula 2",
+"location":"Autódromo Internacional de Goiânia – Ayrton Senna, Brazil",
+"source_series":"MotoGP",
 "groups":[
-"Cars"
+"Bikes"
 ],
-"disc":"Open-wheel"
+"disc":"Circuit"
 },
 {
 "series":"WorldSSP",
@@ -1892,6 +1833,18 @@
 "disc":"Circuit"
 },
 {
+"series":"WorldWCR",
+"title":"Circuit Ricardo Tormo",
+"date":"2027-04-02",
+"endDate":"2027-04-04",
+"location":"",
+"source_series":"WorldWCR",
+"groups":[
+"Bikes"
+],
+"disc":"Circuit"
+},
+{
 "series":"EnduroGP",
 "title":"Round 1 – GP of Spain",
 "date":"2027-04-02",
@@ -1902,6 +1855,18 @@
 "Bikes"
 ],
 "disc":"Enduro"
+},
+{
+"series":"Formula 2",
+"title":"Round 3 – Australia",
+"date":"2027-04-02",
+"endDate":"2027-04-04",
+"location":"Albert Park, Melbourne",
+"source_series":"Formula 2",
+"groups":[
+"Cars"
+],
+"disc":"Open-wheel"
 },
 {
 "series":"WorldSBK",
@@ -1926,6 +1891,18 @@
 "Bikes"
 ],
 "disc":"SX"
+},
+{
+"series":"AUSMX",
+"title":"Round 3 – Wonthaggi",
+"date":"2027-04-03",
+"endDate":"2027-04-04",
+"location":"Wonthaggi, Vic",
+"source_series":"AUSMX",
+"groups":[
+"Bikes"
+],
+"disc":"MX"
 },
 {
 "series":"SMX World Championship",
@@ -1976,18 +1953,6 @@
 "disc":"Open-wheel"
 },
 {
-"series":"Formula E",
-"title":"Sanya Street Circuit",
-"date":"2027-04-03",
-"endDate":"2027-04-03",
-"location":"China",
-"source_series":"Formula E",
-"groups":[
-"Cars"
-],
-"disc":"Open-wheel"
-},
-{
 "series":"Super GT",
 "title":"Okayama GT 300 km Race",
 "date":"2027-04-03",
@@ -1998,18 +1963,6 @@
 "Cars"
 ],
 "disc":"Endurance & GT"
-},
-{
-"series":"AUSMX",
-"title":"Round 3 – Wonthaggi",
-"date":"2027-04-03",
-"endDate":"2027-04-04",
-"location":"Wonthaggi, Vic",
-"source_series":"AUSMX",
-"groups":[
-"Bikes"
-],
-"disc":"MX"
 },
 {
 "series":"WorldSBK",
@@ -2072,6 +2025,18 @@
 "disc":"Rally"
 },
 {
+"series":"Formula 1",
+"title":"Japanese Grand Prix",
+"date":"2027-04-09",
+"endDate":"2027-04-11",
+"location":"Suzuka, Japan",
+"source_series":"Formula 1",
+"groups":[
+"Cars"
+],
+"disc":"Open-wheel"
+},
+{
 "series":"MotoGP",
 "title":"Argentina GP",
 "date":"2027-04-09",
@@ -2095,18 +2060,6 @@
 "Cars"
 ],
 "disc":"Off-road"
-},
-{
-"series":"Formula 1",
-"title":"Japanese Grand Prix",
-"date":"2027-04-09",
-"endDate":"2027-04-11",
-"location":"Suzuka, Japan",
-"source_series":"Formula 1",
-"groups":[
-"Cars"
-],
-"disc":"Open-wheel"
 },
 {
 "series":"AMA Supercross",
@@ -2193,42 +2146,6 @@
 "disc":"Endurance & GT"
 },
 {
-"series":"MotoAmerica",
-"title":"Road Atlanta , Georgia",
-"date":"2027-04-16",
-"endDate":"2027-04-18",
-"location":"",
-"source_series":"MotoAmerica",
-"groups":[
-"Bikes"
-],
-"disc":"Circuit"
-},
-{
-"series":"TrialGP",
-"title":"Round 1 – TrialGP of Spain",
-"date":"2027-04-16",
-"endDate":"2027-04-18",
-"location":"Benahavís, Spain",
-"source_series":"TrialGP",
-"groups":[
-"Bikes"
-],
-"disc":"Trials"
-},
-{
-"series":"Formula E",
-"title":"Jeddah Corniche Circuit",
-"date":"2027-04-16",
-"endDate":"2027-04-16",
-"location":"Saudi Arabia",
-"source_series":"Formula E",
-"groups":[
-"Cars"
-],
-"disc":"Open-wheel"
-},
-{
 "series":"Formula 1",
 "title":"Chinese Grand Prix",
 "date":"2027-04-16",
@@ -2265,6 +2182,30 @@
 "disc":"Circuit"
 },
 {
+"series":"MotoAmerica",
+"title":"Road Atlanta , Georgia",
+"date":"2027-04-16",
+"endDate":"2027-04-18",
+"location":"",
+"source_series":"MotoAmerica",
+"groups":[
+"Bikes"
+],
+"disc":"Circuit"
+},
+{
+"series":"TrialGP",
+"title":"Round 1 – TrialGP of Spain",
+"date":"2027-04-16",
+"endDate":"2027-04-18",
+"location":"Benahavís, Spain",
+"source_series":"TrialGP",
+"groups":[
+"Bikes"
+],
+"disc":"Trials"
+},
+{
 "series":"WorldSBK",
 "title":"Round",
 "date":"2027-04-17",
@@ -2287,6 +2228,18 @@
 "Bikes"
 ],
 "disc":"SX"
+},
+{
+"series":"AUSMX",
+"title":"Round 4 – Gillman",
+"date":"2027-04-17",
+"endDate":"2027-04-18",
+"location":"Gillman, SA",
+"source_series":"AUSMX",
+"groups":[
+"Bikes"
+],
+"disc":"MX"
 },
 {
 "series":"SMX World Championship",
@@ -2325,18 +2278,6 @@
 "disc":"Flat track"
 },
 {
-"series":"Formula E",
-"title":"Jeddah Corniche Circuit",
-"date":"2027-04-17",
-"endDate":"2027-04-17",
-"location":"Saudi Arabia",
-"source_series":"Formula E",
-"groups":[
-"Cars"
-],
-"disc":"Open-wheel"
-},
-{
 "series":"Super Formula",
 "title":"Mobility Resort Motegi",
 "date":"2027-04-17",
@@ -2359,18 +2300,6 @@
 "Cars"
 ],
 "disc":"Endurance & GT"
-},
-{
-"series":"AUSMX",
-"title":"Round 4 – Gillman",
-"date":"2027-04-17",
-"endDate":"2027-04-18",
-"location":"Gillman, SA",
-"source_series":"AUSMX",
-"groups":[
-"Bikes"
-],
-"disc":"MX"
 },
 {
 "series":"WorldSBK",
@@ -2433,18 +2362,6 @@
 "disc":"Circuit"
 },
 {
-"series":"TrialGP",
-"title":"Round 2 – TrialGP of Portugal",
-"date":"2027-04-23",
-"endDate":"2027-04-25",
-"location":"Viana do Castelo, Portugal",
-"source_series":"TrialGP",
-"groups":[
-"Bikes"
-],
-"disc":"Trials"
-},
-{
 "series":"EnduroGP",
 "title":"Round 2 – GP of Spain II",
 "date":"2027-04-23",
@@ -2455,6 +2372,18 @@
 "Bikes"
 ],
 "disc":"Enduro"
+},
+{
+"series":"TrialGP",
+"title":"Round 2 – TrialGP of Portugal",
+"date":"2027-04-23",
+"endDate":"2027-04-25",
+"location":"Viana do Castelo, Portugal",
+"source_series":"TrialGP",
+"groups":[
+"Bikes"
+],
+"disc":"Trials"
 },
 {
 "series":"AMA Supercross",
@@ -2529,6 +2458,18 @@
 "disc":"Tin-tops"
 },
 {
+"series":"Formula 1",
+"title":"Miami Grand Prix",
+"date":"2027-04-30",
+"endDate":"2027-05-02",
+"location":"Miami, USA",
+"source_series":"Formula 1",
+"groups":[
+"Cars"
+],
+"disc":"Open-wheel"
+},
+{
 "series":"Hard Enduro",
 "title":"Round 2 – Extreme Lagares",
 "date":"2027-04-30",
@@ -2541,16 +2482,16 @@
 "disc":"Enduro"
 },
 {
-"series":"Formula 1",
-"title":"Miami Grand Prix",
-"date":"2027-04-30",
-"endDate":"2027-05-02",
-"location":"Miami, USA",
-"source_series":"Formula 1",
+"series":"British Superbikes",
+"title":"Round 1 – Oulton Park",
+"date":"2027-05-01",
+"endDate":"2027-05-03",
+"location":"Oulton Park, Cheshire",
+"source_series":"British Superbikes",
 "groups":[
-"Cars"
+"Bikes"
 ],
-"disc":"Open-wheel"
+"disc":"Circuit"
 },
 {
 "series":"British Supersport",
@@ -2589,18 +2530,6 @@
 "disc":"Flat track"
 },
 {
-"series":"Formula E",
-"title":"Circuit de Monaco",
-"date":"2027-05-01",
-"endDate":"2027-05-01",
-"location":"Monaco",
-"source_series":"Formula E",
-"groups":[
-"Cars"
-],
-"disc":"Open-wheel"
-},
-{
 "series":"GT World Challenge Europe",
 "title":"Brands Hatch",
 "date":"2027-05-01",
@@ -2613,18 +2542,6 @@
 "disc":"Endurance & GT"
 },
 {
-"series":"British Superbikes",
-"title":"Round 1 – Oulton Park",
-"date":"2027-05-01",
-"endDate":"2027-05-03",
-"location":"Oulton Park, Cheshire",
-"source_series":"British Superbikes",
-"groups":[
-"Bikes"
-],
-"disc":"Circuit"
-},
-{
 "series":"MXGP",
 "title":"MXGP of China",
 "date":"2027-05-02",
@@ -2635,18 +2552,6 @@
 "Bikes"
 ],
 "disc":"MX"
-},
-{
-"series":"Formula E",
-"title":"Circuit de Monaco",
-"date":"2027-05-02",
-"endDate":"2027-05-02",
-"location":"Monaco",
-"source_series":"Formula E",
-"groups":[
-"Cars"
-],
-"disc":"Open-wheel"
 },
 {
 "series":"IMSA",
@@ -2709,18 +2614,6 @@
 "disc":"Circuit"
 },
 {
-"series":"Supercars",
-"title":"Euromarque Motorsport Park",
-"date":"2027-05-07",
-"endDate":"2027-05-09",
-"location":"Christchurch , Canterbury Region",
-"source_series":"Supercars",
-"groups":[
-"Cars"
-],
-"disc":"Tin-tops"
-},
-{
 "series":"Red Bull Rookies Cup",
 "title":"Round 1 – Jerez",
 "date":"2027-05-07",
@@ -2731,6 +2624,18 @@
 "Bikes"
 ],
 "disc":"Circuit"
+},
+{
+"series":"Supercars",
+"title":"Euromarque Motorsport Park",
+"date":"2027-05-07",
+"endDate":"2027-05-09",
+"location":"Christchurch , Canterbury Region",
+"source_series":"Supercars",
+"groups":[
+"Cars"
+],
+"disc":"Tin-tops"
 },
 {
 "series":"AMA Supercross",
@@ -2769,18 +2674,6 @@
 "disc":"Flat track"
 },
 {
-"series":"Formula E",
-"title":"Tempelhof Airport Street Circuit",
-"date":"2027-05-08",
-"endDate":"2027-05-08",
-"location":"Germany",
-"source_series":"Formula E",
-"groups":[
-"Cars"
-],
-"disc":"Open-wheel"
-},
-{
 "series":"IndyCar",
 "title":"TBA",
 "date":"2027-05-08",
@@ -2815,18 +2708,6 @@
 "Cars"
 ],
 "disc":"Tin-tops"
-},
-{
-"series":"Formula E",
-"title":"Tempelhof Airport Street Circuit",
-"date":"2027-05-09",
-"endDate":"2027-05-09",
-"location":"Germany",
-"source_series":"Formula E",
-"groups":[
-"Cars"
-],
-"disc":"Open-wheel"
 },
 {
 "series":"NASCAR Cup",
@@ -2865,6 +2746,18 @@
 "disc":"Circuit"
 },
 {
+"series":"Red Bull Rookies Cup",
+"title":"Round 2 – Le Mans",
+"date":"2027-05-14",
+"endDate":"2027-05-16",
+"location":"Le Mans, France",
+"source_series":"Red Bull Rookies Cup",
+"groups":[
+"Bikes"
+],
+"disc":"Circuit"
+},
+{
 "series":"Hard Enduro",
 "title":"Round 3 – Italian Hard Enduro",
 "date":"2027-05-14",
@@ -2887,18 +2780,6 @@
 "Cars"
 ],
 "disc":"Tin-tops"
-},
-{
-"series":"Red Bull Rookies Cup",
-"title":"Round 2 – Le Mans",
-"date":"2027-05-14",
-"endDate":"2027-05-16",
-"location":"Le Mans, France",
-"source_series":"Red Bull Rookies Cup",
-"groups":[
-"Bikes"
-],
-"disc":"Circuit"
 },
 {
 "series":"AMA Supercross",
@@ -2985,60 +2866,12 @@
 "disc":"Tin-tops"
 },
 {
-"series":"British Supersport",
-"title":"Round 2 – Donington Park",
-"date":"2027-05-21",
-"endDate":"2027-05-23",
-"location":"Donington Park, Leicestershire",
-"source_series":"British Supersport",
-"groups":[
-"Bikes"
-],
-"disc":"Circuit"
-},
-{
-"series":"TrialGP",
-"title":"Round 3 – TrialGP of USA",
-"date":"2027-05-21",
-"endDate":"2027-05-23",
-"location":"Sequatchie, Tennessee, USA",
-"source_series":"TrialGP",
-"groups":[
-"Bikes"
-],
-"disc":"Trials"
-},
-{
-"series":"GT World Challenge Europe",
-"title":"Imola Circuit",
-"date":"2027-05-21",
-"endDate":"2027-05-23",
-"location":"",
-"source_series":"GT World Challenge Europe",
-"groups":[
-"Cars"
-],
-"disc":"Endurance & GT"
-},
-{
 "series":"Formula 1",
 "title":"Canadian Grand Prix",
 "date":"2027-05-21",
 "endDate":"2027-05-23",
 "location":"Montreal, Canada",
 "source_series":"Formula 1",
-"groups":[
-"Cars"
-],
-"disc":"Open-wheel"
-},
-{
-"series":"Formula 2",
-"title":"Round 4 – Canada",
-"date":"2027-05-21",
-"endDate":"2027-05-23",
-"location":"Montreal, Canada",
-"source_series":"Formula 2",
 "groups":[
 "Cars"
 ],
@@ -3079,6 +2912,54 @@
 "Bikes"
 ],
 "disc":"Circuit"
+},
+{
+"series":"British Supersport",
+"title":"Round 2 – Donington Park",
+"date":"2027-05-21",
+"endDate":"2027-05-23",
+"location":"Donington Park, Leicestershire",
+"source_series":"British Supersport",
+"groups":[
+"Bikes"
+],
+"disc":"Circuit"
+},
+{
+"series":"TrialGP",
+"title":"Round 3 – TrialGP of USA",
+"date":"2027-05-21",
+"endDate":"2027-05-23",
+"location":"Sequatchie, Tennessee, USA",
+"source_series":"TrialGP",
+"groups":[
+"Bikes"
+],
+"disc":"Trials"
+},
+{
+"series":"Formula 2",
+"title":"Round 4 – Canada",
+"date":"2027-05-21",
+"endDate":"2027-05-23",
+"location":"Montreal, Canada",
+"source_series":"Formula 2",
+"groups":[
+"Cars"
+],
+"disc":"Open-wheel"
+},
+{
+"series":"GT World Challenge Europe",
+"title":"Imola Circuit",
+"date":"2027-05-21",
+"endDate":"2027-05-23",
+"location":"",
+"source_series":"GT World Challenge Europe",
+"groups":[
+"Cars"
+],
+"disc":"Endurance & GT"
 },
 {
 "series":"WorldSBK",
@@ -3189,6 +3070,18 @@
 "disc":"Circuit"
 },
 {
+"series":"AMA Pro Motocross",
+"title":"Round 1 – Fox Raceway National",
+"date":"2027-05-29",
+"endDate":"2027-05-29",
+"location":"Pala, CA",
+"source_series":"AMA Pro Motocross",
+"groups":[
+"Bikes"
+],
+"disc":"MX"
+},
+{
 "series":"Speedway GP",
 "title":"Prague , Czech Republic Markéta Stadium",
 "date":"2027-05-29",
@@ -3199,18 +3092,6 @@
 "Bikes"
 ],
 "disc":"Speedway"
-},
-{
-"series":"Formula E",
-"title":"Brands Hatch",
-"date":"2027-05-29",
-"endDate":"2027-05-29",
-"location":"United Kingdom",
-"source_series":"Formula E",
-"groups":[
-"Cars"
-],
-"disc":"Open-wheel"
 },
 {
 "series":"BTCC",
@@ -3225,18 +3106,6 @@
 "disc":"Tin-tops"
 },
 {
-"series":"AMA Pro Motocross",
-"title":"Round 1 – Fox Raceway National",
-"date":"2027-05-29",
-"endDate":"2027-05-29",
-"location":"Pala, CA",
-"source_series":"AMA Pro Motocross",
-"groups":[
-"Bikes"
-],
-"disc":"MX"
-},
-{
 "series":"MXGP",
 "title":"MXGP of France",
 "date":"2027-05-30",
@@ -3247,18 +3116,6 @@
 "Bikes"
 ],
 "disc":"MX"
-},
-{
-"series":"Formula E",
-"title":"Brands Hatch",
-"date":"2027-05-30",
-"endDate":"2027-05-30",
-"location":"United Kingdom",
-"source_series":"Formula E",
-"groups":[
-"Cars"
-],
-"disc":"Open-wheel"
 },
 {
 "series":"IndyCar",
@@ -3297,6 +3154,18 @@
 "disc":"Road racing"
 },
 {
+"series":"Formula 2",
+"title":"Round 5 – Monaco",
+"date":"2027-06-03",
+"endDate":"2027-06-06",
+"location":"Monte Carlo, Monaco",
+"source_series":"Formula 2",
+"groups":[
+"Cars"
+],
+"disc":"Open-wheel"
+},
+{
 "series":"WRC",
 "title":"Rally Japan",
 "date":"2027-06-03",
@@ -3309,16 +3178,28 @@
 "disc":"Rally"
 },
 {
-"series":"Formula 2",
-"title":"Round 5 – Monaco",
-"date":"2027-06-03",
+"series":"Formula 1",
+"title":"Monaco Grand Prix",
+"date":"2027-06-04",
 "endDate":"2027-06-06",
 "location":"Monte Carlo, Monaco",
-"source_series":"Formula 2",
+"source_series":"Formula 1",
 "groups":[
 "Cars"
 ],
 "disc":"Open-wheel"
+},
+{
+"series":"WorldSSP",
+"title":"Round 6 – Czechia",
+"date":"2027-06-04",
+"endDate":"2027-06-06",
+"location":"Autodrom Most",
+"source_series":"WorldSSP",
+"groups":[
+"Bikes"
+],
+"disc":"Circuit"
 },
 {
 "series":"WorldWCR",
@@ -3357,30 +3238,6 @@
 "disc":"Trials"
 },
 {
-"series":"Formula 1",
-"title":"Monaco Grand Prix",
-"date":"2027-06-04",
-"endDate":"2027-06-06",
-"location":"Monte Carlo, Monaco",
-"source_series":"Formula 1",
-"groups":[
-"Cars"
-],
-"disc":"Open-wheel"
-},
-{
-"series":"WorldSSP",
-"title":"Round 6 – Czechia",
-"date":"2027-06-04",
-"endDate":"2027-06-06",
-"location":"Autodrom Most",
-"source_series":"WorldSSP",
-"groups":[
-"Bikes"
-],
-"disc":"Circuit"
-},
-{
 "series":"WorldSBK",
 "title":"Round",
 "date":"2027-06-05",
@@ -3391,6 +3248,18 @@
 "Bikes"
 ],
 "disc":"Circuit"
+},
+{
+"series":"AMA Pro Motocross",
+"title":"Round 2 – Hangtown",
+"date":"2027-06-05",
+"endDate":"2027-06-05",
+"location":"Rancho Cordova, CA",
+"source_series":"AMA Pro Motocross",
+"groups":[
+"Bikes"
+],
+"disc":"MX"
 },
 {
 "series":"FIM Flat Track",
@@ -3427,18 +3296,6 @@
 "Cars"
 ],
 "disc":"Endurance & GT"
-},
-{
-"series":"AMA Pro Motocross",
-"title":"Round 2 – Hangtown",
-"date":"2027-06-05",
-"endDate":"2027-06-05",
-"location":"Rancho Cordova, CA",
-"source_series":"AMA Pro Motocross",
-"groups":[
-"Bikes"
-],
-"disc":"MX"
 },
 {
 "series":"WorldSBK",
@@ -3489,6 +3346,18 @@
 "disc":"Circuit"
 },
 {
+"series":"EnduroGP",
+"title":"Round 3 – GP of Portugal",
+"date":"2027-06-11",
+"endDate":"2027-06-13",
+"location":"Fafe, Portugal",
+"source_series":"EnduroGP",
+"groups":[
+"Bikes"
+],
+"disc":"Enduro"
+},
+{
 "series":"Australian Off Road",
 "title":"Round 2 – Finke Desert Race",
 "date":"2027-06-11",
@@ -3502,16 +3371,16 @@
 "disc":"Off-road"
 },
 {
-"series":"EnduroGP",
-"title":"Round 3 – GP of Portugal",
-"date":"2027-06-11",
-"endDate":"2027-06-13",
-"location":"Fafe, Portugal",
-"source_series":"EnduroGP",
+"series":"AMA Pro Motocross",
+"title":"Round 3 – Thunder Valley",
+"date":"2027-06-12",
+"endDate":"2027-06-12",
+"location":"Lakewood, CO",
+"source_series":"AMA Pro Motocross",
 "groups":[
 "Bikes"
 ],
-"disc":"Enduro"
+"disc":"MX"
 },
 {
 "series":"American Flat Track",
@@ -3560,18 +3429,6 @@
 "Cars"
 ],
 "disc":"Tin-tops"
-},
-{
-"series":"AMA Pro Motocross",
-"title":"Round 3 – Thunder Valley",
-"date":"2027-06-12",
-"endDate":"2027-06-12",
-"location":"Lakewood, CO",
-"source_series":"AMA Pro Motocross",
-"groups":[
-"Bikes"
-],
-"disc":"MX"
 },
 {
 "series":"MXGP",
@@ -3635,78 +3492,6 @@
 "disc":"Enduro"
 },
 {
-"series":"WorldWCR",
-"title":"Misano World Circuit Marco Simoncelli",
-"date":"2027-06-18",
-"endDate":"2027-06-20",
-"location":"",
-"source_series":"WorldWCR",
-"groups":[
-"Bikes"
-],
-"disc":"Circuit"
-},
-{
-"series":"British Supersport",
-"title":"Round 3 – Knockhill",
-"date":"2027-06-18",
-"endDate":"2027-06-20",
-"location":"Knockhill, Fife",
-"source_series":"British Supersport",
-"groups":[
-"Bikes"
-],
-"disc":"Circuit"
-},
-{
-"series":"TrialGP",
-"title":"Round 5 – TrialGP of Andorra",
-"date":"2027-06-18",
-"endDate":"2027-06-20",
-"location":"Sant Julià de Lòria, Andorra",
-"source_series":"TrialGP",
-"groups":[
-"Bikes"
-],
-"disc":"Trials"
-},
-{
-"series":"Formula E",
-"title":"Circuit Zandvoort",
-"date":"2027-06-18",
-"endDate":"2027-06-18",
-"location":"Netherlands",
-"source_series":"Formula E",
-"groups":[
-"Cars"
-],
-"disc":"Open-wheel"
-},
-{
-"series":"Super GT",
-"title":"Sepang GT 300 km Race",
-"date":"2027-06-18",
-"endDate":"2027-06-19",
-"location":"Sepang International Circuit, Sepang , Selangor , Malaysia",
-"source_series":"Super GT",
-"groups":[
-"Cars"
-],
-"disc":"Endurance & GT"
-},
-{
-"series":"Supercars",
-"title":"Hidden Valley Raceway",
-"date":"2027-06-18",
-"endDate":"2027-06-20",
-"location":"Darwin, Northern Territory",
-"source_series":"Supercars",
-"groups":[
-"Cars"
-],
-"disc":"Tin-tops"
-},
-{
 "series":"Formula 1",
 "title":"Portuguese Grand Prix",
 "date":"2027-06-18",
@@ -3743,12 +3528,36 @@
 "disc":"Circuit"
 },
 {
+"series":"WorldWCR",
+"title":"Misano World Circuit Marco Simoncelli",
+"date":"2027-06-18",
+"endDate":"2027-06-20",
+"location":"",
+"source_series":"WorldWCR",
+"groups":[
+"Bikes"
+],
+"disc":"Circuit"
+},
+{
 "series":"British Superbikes",
 "title":"Round 3 – Knockhill",
 "date":"2027-06-18",
 "endDate":"2027-06-20",
 "location":"Knockhill, Fife",
 "source_series":"British Superbikes",
+"groups":[
+"Bikes"
+],
+"disc":"Circuit"
+},
+{
+"series":"British Supersport",
+"title":"Round 3 – Knockhill",
+"date":"2027-06-18",
+"endDate":"2027-06-20",
+"location":"Knockhill, Fife",
+"source_series":"British Supersport",
 "groups":[
 "Bikes"
 ],
@@ -3767,6 +3576,42 @@
 "disc":"Enduro"
 },
 {
+"series":"TrialGP",
+"title":"Round 5 – TrialGP of Andorra",
+"date":"2027-06-18",
+"endDate":"2027-06-20",
+"location":"Sant Julià de Lòria, Andorra",
+"source_series":"TrialGP",
+"groups":[
+"Bikes"
+],
+"disc":"Trials"
+},
+{
+"series":"Super GT",
+"title":"Sepang GT 300 km Race",
+"date":"2027-06-18",
+"endDate":"2027-06-19",
+"location":"Sepang International Circuit, Sepang , Selangor , Malaysia",
+"source_series":"Super GT",
+"groups":[
+"Cars"
+],
+"disc":"Endurance & GT"
+},
+{
+"series":"Supercars",
+"title":"Hidden Valley Raceway",
+"date":"2027-06-18",
+"endDate":"2027-06-20",
+"location":"Darwin, Northern Territory",
+"source_series":"Supercars",
+"groups":[
+"Cars"
+],
+"disc":"Tin-tops"
+},
+{
 "series":"WorldSBK",
 "title":"Round",
 "date":"2027-06-19",
@@ -3779,16 +3624,16 @@
 "disc":"Circuit"
 },
 {
-"series":"Formula E",
-"title":"Circuit Zandvoort",
+"series":"AMA Pro Motocross",
+"title":"Round 4 – High Point",
 "date":"2027-06-19",
 "endDate":"2027-06-19",
-"location":"Netherlands",
-"source_series":"Formula E",
+"location":"Mt. Morris, PA",
+"source_series":"AMA Pro Motocross",
 "groups":[
-"Cars"
+"Bikes"
 ],
-"disc":"Open-wheel"
+"disc":"MX"
 },
 {
 "series":"DTM",
@@ -3801,18 +3646,6 @@
 "Cars"
 ],
 "disc":"Tin-tops"
-},
-{
-"series":"AMA Pro Motocross",
-"title":"Round 4 – High Point",
-"date":"2027-06-19",
-"endDate":"2027-06-19",
-"location":"Mt. Morris, PA",
-"source_series":"AMA Pro Motocross",
-"groups":[
-"Bikes"
-],
-"disc":"MX"
 },
 {
 "series":"WorldSBK",
@@ -3899,6 +3732,18 @@
 "disc":"Circuit"
 },
 {
+"series":"Red Bull Rookies Cup",
+"title":"Round 4 – Assen",
+"date":"2027-06-25",
+"endDate":"2027-06-27",
+"location":"Assen, Netherlands",
+"source_series":"Red Bull Rookies Cup",
+"groups":[
+"Bikes"
+],
+"disc":"Circuit"
+},
+{
 "series":"TrialGP",
 "title":"Round 6 – TrialGP of Italy",
 "date":"2027-06-25",
@@ -3923,18 +3768,6 @@
 "disc":"Flat track"
 },
 {
-"series":"Red Bull Rookies Cup",
-"title":"Round 4 – Assen",
-"date":"2027-06-25",
-"endDate":"2027-06-27",
-"location":"Assen, Netherlands",
-"source_series":"Red Bull Rookies Cup",
-"groups":[
-"Bikes"
-],
-"disc":"Circuit"
-},
-{
 "series":"American Flat Track",
 "title":"Round 11 – Lima Half-Mile II",
 "date":"2027-06-26",
@@ -3945,18 +3778,6 @@
 "Bikes"
 ],
 "disc":"Flat track"
-},
-{
-"series":"Formula E",
-"title":"Circuito del Jarama",
-"date":"2027-06-26",
-"endDate":"2027-06-26",
-"location":"Spain",
-"source_series":"Formula E",
-"groups":[
-"Cars"
-],
-"disc":"Open-wheel"
 },
 {
 "series":"Super Formula",
@@ -3981,18 +3802,6 @@
 "Bikes"
 ],
 "disc":"MX"
-},
-{
-"series":"Formula E",
-"title":"Circuito del Jarama",
-"date":"2027-06-27",
-"endDate":"2027-06-27",
-"location":"Spain",
-"source_series":"Formula E",
-"groups":[
-"Cars"
-],
-"disc":"Open-wheel"
 },
 {
 "series":"IndyCar",
@@ -4031,36 +3840,12 @@
 "disc":"Tin-tops"
 },
 {
-"series":"British Supersport",
-"title":"Round 4 – Snetterton",
-"date":"2027-07-02",
-"endDate":"2027-07-04",
-"location":"Snetterton, Norfolk",
-"source_series":"British Supersport",
-"groups":[
-"Bikes"
-],
-"disc":"Circuit"
-},
-{
 "series":"Formula 1",
 "title":"British Grand Prix",
 "date":"2027-07-02",
 "endDate":"2027-07-04",
 "location":"Silverstone, UK",
 "source_series":"Formula 1",
-"groups":[
-"Cars"
-],
-"disc":"Open-wheel"
-},
-{
-"series":"Formula 2",
-"title":"Round 6 – Great Britain",
-"date":"2027-07-02",
-"endDate":"2027-07-04",
-"location":"Silverstone, UK",
-"source_series":"Formula 2",
 "groups":[
 "Cars"
 ],
@@ -4079,6 +3864,18 @@
 "disc":"Circuit"
 },
 {
+"series":"British Supersport",
+"title":"Round 4 – Snetterton",
+"date":"2027-07-02",
+"endDate":"2027-07-04",
+"location":"Snetterton, Norfolk",
+"source_series":"British Supersport",
+"groups":[
+"Bikes"
+],
+"disc":"Circuit"
+},
+{
 "series":"EnduroGP",
 "title":"Round 5 – GP of Italy",
 "date":"2027-07-02",
@@ -4089,6 +3886,42 @@
 "Bikes"
 ],
 "disc":"Enduro"
+},
+{
+"series":"Formula 2",
+"title":"Round 6 – Great Britain",
+"date":"2027-07-02",
+"endDate":"2027-07-04",
+"location":"Silverstone, UK",
+"source_series":"Formula 2",
+"groups":[
+"Cars"
+],
+"disc":"Open-wheel"
+},
+{
+"series":"AMA Pro Motocross",
+"title":"Round 5 – RedBud",
+"date":"2027-07-03",
+"endDate":"2027-07-03",
+"location":"Buchanan, MI",
+"source_series":"AMA Pro Motocross",
+"groups":[
+"Bikes"
+],
+"disc":"MX"
+},
+{
+"series":"AUSMX",
+"title":"Round 5 – Warwick",
+"date":"2027-07-03",
+"endDate":"2027-07-04",
+"location":"Warwick, Qld",
+"source_series":"AUSMX",
+"groups":[
+"Bikes"
+],
+"disc":"MX"
 },
 {
 "series":"Speedway GP",
@@ -4127,30 +3960,6 @@
 "disc":"Tin-tops"
 },
 {
-"series":"AMA Pro Motocross",
-"title":"Round 5 – RedBud",
-"date":"2027-07-03",
-"endDate":"2027-07-03",
-"location":"Buchanan, MI",
-"source_series":"AMA Pro Motocross",
-"groups":[
-"Bikes"
-],
-"disc":"MX"
-},
-{
-"series":"AUSMX",
-"title":"Round 5 – Warwick",
-"date":"2027-07-03",
-"endDate":"2027-07-04",
-"location":"Warwick, Qld",
-"source_series":"AUSMX",
-"groups":[
-"Bikes"
-],
-"disc":"MX"
-},
-{
 "series":"IndyCar",
 "title":"Honda Indy 200 at Mid-Ohio",
 "date":"2027-07-04",
@@ -4187,54 +3996,6 @@
 "disc":"Rally"
 },
 {
-"series":"MotoGP",
-"title":"Germany GP",
-"date":"2027-07-09",
-"endDate":"2027-07-11",
-"location":"Sachsenring, Germany",
-"source_series":"MotoGP",
-"groups":[
-"Bikes"
-],
-"disc":"Circuit"
-},
-{
-"series":"MotoAmerica",
-"title":"WeatherTech Raceway Laguna Seca , Monterey, California",
-"date":"2027-07-09",
-"endDate":"2027-07-11",
-"location":"",
-"source_series":"MotoAmerica",
-"groups":[
-"Bikes"
-],
-"disc":"Circuit"
-},
-{
-"series":"Supercars",
-"title":"Reid Park Street Circuit",
-"date":"2027-07-09",
-"endDate":"2027-07-11",
-"location":"Townsville , Queensland",
-"source_series":"Supercars",
-"groups":[
-"Cars"
-],
-"disc":"Tin-tops"
-},
-{
-"series":"Red Bull Rookies Cup",
-"title":"Round 5 – Sachsenring",
-"date":"2027-07-09",
-"endDate":"2027-07-11",
-"location":"Sachsenring, Germany",
-"source_series":"Red Bull Rookies Cup",
-"groups":[
-"Bikes"
-],
-"disc":"Circuit"
-},
-{
 "series":"Formula 1",
 "title":"Austrian Grand Prix",
 "date":"2027-07-09",
@@ -4247,16 +4008,16 @@
 "disc":"Open-wheel"
 },
 {
-"series":"Formula 2",
-"title":"Round 7 – Austria",
+"series":"MotoGP",
+"title":"Germany GP",
 "date":"2027-07-09",
 "endDate":"2027-07-11",
-"location":"Spielberg, Austria",
-"source_series":"Formula 2",
+"location":"Sachsenring, Germany",
+"source_series":"MotoGP",
 "groups":[
-"Cars"
+"Bikes"
 ],
-"disc":"Open-wheel"
+"disc":"Circuit"
 },
 {
 "series":"WorldSSP",
@@ -4283,6 +4044,54 @@
 "disc":"Circuit"
 },
 {
+"series":"MotoAmerica",
+"title":"WeatherTech Raceway Laguna Seca , Monterey, California",
+"date":"2027-07-09",
+"endDate":"2027-07-11",
+"location":"",
+"source_series":"MotoAmerica",
+"groups":[
+"Bikes"
+],
+"disc":"Circuit"
+},
+{
+"series":"Red Bull Rookies Cup",
+"title":"Round 5 – Sachsenring",
+"date":"2027-07-09",
+"endDate":"2027-07-11",
+"location":"Sachsenring, Germany",
+"source_series":"Red Bull Rookies Cup",
+"groups":[
+"Bikes"
+],
+"disc":"Circuit"
+},
+{
+"series":"Formula 2",
+"title":"Round 7 – Austria",
+"date":"2027-07-09",
+"endDate":"2027-07-11",
+"location":"Spielberg, Austria",
+"source_series":"Formula 2",
+"groups":[
+"Cars"
+],
+"disc":"Open-wheel"
+},
+{
+"series":"Supercars",
+"title":"Reid Park Street Circuit",
+"date":"2027-07-09",
+"endDate":"2027-07-11",
+"location":"Townsville , Queensland",
+"source_series":"Supercars",
+"groups":[
+"Cars"
+],
+"disc":"Tin-tops"
+},
+{
 "series":"WorldSBK",
 "title":"Round",
 "date":"2027-07-10",
@@ -4293,6 +4102,18 @@
 "Bikes"
 ],
 "disc":"Circuit"
+},
+{
+"series":"AMA Pro Motocross",
+"title":"Round 6 – Southwick",
+"date":"2027-07-10",
+"endDate":"2027-07-10",
+"location":"Southwick, MA",
+"source_series":"AMA Pro Motocross",
+"groups":[
+"Bikes"
+],
+"disc":"MX"
 },
 {
 "series":"American Flat Track",
@@ -4319,30 +4140,6 @@
 "disc":"Open-wheel"
 },
 {
-"series":"Formula E",
-"title":"Shanghai International Circuit",
-"date":"2027-07-10",
-"endDate":"2027-07-10",
-"location":"China",
-"source_series":"Formula E",
-"groups":[
-"Cars"
-],
-"disc":"Open-wheel"
-},
-{
-"series":"AMA Pro Motocross",
-"title":"Round 6 – Southwick",
-"date":"2027-07-10",
-"endDate":"2027-07-10",
-"location":"Southwick, MA",
-"source_series":"AMA Pro Motocross",
-"groups":[
-"Bikes"
-],
-"disc":"MX"
-},
-{
 "series":"WorldSBK",
 "title":"Round",
 "date":"2027-07-11",
@@ -4353,18 +4150,6 @@
 "Bikes"
 ],
 "disc":"Circuit"
-},
-{
-"series":"Formula E",
-"title":"Shanghai International Circuit",
-"date":"2027-07-11",
-"endDate":"2027-07-11",
-"location":"China",
-"source_series":"Formula E",
-"groups":[
-"Cars"
-],
-"disc":"Open-wheel"
 },
 {
 "series":"WEC",
@@ -4415,6 +4200,18 @@
 "disc":"Circuit"
 },
 {
+"series":"British Superbikes",
+"title":"Round 5 – Brands Hatch",
+"date":"2027-07-16",
+"endDate":"2027-07-18",
+"location":"Brands Hatch, Kent",
+"source_series":"British Superbikes",
+"groups":[
+"Bikes"
+],
+"disc":"Circuit"
+},
+{
 "series":"British Supersport",
 "title":"Round 5 – Brands Hatch",
 "date":"2027-07-16",
@@ -4439,16 +4236,28 @@
 "disc":"Endurance & GT"
 },
 {
-"series":"British Superbikes",
-"title":"Round 5 – Brands Hatch",
-"date":"2027-07-16",
-"endDate":"2027-07-18",
-"location":"Brands Hatch, Kent",
-"source_series":"British Superbikes",
+"series":"AMA Pro Motocross",
+"title":"Round 7 – Spring Creek",
+"date":"2027-07-17",
+"endDate":"2027-07-17",
+"location":"Millville, MN",
+"source_series":"AMA Pro Motocross",
 "groups":[
 "Bikes"
 ],
-"disc":"Circuit"
+"disc":"MX"
+},
+{
+"series":"AUSMX",
+"title":"Round 6 – Appin",
+"date":"2027-07-17",
+"endDate":"2027-07-18",
+"location":"Appin, NSW",
+"source_series":"AUSMX",
+"groups":[
+"Bikes"
+],
+"disc":"MX"
 },
 {
 "series":"Speedway GP",
@@ -4487,30 +4296,6 @@
 "disc":"Open-wheel"
 },
 {
-"series":"AMA Pro Motocross",
-"title":"Round 7 – Spring Creek",
-"date":"2027-07-17",
-"endDate":"2027-07-17",
-"location":"Millville, MN",
-"source_series":"AMA Pro Motocross",
-"groups":[
-"Bikes"
-],
-"disc":"MX"
-},
-{
-"series":"AUSMX",
-"title":"Round 6 – Appin",
-"date":"2027-07-17",
-"endDate":"2027-07-18",
-"location":"Appin, NSW",
-"source_series":"AUSMX",
-"groups":[
-"Bikes"
-],
-"disc":"MX"
-},
-{
 "series":"IndyCar",
 "title":"IndyCar Grand Prix of Barcelona",
 "date":"2027-07-18",
@@ -4547,19 +4332,6 @@
 "disc":"Rally"
 },
 {
-"series":"Australian Off Road",
-"title":"Round 3 – Loveday 400",
-"date":"2027-07-23",
-"endDate":"2027-07-25",
-"location":"Loveday, SA",
-"source_series":"Australian Off Road",
-"groups":[
-"Bikes",
-"Cars"
-],
-"disc":"Off-road"
-},
-{
 "series":"Formula 1",
 "title":"Belgian Grand Prix",
 "date":"2027-07-23",
@@ -4572,28 +4344,17 @@
 "disc":"Open-wheel"
 },
 {
-"series":"Formula E",
-"title":"Tokyo Street Circuit",
-"date":"2027-07-24",
-"endDate":"2027-07-24",
-"location":"Japan",
-"source_series":"Formula E",
-"groups":[
-"Cars"
-],
-"disc":"Open-wheel"
-},
-{
-"series":"BTCC",
-"title":"Thruxton Circuit ( Hampshire )",
-"date":"2027-07-24",
+"series":"Australian Off Road",
+"title":"Round 3 – Loveday 400",
+"date":"2027-07-23",
 "endDate":"2027-07-25",
-"location":"",
-"source_series":"BTCC",
+"location":"Loveday, SA",
+"source_series":"Australian Off Road",
 "groups":[
+"Bikes",
 "Cars"
 ],
-"disc":"Tin-tops"
+"disc":"Off-road"
 },
 {
 "series":"AMA Pro Motocross",
@@ -4608,6 +4369,18 @@
 "disc":"MX"
 },
 {
+"series":"BTCC",
+"title":"Thruxton Circuit ( Hampshire )",
+"date":"2027-07-24",
+"endDate":"2027-07-25",
+"location":"",
+"source_series":"BTCC",
+"groups":[
+"Cars"
+],
+"disc":"Tin-tops"
+},
+{
 "series":"MXGP",
 "title":"MXGP of Czech Republic",
 "date":"2027-07-25",
@@ -4618,18 +4391,6 @@
 "Bikes"
 ],
 "disc":"MX"
-},
-{
-"series":"Formula E",
-"title":"Tokyo Street Circuit",
-"date":"2027-07-25",
-"endDate":"2027-07-25",
-"location":"Japan",
-"source_series":"Formula E",
-"groups":[
-"Cars"
-],
-"disc":"Open-wheel"
 },
 {
 "series":"NASCAR Cup",
@@ -4656,42 +4417,6 @@
 "disc":"Rally"
 },
 {
-"series":"MotoAmerica",
-"title":"Mid-Ohio Sports Car Course , Ohio",
-"date":"2027-07-30",
-"endDate":"2027-08-01",
-"location":"",
-"source_series":"MotoAmerica",
-"groups":[
-"Bikes"
-],
-"disc":"Circuit"
-},
-{
-"series":"British Supersport",
-"title":"Round 6 – Oulton Park",
-"date":"2027-07-30",
-"endDate":"2027-08-01",
-"location":"Oulton Park, Cheshire",
-"source_series":"British Supersport",
-"groups":[
-"Bikes"
-],
-"disc":"Circuit"
-},
-{
-"series":"GT World Challenge Europe",
-"title":"Circuit de Nevers Magny-Cours",
-"date":"2027-07-30",
-"endDate":"2027-08-01",
-"location":"",
-"source_series":"GT World Challenge Europe",
-"groups":[
-"Cars"
-],
-"disc":"Endurance & GT"
-},
-{
 "series":"Formula 1",
 "title":"Hungarian Grand Prix",
 "date":"2027-07-30",
@@ -4716,6 +4441,30 @@
 "disc":"Circuit"
 },
 {
+"series":"MotoAmerica",
+"title":"Mid-Ohio Sports Car Course , Ohio",
+"date":"2027-07-30",
+"endDate":"2027-08-01",
+"location":"",
+"source_series":"MotoAmerica",
+"groups":[
+"Bikes"
+],
+"disc":"Circuit"
+},
+{
+"series":"British Supersport",
+"title":"Round 6 – Oulton Park",
+"date":"2027-07-30",
+"endDate":"2027-08-01",
+"location":"Oulton Park, Cheshire",
+"source_series":"British Supersport",
+"groups":[
+"Bikes"
+],
+"disc":"Circuit"
+},
+{
 "series":"EnduroGP",
 "title":"Round 6 – GP of Isle of Man",
 "date":"2027-07-30",
@@ -4726,6 +4475,18 @@
 "Bikes"
 ],
 "disc":"Enduro"
+},
+{
+"series":"GT World Challenge Europe",
+"title":"Circuit de Nevers Magny-Cours",
+"date":"2027-07-30",
+"endDate":"2027-08-01",
+"location":"",
+"source_series":"GT World Challenge Europe",
+"groups":[
+"Cars"
+],
+"disc":"Endurance & GT"
 },
 {
 "series":"Super GT",
@@ -4776,6 +4537,18 @@
 "disc":"Tin-tops"
 },
 {
+"series":"British Superbikes",
+"title":"Round 7 – Thruxton",
+"date":"2027-08-06",
+"endDate":"2027-08-08",
+"location":"Thruxton, Hampshire",
+"source_series":"British Superbikes",
+"groups":[
+"Bikes"
+],
+"disc":"Circuit"
+},
+{
 "series":"British Supersport",
 "title":"Round 7 – Thruxton",
 "date":"2027-08-06",
@@ -4800,16 +4573,16 @@
 "disc":"Tin-tops"
 },
 {
-"series":"British Superbikes",
-"title":"Round 7 – Thruxton",
-"date":"2027-08-06",
+"series":"AUSMX",
+"title":"Round 7 – Rockhampton",
+"date":"2027-08-07",
 "endDate":"2027-08-08",
-"location":"Thruxton, Hampshire",
-"source_series":"British Superbikes",
+"location":"Rockhampton, Qld",
+"source_series":"AUSMX",
 "groups":[
 "Bikes"
 ],
-"disc":"Circuit"
+"disc":"MX"
 },
 {
 "series":"BTCC",
@@ -4834,18 +4607,6 @@
 "Cars"
 ],
 "disc":"Tin-tops"
-},
-{
-"series":"AUSMX",
-"title":"Round 7 – Rockhampton",
-"date":"2027-08-07",
-"endDate":"2027-08-08",
-"location":"Rockhampton, Qld",
-"source_series":"AUSMX",
-"groups":[
-"Bikes"
-],
-"disc":"MX"
 },
 {
 "series":"IMSA",
@@ -4884,6 +4645,30 @@
 "disc":"Circuit"
 },
 {
+"series":"AMA Pro Motocross",
+"title":"Round 9 – Unadilla",
+"date":"2027-08-14",
+"endDate":"2027-08-14",
+"location":"New Berlin, NY",
+"source_series":"AMA Pro Motocross",
+"groups":[
+"Bikes"
+],
+"disc":"MX"
+},
+{
+"series":"AUSMX",
+"title":"Round 8 – Green Park (final)",
+"date":"2027-08-14",
+"endDate":"2027-08-15",
+"location":"Green Park, Conondale, Qld",
+"source_series":"AUSMX",
+"groups":[
+"Bikes"
+],
+"disc":"MX"
+},
+{
 "series":"Speedway GP",
 "title":"Ipswich , Great Britain Foxhall Stadium",
 "date":"2027-08-14",
@@ -4918,30 +4703,6 @@
 "Cars"
 ],
 "disc":"Tin-tops"
-},
-{
-"series":"AMA Pro Motocross",
-"title":"Round 9 – Unadilla",
-"date":"2027-08-14",
-"endDate":"2027-08-14",
-"location":"New Berlin, NY",
-"source_series":"AMA Pro Motocross",
-"groups":[
-"Bikes"
-],
-"disc":"MX"
-},
-{
-"series":"AUSMX",
-"title":"Round 8 – Green Park (final)",
-"date":"2027-08-14",
-"endDate":"2027-08-15",
-"location":"Green Park, Conondale, Qld",
-"source_series":"AUSMX",
-"groups":[
-"Bikes"
-],
-"disc":"MX"
 },
 {
 "series":"MXGP",
@@ -4993,6 +4754,18 @@
 "disc":"Off-road"
 },
 {
+"series":"AMA Pro Motocross",
+"title":"Round 10 – Budds Creek",
+"date":"2027-08-21",
+"endDate":"2027-08-21",
+"location":"Mechanicsville, MD",
+"source_series":"AMA Pro Motocross",
+"groups":[
+"Bikes"
+],
+"disc":"MX"
+},
+{
 "series":"American Flat Track",
 "title":"Round 13 – Peoria TT",
 "date":"2027-08-21",
@@ -5027,18 +4800,6 @@
 "Cars"
 ],
 "disc":"Tin-tops"
-},
-{
-"series":"AMA Pro Motocross",
-"title":"Round 10 – Budds Creek",
-"date":"2027-08-21",
-"endDate":"2027-08-21",
-"location":"Mechanicsville, MD",
-"source_series":"AMA Pro Motocross",
-"groups":[
-"Bikes"
-],
-"disc":"MX"
 },
 {
 "series":"MXGP",
@@ -5101,6 +4862,18 @@
 "disc":"Circuit"
 },
 {
+"series":"Red Bull Rookies Cup",
+"title":"Round 6 – Red Bull Ring",
+"date":"2027-08-27",
+"endDate":"2027-08-29",
+"location":"Spielberg, Austria",
+"source_series":"Red Bull Rookies Cup",
+"groups":[
+"Bikes"
+],
+"disc":"Circuit"
+},
+{
 "series":"TrialGP",
 "title":"Round 7 – TrialGP of Great Britain",
 "date":"2027-08-27",
@@ -5137,12 +4910,12 @@
 "disc":"Tin-tops"
 },
 {
-"series":"Red Bull Rookies Cup",
-"title":"Round 6 – Red Bull Ring",
-"date":"2027-08-27",
-"endDate":"2027-08-29",
-"location":"Spielberg, Austria",
-"source_series":"Red Bull Rookies Cup",
+"series":"British Superbikes",
+"title":"Round 8 – Cadwell Park",
+"date":"2027-08-28",
+"endDate":"2027-08-30",
+"location":"Cadwell Park, Lincolnshire",
+"source_series":"British Superbikes",
 "groups":[
 "Bikes"
 ],
@@ -5159,6 +4932,30 @@
 "Bikes"
 ],
 "disc":"Circuit"
+},
+{
+"series":"AMA Pro Motocross",
+"title":"Round 11 – Ironman",
+"date":"2027-08-28",
+"endDate":"2027-08-28",
+"location":"Crawfordsville, IN",
+"source_series":"AMA Pro Motocross",
+"groups":[
+"Bikes"
+],
+"disc":"MX"
+},
+{
+"series":"Speedway of Nations",
+"title":"Speedway of Nations Final",
+"date":"2027-08-28",
+"endDate":"2027-08-28",
+"location":"Västervik, Sweden",
+"source_series":"Speedway of Nations",
+"groups":[
+"Bikes"
+],
+"disc":"Speedway"
 },
 {
 "series":"IndyCar",
@@ -5185,42 +4982,6 @@
 "disc":"Tin-tops"
 },
 {
-"series":"AMA Pro Motocross",
-"title":"Round 11 – Ironman",
-"date":"2027-08-28",
-"endDate":"2027-08-28",
-"location":"Crawfordsville, IN",
-"source_series":"AMA Pro Motocross",
-"groups":[
-"Bikes"
-],
-"disc":"MX"
-},
-{
-"series":"British Superbikes",
-"title":"Round 8 – Cadwell Park",
-"date":"2027-08-28",
-"endDate":"2027-08-30",
-"location":"Cadwell Park, Lincolnshire",
-"source_series":"British Superbikes",
-"groups":[
-"Bikes"
-],
-"disc":"Circuit"
-},
-{
-"series":"Speedway of Nations",
-"title":"Speedway of Nations Final",
-"date":"2027-08-28",
-"endDate":"2027-08-28",
-"location":"Västervik, Sweden",
-"source_series":"Speedway of Nations",
-"groups":[
-"Bikes"
-],
-"disc":"Speedway"
-},
-{
 "series":"IndyCar",
 "title":"Snap-on Milwaukee Mile double-header",
 "date":"2027-08-29",
@@ -5233,48 +4994,12 @@
 "disc":"Open-wheel"
 },
 {
-"series":"WorldWCR",
-"title":"Circuit de Nevers Magny-Cours",
-"date":"2027-09-03",
-"endDate":"2027-09-05",
-"location":"",
-"source_series":"WorldWCR",
-"groups":[
-"Bikes"
-],
-"disc":"Circuit"
-},
-{
-"series":"Hard Enduro",
-"title":"Round 6 – Abestone Rodeo",
-"date":"2027-09-03",
-"endDate":"2027-09-05",
-"location":"Abetone, Italy",
-"source_series":"Hard Enduro",
-"groups":[
-"Bikes"
-],
-"disc":"Enduro"
-},
-{
 "series":"Formula 1",
 "title":"Italian Grand Prix",
 "date":"2027-09-03",
 "endDate":"2027-09-05",
 "location":"Monza, Italy",
 "source_series":"Formula 1",
-"groups":[
-"Cars"
-],
-"disc":"Open-wheel"
-},
-{
-"series":"Formula 2",
-"title":"Round 8 – Italy",
-"date":"2027-09-03",
-"endDate":"2027-09-05",
-"location":"Monza, Italy",
-"source_series":"Formula 2",
 "groups":[
 "Cars"
 ],
@@ -5303,6 +5028,42 @@
 "Bikes"
 ],
 "disc":"Circuit"
+},
+{
+"series":"WorldWCR",
+"title":"Circuit de Nevers Magny-Cours",
+"date":"2027-09-03",
+"endDate":"2027-09-05",
+"location":"",
+"source_series":"WorldWCR",
+"groups":[
+"Bikes"
+],
+"disc":"Circuit"
+},
+{
+"series":"Hard Enduro",
+"title":"Round 6 – Abestone Rodeo",
+"date":"2027-09-03",
+"endDate":"2027-09-05",
+"location":"Abetone, Italy",
+"source_series":"Hard Enduro",
+"groups":[
+"Bikes"
+],
+"disc":"Enduro"
+},
+{
+"series":"Formula 2",
+"title":"Round 8 – Italy",
+"date":"2027-09-03",
+"endDate":"2027-09-05",
+"location":"Monza, Italy",
+"source_series":"Formula 2",
+"groups":[
+"Cars"
+],
+"disc":"Open-wheel"
 },
 {
 "series":"WorldSBK",
@@ -5413,6 +5174,18 @@
 "disc":"Tin-tops"
 },
 {
+"series":"Formula 1",
+"title":"Spanish Grand Prix",
+"date":"2027-09-10",
+"endDate":"2027-09-12",
+"location":"Madrid, Spain",
+"source_series":"Formula 1",
+"groups":[
+"Cars"
+],
+"disc":"Open-wheel"
+},
+{
 "series":"MotoGP",
 "title":"San Marino And The Rimini Riviera GP",
 "date":"2027-09-10",
@@ -5447,18 +5220,6 @@
 "Bikes"
 ],
 "disc":"Circuit"
-},
-{
-"series":"Formula 1",
-"title":"Spanish Grand Prix",
-"date":"2027-09-10",
-"endDate":"2027-09-12",
-"location":"Madrid, Spain",
-"source_series":"Formula 1",
-"groups":[
-"Cars"
-],
-"disc":"Open-wheel"
 },
 {
 "series":"Formula 2",
@@ -5569,6 +5330,18 @@
 "disc":"Circuit"
 },
 {
+"series":"British Superbikes",
+"title":"Round 9 – TT Circuit Assen",
+"date":"2027-09-17",
+"endDate":"2027-09-19",
+"location":"Assen, Netherlands",
+"source_series":"British Superbikes",
+"groups":[
+"Bikes"
+],
+"disc":"Circuit"
+},
+{
 "series":"British Supersport",
 "title":"Round 9 – TT Circuit Assen",
 "date":"2027-09-17",
@@ -5615,18 +5388,6 @@
 "Cars"
 ],
 "disc":"Tin-tops"
-},
-{
-"series":"British Superbikes",
-"title":"Round 9 – TT Circuit Assen",
-"date":"2027-09-17",
-"endDate":"2027-09-19",
-"location":"Assen, Netherlands",
-"source_series":"British Superbikes",
-"groups":[
-"Bikes"
-],
-"disc":"Circuit"
 },
 {
 "series":"Super GT",
@@ -5690,6 +5451,30 @@
 "disc":"Rally-raid"
 },
 {
+"series":"Formula 1",
+"title":"Azerbaijan Grand Prix",
+"date":"2027-09-24",
+"endDate":"2027-09-26",
+"location":"Baku, Azerbaijan",
+"source_series":"Formula 1",
+"groups":[
+"Cars"
+],
+"disc":"Open-wheel"
+},
+{
+"series":"WorldSSP",
+"title":"Round 10 – Italy",
+"date":"2027-09-24",
+"endDate":"2027-09-26",
+"location":"Cremona Circuit",
+"source_series":"WorldSSP",
+"groups":[
+"Bikes"
+],
+"disc":"Circuit"
+},
+{
 "series":"WorldWCR",
 "title":"Cremona Circuit",
 "date":"2027-09-24",
@@ -5726,18 +5511,6 @@
 "disc":"Enduro"
 },
 {
-"series":"Formula 1",
-"title":"Azerbaijan Grand Prix",
-"date":"2027-09-24",
-"endDate":"2027-09-26",
-"location":"Baku, Azerbaijan",
-"source_series":"Formula 1",
-"groups":[
-"Cars"
-],
-"disc":"Open-wheel"
-},
-{
 "series":"Formula 2",
 "title":"Round 10 – Azerbaijan",
 "date":"2027-09-24",
@@ -5748,18 +5521,6 @@
 "Cars"
 ],
 "disc":"Open-wheel"
-},
-{
-"series":"WorldSSP",
-"title":"Round 10 – Italy",
-"date":"2027-09-24",
-"endDate":"2027-09-26",
-"location":"Cremona Circuit",
-"source_series":"WorldSSP",
-"groups":[
-"Bikes"
-],
-"disc":"Circuit"
 },
 {
 "series":"WorldSBK",
@@ -5870,12 +5631,36 @@
 "disc":"Rally"
 },
 {
+"series":"Formula 1",
+"title":"Turkish Grand Prix",
+"date":"2027-10-01",
+"endDate":"2027-10-03",
+"location":"Istanbul, Türkiye",
+"source_series":"Formula 1",
+"groups":[
+"Cars"
+],
+"disc":"Open-wheel"
+},
+{
 "series":"MotoGP",
 "title":"Portugal GP",
 "date":"2027-10-01",
 "endDate":"2027-10-03",
 "location":"Autódromo Internacional do Algarve, Portugal",
 "source_series":"MotoGP",
+"groups":[
+"Bikes"
+],
+"disc":"Circuit"
+},
+{
+"series":"British Superbikes",
+"title":"Round 10 – Donington Park",
+"date":"2027-10-01",
+"endDate":"2027-10-03",
+"location":"Donington Park, Leicestershire",
+"source_series":"British Superbikes",
 "groups":[
 "Bikes"
 ],
@@ -5894,30 +5679,6 @@
 "disc":"Circuit"
 },
 {
-"series":"GT World Challenge Europe",
-"title":"Hungaroring",
-"date":"2027-10-01",
-"endDate":"2027-10-03",
-"location":"",
-"source_series":"GT World Challenge Europe",
-"groups":[
-"Cars"
-],
-"disc":"Endurance & GT"
-},
-{
-"series":"Formula 1",
-"title":"Turkish Grand Prix",
-"date":"2027-10-01",
-"endDate":"2027-10-03",
-"location":"Istanbul, Türkiye",
-"source_series":"Formula 1",
-"groups":[
-"Cars"
-],
-"disc":"Open-wheel"
-},
-{
 "series":"Formula 2",
 "title":"Round 11 – Türkiye",
 "date":"2027-10-01",
@@ -5930,16 +5691,16 @@
 "disc":"Open-wheel"
 },
 {
-"series":"British Superbikes",
-"title":"Round 10 – Donington Park",
+"series":"GT World Challenge Europe",
+"title":"Hungaroring",
 "date":"2027-10-01",
 "endDate":"2027-10-03",
-"location":"Donington Park, Leicestershire",
-"source_series":"British Superbikes",
+"location":"",
+"source_series":"GT World Challenge Europe",
 "groups":[
-"Bikes"
+"Cars"
 ],
-"disc":"Circuit"
+"disc":"Endurance & GT"
 },
 {
 "series":"FIM Flat Track",
@@ -6002,18 +5763,6 @@
 "disc":"Tin-tops"
 },
 {
-"series":"Hard Enduro",
-"title":"Round 8 – Sea to Sky",
-"date":"2027-10-08",
-"endDate":"2027-10-10",
-"location":"Kemer, Türkiye",
-"source_series":"Hard Enduro",
-"groups":[
-"Bikes"
-],
-"disc":"Enduro"
-},
-{
 "series":"Formula 1",
 "title":"Singapore Grand Prix",
 "date":"2027-10-08",
@@ -6024,6 +5773,18 @@
 "Cars"
 ],
 "disc":"Open-wheel"
+},
+{
+"series":"Hard Enduro",
+"title":"Round 8 – Sea to Sky",
+"date":"2027-10-08",
+"endDate":"2027-10-10",
+"location":"Kemer, Türkiye",
+"source_series":"Hard Enduro",
+"groups":[
+"Bikes"
+],
+"disc":"Enduro"
 },
 {
 "series":"Motocross des Nations",
@@ -6110,30 +5871,6 @@
 "disc":"Circuit"
 },
 {
-"series":"MotoAmerica",
-"title":"Las Vegas Motor Speedway , Nevada",
-"date":"2027-10-15",
-"endDate":"2027-10-17",
-"location":"",
-"source_series":"MotoAmerica",
-"groups":[
-"Bikes"
-],
-"disc":"Circuit"
-},
-{
-"series":"British Supersport",
-"title":"Round 11 – Brands Hatch (finale)",
-"date":"2027-10-15",
-"endDate":"2027-10-17",
-"location":"Brands Hatch, Kent",
-"source_series":"British Supersport",
-"groups":[
-"Bikes"
-],
-"disc":"Circuit"
-},
-{
 "series":"WorldSSP",
 "title":"Round 11 – Portugal",
 "date":"2027-10-15",
@@ -6164,6 +5901,30 @@
 "endDate":"2027-10-17",
 "location":"Brands Hatch, Kent",
 "source_series":"British Superbikes",
+"groups":[
+"Bikes"
+],
+"disc":"Circuit"
+},
+{
+"series":"MotoAmerica",
+"title":"Las Vegas Motor Speedway , Nevada",
+"date":"2027-10-15",
+"endDate":"2027-10-17",
+"location":"",
+"source_series":"MotoAmerica",
+"groups":[
+"Bikes"
+],
+"disc":"Circuit"
+},
+{
+"series":"British Supersport",
+"title":"Round 11 – Brands Hatch (finale)",
+"date":"2027-10-15",
+"endDate":"2027-10-17",
+"location":"Brands Hatch, Kent",
+"source_series":"British Supersport",
 "groups":[
 "Bikes"
 ],
@@ -6255,6 +6016,18 @@
 "disc":"Rally"
 },
 {
+"series":"Formula 1",
+"title":"United States Grand Prix",
+"date":"2027-10-22",
+"endDate":"2027-10-24",
+"location":"Austin, USA",
+"source_series":"Formula 1",
+"groups":[
+"Cars"
+],
+"disc":"Open-wheel"
+},
+{
 "series":"MotoGP",
 "title":"Malaysia GP",
 "date":"2027-10-22",
@@ -6265,6 +6038,18 @@
 "Bikes"
 ],
 "disc":"Circuit"
+},
+{
+"series":"EnduroGP",
+"title":"Round 8 – GP of Greece II",
+"date":"2027-10-22",
+"endDate":"2027-10-24",
+"location":"Loutraki, Greece",
+"source_series":"EnduroGP",
+"groups":[
+"Bikes"
+],
+"disc":"Enduro"
 },
 {
 "series":"Hard Enduro",
@@ -6303,30 +6088,6 @@
 "disc":"Tin-tops"
 },
 {
-"series":"Formula 1",
-"title":"United States Grand Prix",
-"date":"2027-10-22",
-"endDate":"2027-10-24",
-"location":"Austin, USA",
-"source_series":"Formula 1",
-"groups":[
-"Cars"
-],
-"disc":"Open-wheel"
-},
-{
-"series":"EnduroGP",
-"title":"Round 8 – GP of Greece II",
-"date":"2027-10-22",
-"endDate":"2027-10-24",
-"location":"Loutraki, Greece",
-"source_series":"EnduroGP",
-"groups":[
-"Bikes"
-],
-"disc":"Enduro"
-},
-{
 "series":"World Rally-Raid",
 "title":"Rallye du Maroc",
 "date":"2027-10-24",
@@ -6352,12 +6113,36 @@
 "disc":"Tin-tops"
 },
 {
+"series":"Formula 1",
+"title":"Mexico City Grand Prix",
+"date":"2027-10-29",
+"endDate":"2027-10-31",
+"location":"Mexico City, Mexico",
+"source_series":"Formula 1",
+"groups":[
+"Cars"
+],
+"disc":"Open-wheel"
+},
+{
 "series":"MotoGP",
 "title":"Indonesia GP",
 "date":"2027-10-29",
 "endDate":"2027-10-31",
 "location":"Pertamina Mandalika International Circuit, Indonesia",
 "source_series":"MotoGP",
+"groups":[
+"Bikes"
+],
+"disc":"Circuit"
+},
+{
+"series":"WorldSSP",
+"title":"Round 12 – China",
+"date":"2027-10-29",
+"endDate":"2027-10-31",
+"location":"Shanghai International Circuit",
+"source_series":"WorldSSP",
 "groups":[
 "Bikes"
 ],
@@ -6376,18 +6161,6 @@
 "disc":"Speedway"
 },
 {
-"series":"Formula 1",
-"title":"Mexico City Grand Prix",
-"date":"2027-10-29",
-"endDate":"2027-10-31",
-"location":"Mexico City, Mexico",
-"source_series":"Formula 1",
-"groups":[
-"Cars"
-],
-"disc":"Open-wheel"
-},
-{
 "series":"Formula 2",
 "title":"Round 12 – Mexico",
 "date":"2027-10-29",
@@ -6398,18 +6171,6 @@
 "Cars"
 ],
 "disc":"Open-wheel"
-},
-{
-"series":"WorldSSP",
-"title":"Round 12 – China",
-"date":"2027-10-29",
-"endDate":"2027-10-31",
-"location":"Shanghai International Circuit",
-"source_series":"WorldSSP",
-"groups":[
-"Bikes"
-],
-"disc":"Circuit"
 },
 {
 "series":"WorldSBK",
@@ -6472,18 +6233,6 @@
 "disc":"Rally"
 },
 {
-"series":"Supercars",
-"title":"Phillip Island Grand Prix Circuit",
-"date":"2027-11-05",
-"endDate":"2027-11-07",
-"location":"Phillip Island, Victoria",
-"source_series":"Supercars",
-"groups":[
-"Cars"
-],
-"disc":"Tin-tops"
-},
-{
 "series":"Formula 1",
 "title":"São Paulo Grand Prix",
 "date":"2027-11-05",
@@ -6494,6 +6243,18 @@
 "Cars"
 ],
 "disc":"Open-wheel"
+},
+{
+"series":"Supercars",
+"title":"Phillip Island Grand Prix Circuit",
+"date":"2027-11-05",
+"endDate":"2027-11-07",
+"location":"Phillip Island, Victoria",
+"source_series":"Supercars",
+"groups":[
+"Cars"
+],
+"disc":"Tin-tops"
 },
 {
 "series":"FIM Flat Track",

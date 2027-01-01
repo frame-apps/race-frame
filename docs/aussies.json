@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-31T15:59:40Z",
+ "generated": "2027-01-01T15:59:17Z",
  "series": [
   {
    "series": "Formula 1",
@@ -261,29 +261,6 @@
        "pos": 26,
        "pts": "3",
        "last": "Ret (RBR)"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "series": "AMA Supercross",
-   "groups": [
-    "Bikes"
-   ],
-   "disc": "SX",
-   "tables": [
-    {
-     "cls": "",
-     "season": "2026",
-     "source": "Wikipedia",
-     "url": "https://en.wikipedia.org/wiki/2026_AMA_Supercross_Championship",
-     "riders": [
-      {
-       "name": "Hunter Lawrence",
-       "pos": 2,
-       "pts": "346",
-       "last": "P7 (SLC)"
       }
      ]
     }
@@ -733,8 +710,7 @@
  "report": [
   {
    "series": "Formula 1",
-   "status": "ok",
-   "aussies": 1
+   "status": "kept"
   },
   {
    "series": "MotoGP",
@@ -800,7 +776,7 @@
   {
    "series": "AMA Supercross",
    "status": "ok",
-   "aussies": 1
+   "aussies": 0
   },
   {
    "series": "World Supercross",
@@ -890,8 +866,7 @@
   },
   {
    "series": "Formula E",
-   "status": "ok",
-   "aussies": 0
+   "status": "none"
   },
   {
    "series": "IndyCar",

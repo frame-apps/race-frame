@@ -1,271 +1,291 @@
 Formula 1
-  -> ok (115)
+  -> kept (25)
 MotoGP
-  -> ok (520)
+  motogp 2028: HTTP Error 404: Not Found
+  -> ok (44)
 WorldSBK
-  wiki '2026 Superbike World Championship': 24 events
   wiki '2027 Superbike World Championship': 24 events
-  -> ok (48)
-WorldSSP
-  wiki '2026 Supersport World Championship': 24 events
-  wiki search '2027 Supersport World Championship': no match in ['2027 World Rally Championship', '2026 Supersport World Championship', '2027 PDC World Darts Championship', '2025–2027 World Test Championship', '2027 MotoGP World Championship']
+  wiki search '2028 Superbike World Championship': no match in ['2027 MotoGP World Championship', '2027 Formula One World Championship', '2027 MotoAmerica Superbike Championship', "2027 World Women's Handball Championship", '2027 World Rally Championship']
   -> ok (24)
+WorldSSP
+  wiki search '2027 Supersport World Championship': no match in ['2027 World Rally Championship', '2025–2027 World Test Championship', '2026 Supersport World Championship', '2027 PDC World Darts Championship', '2027 MotoGP World Championship']
+  wiki search '2028 Supersport World Championship': no match in ['UEFA Euro 2028', '2027 Formula One World Championship', "2027 World Women's Handball Championship", '2027 Moto2 World Championship', '2027 MotoGP World Championship']
+  -> kept (12)
 WorldSPB
-  wiki '2026 Sportbike World Championship': 16 events
   wiki search '2027 Sportbike World Championship': no match in ['2026 Sportbike World Championship', '2025–2027 World Test Championship', '2027 World Rally Championship', '2027 World Athletics Championships', '2027 PDC World Darts Championship']
-  -> ok (16)
+  wiki search '2028 Sportbike World Championship': no match in ['2027 Formula One World Championship', "2027 World Women's Handball Championship", '2027 Moto2 World Championship', '2027 Moto3 World Championship', '2027 World Rally Championship']
+  -> kept (8)
 WorldWCR
-  wiki '2026 FIM Women's Circuit Racing World Championship': 6 events
   wiki '2027 FIM Women's Circuit Racing World Championship': 6 events
-  -> ok (12)
+  wiki search '2028 FIM Women's Circuit Racing World Championship': no match in ["2027 FIM Women's Circuit Racing World Championship", '2027 MotoGP World Championship', '2026 Formula One World Championship', '2027 Moto3 World Championship', '2027 Moto2 World Championship']
+  wiki search '2028 Women's Circuit Racing World Championship': no match in ["2027 FIM Women's Circuit Racing World Championship", '2027 Formula One World Championship', '2026 Formula One World Championship', '2027 MotoGP World Championship', '2027 Moto3 World Championship']
+  -> ok (6)
 ASBK
-  wiki search '2026 Australian Superbike Championship': no match in ['2026 Superbike World Championship', 'Australian Superbike Championship', '2025 Superbike World Championship', 'Superbike World Championship', 'British Superbike Championship']
-  wiki search '2027 Australian Superbike Championship': no match in []
+  wiki search '2027 Australian Superbike Championship': no match in ['2026 Superbike World Championship', '2027 MotoGP World Championship', '2025–2027 World Test Championship', '2027 Superbike World Championship', '2027 Moto3 World Championship']
+  wiki search '2028 Australian Superbike Championship': no match in ['2027 MotoGP World Championship', '2027 Formula One World Championship', '2027 Moto3 World Championship', '2027 Moto2 World Championship', "2027 World Women's Handball Championship"]
   -> kept (3)
 British Superbikes
-  wiki '2026 British Superbike Championship': 11 events
   wiki search '2027 British Superbike Championship': no match in ['2026 British Superbike Championship', '2027 MotoGP World Championship', '2027 PDC World Darts Championship', '2027 World Rally Championship', '2027 World Aquatics Championships']
-  -> ok (11)
+  wiki search '2028 British Superbike Championship': no match in ['2027 MotoGP World Championship', 'List of Superbike World Championship circuits', '2027 Formula One World Championship', 'Algarve International Circuit', '2027 Moto2 World Championship']
+  -> kept (11)
 MotoAmerica
-  wiki '2026 MotoAmerica Superbike Championship': 9 events
   wiki '2027 MotoAmerica Superbike Championship': 9 events
-  -> ok (18)
+  wiki search '2028 MotoAmerica season': no match in ['2027 MotoAmerica Superbike Championship', '2027 MotoGP World Championship', '2027 Moto3 World Championship', '2027 Moto2 World Championship', 'Pedro Acosta']
+  wiki search '2028 MotoAmerica Superbike Championship': no match in ['2027 MotoAmerica Superbike Championship', '2027 MotoGP World Championship', '2027 Moto3 World Championship', '2027 Moto2 World Championship', 'Grand Prix motorcycle racing']
+  -> ok (9)
 All Japan Road Race
-  wiki '2026 All Japan Road Race Championship': 7 events
-  wiki search '2027 All Japan Road Race Championship': no match in ['2026 All Japan Road Race Championship', '2027 MotoGP World Championship', '2027 Super Formula Championship', '2027 Moto2 World Championship', '2027 Moto3 World Championship']
-  -> ok (7)
+  wiki search '2027 All Japan Road Race Championship': no match in ['2026 All Japan Road Race Championship', '2027 MotoGP World Championship', '2027 Super Formula Championship', '2027 Moto3 World Championship', '2027 Moto2 World Championship']
+  wiki search '2028 All Japan Road Race Championship': no match in ['2027 Moto3 World Championship', '2027 MotoGP World Championship', '2027 Super Formula Championship', '2027 Moto2 World Championship', '2027 Formula One World Championship']
+  -> none (0)
 King of the Baggers
-  wiki search '2026 King of the Baggers season': no match in ['Bagger World Cup', 'MotoAmerica', 'The Lord of the Rings: The Rings of Power', 'MobLand', 'Joey King']
-  wiki search '2026 MotoAmerica King of the Baggers': no match in ['MotoAmerica', 'Bagger World Cup', 'Loris Baz', 'List of 2026 motorsport champions', 'American Motorcyclist Association']
-  wiki search '2026 Mission King of the Baggers': no match in ['List of American films of 2026', 'RoboGobo', 'Deputy chief of mission', '2026 in the United Kingdom', 'Super King Markets']
-  wiki search '2027 King of the Baggers season': no match in ['Bagger World Cup', '2026–2027 El Niño event', '2026–27 Formula E World Championship', "RuPaul's Drag Race season 19", 'List of 2027 albums']
+  wiki search '2027 King of the Baggers season': no match in []
   wiki search '2027 MotoAmerica King of the Baggers': no match in ['Bagger World Cup', '2026–27 Formula E World Championship', 'List of American animated television series', 'List of 2026 motorsport champions', 'I Left My A-Rank Party to Help My Former Students Reach the Dungeon Depths!']
-  wiki search '2027 Mission King of the Baggers': no match in ['List of 2027 albums', 'Gordon Korman', 'Godzilla: King of the Monsters (2019 film)', 'Apollo 11', 'The Lord of the Rings: The Return of the King (video game)']
+  wiki search '2027 Mission King of the Baggers': no match in []
+  wiki search '2028 King of the Baggers season': no match in []
+  wiki search '2028 MotoAmerica King of the Baggers': no match in ['Bogotá', 'List of The Weekly with Charlie Pickering episodes', 'The Socially Distant Sports Bar', 'Disney Television Animation']
+  wiki search '2028 Mission King of the Baggers': no match in []
   -> kept (1)
 Super Hooligans
-  wiki search '2026 Super Hooligan National Championship': no match in ['Football hooliganism', '2005–06 Swiss Super League', '2025 Africa Cup of Nations', 'Pyramids FC', 'Rugby union in Australia']
-  wiki search '2026 Mission Super Hooligan National Championship': no match in []
-  wiki search '2027 Super Hooligan National Championship': no match in []
-  wiki search '2027 Mission Super Hooligan National Championship': no match in []
+  wiki search '2027 Super Hooligan National Championship': no match in ['Oakland Roots SC', 'USL Championship', 'Rugby union in Australia', 'Persib Bandung', 'Chelsea F.C.']
+  wiki search '2027 Mission Super Hooligan National Championship': no match in ['United Premier Soccer League', 'AFC Ajax', 'Rugby union in the United States', 'Donald Tusk', 'List of ended Netflix original programming (2021–2025)']
+  wiki search '2028 Super Hooligan National Championship': no match in ['USL Championship', 'Premier League', 'Real Madrid CF', 'FC Barcelona', 'PAOK FC']
+  wiki search '2028 Mission Super Hooligan National Championship': no match in ['Donald Tusk', 'Kanye West']
   -> none (0)
 Daytona 200
-  wiki search '2026 Daytona 200': no match in ['Daytona 200', '2026 Daytona 500', 'ARCA races at Daytona', '2026 ARCA Menards Series', 'Daytona 500']
   wiki search '2027 Daytona 200': no match in ['2027 Daytona 500', '2027 ARCA Menards Series', '2026 Daytona 500', '2027 NASCAR Truck Series', "2027 NASCAR O'Reilly Auto Parts Series"]
+  wiki search '2028 Daytona 200': no match in ['2027 ARCA Menards Series', 'Phantom Space Corporation', "2027 NASCAR O'Reilly Auto Parts Series", '2027 NASCAR Truck Series', 'Cole Trickle']
   -> kept (1)
 Red Bull Rookies Cup
-  wiki '2026 Red Bull MotoGP Rookies Cup': 14 events
   wiki search '2027 Red Bull MotoGP Rookies Cup': no match in ['2026 Red Bull MotoGP Rookies Cup', '2027 MotoGP World Championship', '2026 MotoGP World Championship', '2027 Moto3 World Championship', 'Red Bull GmbH']
-  -> ok (14)
+  wiki search '2028 Red Bull MotoGP Rookies Cup': no match in ['2027 MotoGP World Championship', 'Pedro Acosta', 'Ai Ogura', 'Fabio Quartararo', '2027 Moto3 World Championship']
+  -> kept (7)
 British Supersport
-  wiki search '2026 British Supersport Championship': no match in []
-  wiki search '2027 British Supersport Championship': no match in ['Scott Ogden', '2026 British Superbike Championship', '2027 World Rally Championship', '2027 World Aquatics Championships', '2027 PDC World Darts Championship']
+  wiki search '2027 British Supersport Championship': no match in ['Scott Ogden', '2026 British Superbike Championship', '2027 World Rally Championship', '2027 World Aquatics Championships', '2027 Moto2 World Championship']
+  wiki search '2028 British Supersport Championship': no match in ['UEFA Euro 2028', 'Nations Championship', '2027 Formula One World Championship', 'The Open Championship', '2027 Moto2 World Championship']
   -> kept (11)
 Isle of Man TT
-  wiki '2026 Isle of Man TT': 1 events
   wiki '2027 Isle of Man TT': 1 events
-  -> ok (2)
+  wiki search '2028 Isle of Man TT': no match in ['2026 in the Isle of Man', '2024 in the Isle of Man', '2025 in the Isle of Man', '2027 in the Isle of Man', '2023 in the Isle of Man']
+  -> ok (1)
 North West 200
-  wiki '2026 North West 200 Races': 0 events
-  wiki search '2027 North West 200': no match in ['2027 NASCAR Truck Series', 'Storm Stacey', 'Solar eclipse of August 2, 2027', 'Avanti West Coast', "2027 NASCAR O'Reilly Auto Parts Series"]
+  wiki search '2027 North West 200': no match in ['2027 NASCAR Truck Series', 'Storm Stacey', 'Solar eclipse of August 2, 2027', 'Avanti West Coast', '2026–27 Australian region cyclone season']
+  wiki search '2028 North West 200': no match in ['2028 Republican Party presidential primaries', '2028 United States House of Representatives elections in Tennessee', 'West Yorkshire mass transit system', '2028 Lebanese general election', "2026 Men's NORCECA Volleyball Championship"]
   -> kept (1)
 Ulster Grand Prix
-  wiki search '2026 Ulster Grand Prix': no match in ['Ulster Grand Prix', 'Grand Prix motorcycle racing', 'List of Grand Prix motorcycle races', 'List of Grand Prix motorcycle racing rider records', '1951 Ulster motorcycle Grand Prix']
-  wiki search '2027 Ulster Grand Prix': no match in ['Ulster Grand Prix', 'Grand Prix motorcycle racing', 'Brendan Dolan', 'Mohammed Ben Sulayem', 'List of Grand Prix motorcycle circuits']
+  wiki search '2027 Ulster Grand Prix': no match in ['Ulster Grand Prix', 'Grand Prix motorcycle racing', 'List of Grand Prix motorcycle racing rider records', '1967 Grand Prix motorcycle racing season', 'List of Grand Prix motorcycle circuits']
+  wiki search '2028 Ulster Grand Prix': no match in ['Grand Prix motorcycle racing', 'Sports broadcasting contracts in the United Kingdom', 'BBC Sport', '2024 in the United Kingdom', '2023 in the United Kingdom']
   -> none (0)
 Macau Grand Prix
-  wiki '2026 Macau Grand Prix': 1 events
-  wiki search '2027 Macau Grand Prix': no match in ['2027 Formula Regional Oceania Trophy', 'Gerrard Xie', 'Yuki Sano', 'Rashid Al Dhaheri', 'Sebastian Wheldon']
-  -> ok (1)
+  wiki search '2027 Macau Grand Prix': no match in ['2027 Formula Regional Oceania Trophy', 'Gerrard Xie', 'Yuki Sano', 'Sebastian Wheldon', 'Rashid Al Dhaheri']
+  wiki search '2028 Macau Grand Prix': no match in []
+  -> none (0)
 AMA Supercross
-  wiki '2026 AMA Supercross Championship': 17 events
   wiki '2027 AMA Supercross Championship': 17 events
-  -> ok (34)
+  wiki search '2028 AMA Supercross Championship': no match in ['2027 AMA Supercross Championship', '2027 FIM Motocross World Championship', 'Snapdragon Stadium', '2027 SuperMotocross World Championship', 'Mercedes-Benz Stadium']
+  wiki search '2028 Monster Energy AMA Supercross Championship': no match in ['2027 AMA Supercross Championship', '2027 FIM Motocross World Championship', '2027 SuperMotocross World Championship', 'Lucas Oil Stadium', 'Joe Gibbs']
+  -> ok (17)
 World Supercross
-  wiki '2026 FIM Supercross World Championship': 5 events
   wiki search '2027 FIM World Supercross Championship': no match in ['2026 FIM Supercross World Championship', '2027 FIM Motocross World Championship', '2026 MotoGP World Championship', '2026 Moto2 World Championship', '2026 FIM Motocross World Championship']
-  wiki search '2027 World Supercross Championship': no match in ['2026 FIM Supercross World Championship', '2026 AMA Supercross Championship', '2027 FIM Motocross World Championship', '2027 AMA Supercross Championship', 'AMA Supercross Championship']
-  -> ok (5)
+  wiki search '2027 World Supercross Championship': no match in ['2026 FIM Supercross World Championship', '2026 AMA Supercross Championship', '2027 FIM Motocross World Championship', '2027 AMA Supercross Championship', "Women's World Chess Championship 2027"]
+  wiki search '2028 FIM World Supercross Championship': no match in ['2027 FIM Motocross World Championship', '2026–2027 FIM Sand Races World Championship', 'World Chess Championship 2026', '2026 Formula One World Championship', '2026 World Artistic Gymnastics Championships']
+  wiki search '2028 World Supercross Championship': no match in ['2027 FIM Motocross World Championship', 'World Chess Championship 2026', '2026 Formula One World Championship', '2026 World Artistic Gymnastics Championships', 'FIFA World Cup']
+  -> none (0)
 Australian Supercross
-  wiki search '2026 Australian Supercross Championship': no match in ['2026 FIM Supercross World Championship', 'Australian Supercross Championship', 'AMA Supercross Championship', '2026 FIM Motocross World Championship', 'SuperMotocross World Championship']
   wiki search '2027 Australian Supercross Championship': no match in ['2026 FIM Supercross World Championship', '2027 FIM Motocross World Championship', 'AMA Supercross Championship', 'PDC World Darts Championship', 'SuperMotocross World Championship']
+  wiki search '2028 Australian Supercross Championship': no match in ['2027 FIM Motocross World Championship', 'Boost Mobile (Australia)', "Men's World Floorball Championship", '2026 Formula One World Championship', 'Formula One']
   -> none (0)
 AMA Pro Motocross
-  wiki search '2026 AMA Pro Motocross Championship': no match in ['2026 AMA National Motocross Championship', 'AMA Motocross Championship', '2026 SuperMotocross World Championship', '2026 AMA Supercross Championship', 'AMA Supercross Championship']
-  wiki '2026 AMA National Motocross Championship': 11 events
   wiki search '2027 AMA Pro Motocross Championship': no match in ['2026 AMA National Motocross Championship', '2027 FIM Motocross World Championship', '2026 SuperMotocross World Championship', 'AMA Supercross Championship', '2027 SuperMotocross World Championship']
   wiki search '2027 AMA Motocross Championship': no match in ['2026 AMA National Motocross Championship', '2027 SuperMotocross World Championship', '2027 FIM Motocross World Championship', '2026 SuperMotocross World Championship', 'AMA Supercross Championship']
-  -> ok (11)
+  wiki search '2028 AMA Pro Motocross Championship': no match in ['2027 FIM Motocross World Championship', '2027 SuperMotocross World Championship', '2027 AMA Supercross Championship', 'NBC Sports', 'Sports broadcasting contracts in the United States']
+  wiki search '2028 AMA Motocross Championship': no match in ['2027 FIM Motocross World Championship', '2027 SuperMotocross World Championship', 'Supermoto', '2027 AMA Supercross Championship', 'NBC Sports']
+  -> kept (11)
 MXGP
-  wiki '2026 FIM Motocross World Championship': 19 events
   wiki '2027 FIM Motocross World Championship': 20 events
-  -> ok (39)
+  wiki search '2028 FIM Motocross World Championship': no match in ['2027 FIM Motocross World Championship', '2027 MotoGP World Championship', '2027 Moto3 World Championship', '2027 Moto2 World Championship', 'Motocross of Nations']
+  -> ok (20)
 AUSMX
-  wiki search '2026 AUSMX Championship': no match in ['Australian Motocross Championship']
-  wiki search '2026 Australian Motocross Championship': no match in []
-  wiki '2026 ProMX Championship': 8 events
   wiki search '2027 AUSMX Championship': no match in ['Australian Motocross Championship']
   wiki search '2027 Australian Motocross Championship': no match in []
   wiki search '2027 ProMX Championship': no match in ['2026 ProMX Championship', '2027 IMSA SportsCar Championship', '2027 FIM Motocross World Championship', 'Australian Motocross Championship', '2026–27 Liga MX season']
-  -> ok (8)
+  wiki search '2028 AUSMX Championship': no match in []
+  wiki search '2028 Australian Motocross Championship': no match in ['2027 FIM Motocross World Championship', 'Motocross of Nations', '2027 Formula One World Championship', '2027 Moto2 World Championship', '2027 Moto3 World Championship']
+  wiki search '2028 ProMX Championship': no match in ['2027 FIM Motocross World Championship', '2027 IMSA SportsCar Championship', '2027 New Zealand Motocross Championship', 'Connor Zilisch', 'Dennis Sanchez (soccer)']
+  -> kept (8)
 Motocross des Nations
-  wiki '2026 Motocross des Nations': 0 events
-  wiki search '2027 Motocross des Nations': no match in ['Motocross of Nations', '2027 FIM Motocross World Championship', '2026 Motocross des Nations', '2026 FIM Motocross World Championship', 'Calvin Vlaanderen']
+  wiki search '2027 Motocross des Nations': no match in []
+  wiki search '2028 Motocross des Nations': no match in ['Motocross of Nations', '2027 FIM Motocross World Championship', 'Supermoto', "2027 World Women's Handball Championship", 'Flag football']
   -> kept (1)
 SMX World Championship
-  wiki '2026 SuperMotocross World Championship': 17 events
   wiki '2027 SuperMotocross World Championship': 17 events
-  -> ok (34)
+  wiki search '2028 SuperMotocross World Championship': no match in ['2027 FIM Motocross World Championship', '2027 MotoGP World Championship', '2027 Formula One World Championship', '2027 SuperMotocross World Championship', '2027 World Rally Championship']
+  -> ok (17)
 Dakar Rally
-  wiki '2026 Dakar Rally': 1 events
   wiki '2027 Dakar Rally': 1 events
-  -> ok (2)
+  wiki search '2028 Dakar Rally': no match in ['2027 Dakar Rally', 'Dakar Rally', 'Sport in the Arab World', 'Saudi Automobile and Motorcycle Federation', 'Robby Gordon']
+  -> ok (1)
 World Rally-Raid
-  wiki '2026 World Rally-Raid Championship': 5 events
   wiki '2027 Rally-Raid World Championship': 5 events
-  -> ok (10)
+  wiki search '2028 World Rally-Raid Championship': no match in ['2027 World Rally Championship', '2027 Dakar Rally', '2027 Formula One World Championship', '2027 Rally-Raid World Championship', 'Dakar Rally']
+  -> ok (5)
 EnduroGP
-  wiki '2026 FIM Enduro World Championship': 7 events
-  wiki search '2027 Enduro World Championship': no match in ['2027 MotoGP World Championship', '2026 FIM Enduro World Championship', '2026 MotoGP World Championship', "Women's World Chess Championship 2027", '2027 IMSA SportsCar Championship']
-  wiki search '2027 FIM Enduro World Championship': no match in ['2026 FIM Enduro World Championship', '2027 MotoGP World Championship', '2026 MotoGP World Championship', '2026 Moto2 World Championship', '2026–2027 FIM Sand Races World Championship']
-  -> ok (7)
+  wiki search '2027 Enduro World Championship': no match in ['2027 MotoGP World Championship', '2026 FIM Enduro World Championship', '2026 MotoGP World Championship', "Women's World Chess Championship 2027", '2026 Formula One World Championship']
+  wiki search '2027 FIM Enduro World Championship': no match in []
+  wiki search '2028 Enduro World Championship': no match in []
+  wiki search '2028 FIM Enduro World Championship': no match in ['2027 MotoGP World Championship', 'Grand Prix motorcycle racing', '2026–2027 FIM Sand Races World Championship', 'FIM Supermoto World Championship', 'World Chess Championship 2026']
+  -> kept (8)
 Hard Enduro
-  wiki search '2026 FIM Hard Enduro World Championship': no match in []
-  wiki search '2026 Hard Enduro World Championship': no match in ['FIM Hard Enduro World Championship', 'World Chess Championship 2026', '2026 PDC World Darts Championship', '2026 Formula One World Championship', 'FIM Enduro World Championship']
-  wiki search '2027 FIM Hard Enduro World Championship': no match in ["FIM Women's Circuit Racing World Championship", 'Grand Prix motorcycle racing', 'FIM Sand Races World Championship', 'Graham Jarvis (motorcyclist)', '2026 Formula One World Championship']
+  wiki search '2027 FIM Hard Enduro World Championship': no match in ["FIM Women's Circuit Racing World Championship", 'FIM Sand Races World Championship', 'Grand Prix motorcycle racing', 'Graham Jarvis (motorcyclist)', '2026 Formula One World Championship']
   wiki search '2027 Hard Enduro World Championship': no match in ['2026 Formula One World Championship', 'Graham Jarvis (motorcyclist)', 'PDC World Darts Championship', 'World Test Championship', 'World Chess Championship 2026']
+  wiki search '2028 FIM Hard Enduro World Championship': no match in ['Grand Prix motorcycle racing', '2026 Formula One World Championship', 'FIM Supermoto World Championship', 'World Chess Championship 2026', 'Supermoto']
+  wiki search '2028 Hard Enduro World Championship': no match in ['2026 Formula One World Championship', "Men's World Floorball Championship", 'World Chess Championship 2026', 'FIFA World Cup', 'Formula One']
   -> kept (9)
 ISDE
-  wiki search '2026 International Six Days Enduro': no match in ['International Six Days Enduro', 'Deaths in 2026', 'Josep García', 'Andrea Verona', '2026 FIFA World Cup']
-  wiki search '2027 International Six Days Enduro': no match in ['2016 International V8 Supercars Championship', 'Cricket World Cup', '2026 MotoGP World Championship', 'PDC World Darts Championship', "ICC Women's Champions Trophy"]
+  wiki search '2027 International Six Days Enduro': no match in ['2016 International V8 Supercars Championship', '2026 MotoGP World Championship', 'Cricket World Cup', 'PDC World Darts Championship', 'Broc Feeney']
+  wiki search '2028 International Six Days Enduro': no match in ['Club World Cup (rugby union)', "Men's World Floorball Championship", 'Broc Feeney', 'Formula One', "ICC Women's Champions Trophy"]
   -> none (0)
 AMA EnduroCross
-  wiki search '2026 AMA EnduroCross Championship': no match in ['AMA Supercross Championship', 'American Motorcyclist Association', '2026 FIM Motocross World Championship', 'SuperMotocross World Championship', 'List of motorsport championships']
-  wiki search '2026 EnduroCross': no match in ['2026 FIM Enduro World Championship', '2026 MotoGP World Championship', 'World Chess Championship 2026', '2026 FIFA World Cup', '2026 FIA World Endurance Championship']
   wiki search '2027 AMA EnduroCross Championship': no match in ['AMA Supercross Championship', '2026 FIM Motocross World Championship', 'List of motorsport championships', 'SuperMotocross World Championship', 'Beta (motorcycle manufacturer)']
-  wiki search '2027 EnduroCross': no match in ['2027 MotoGP World Championship', '2026 FIM Enduro World Championship', "Women's World Chess Championship 2027", '2027 Michelin Pilot Challenge', 'Beta (motorcycle manufacturer)']
+  wiki search '2027 EnduroCross': no match in ['2027 MotoGP World Championship', '2026 FIM Enduro World Championship', '2027 Michelin Pilot Challenge', "Women's World Chess Championship 2027", 'Beta (motorcycle manufacturer)']
+  wiki search '2028 AMA EnduroCross Championship': no match in ['Supermoto', '2024 World Athletics Indoor Championships', '2021 World Athletics Relays']
+  wiki search '2028 EnduroCross': no match in ['2027 MotoGP World Championship', "Women's T20 World Cup", "Men's World Floorball Championship", '2026 World Athletics Cross Country Championships', 'Club World Cup (rugby union)']
   -> none (0)
 SuperEnduro
-  wiki search '2026–27 FIM SuperEnduro World Championship': no match in ['2027 MotoGP World Championship', '2026 FIM Motocross World Championship', '2026 MotoGP World Championship', 'FIM Endurance World Championship', "2026 FIM Women's Circuit Racing World Championship"]
-  wiki search '2026 FIM SuperEnduro World Championship': no match in ['FIM Enduro World Championship', 'FIM Hard Enduro World Championship', '2026 FIM Motocross World Championship', '2027 MotoGP World Championship', '2026 FIM Supercross World Championship']
-  wiki search '2026 SuperEnduro World Championship': no match in ['FIM Enduro World Championship', '2027 MotoGP World Championship', '2026 Formula One World Championship', '2026 PDC World Darts Championship', '2026 World Rally Championship']
   wiki search '2027–28 FIM SuperEnduro World Championship': no match in ['2027 MotoGP World Championship', '2026 MotoGP World Championship', "FIM Women's Circuit Racing World Championship", '2026 FIM Motocross World Championship', "2026 FIM Women's Circuit Racing World Championship"]
   wiki search '2027 FIM SuperEnduro World Championship': no match in ['2027 MotoGP World Championship', '2026 MotoGP World Championship', "FIM Women's Circuit Racing World Championship", '2026 FIM Motocross World Championship', 'FIM Sand Races World Championship']
-  wiki search '2027 SuperEnduro World Championship': no match in ['2027 MotoGP World Championship', '2026 Formula One World Championship', '2026 MotoGP World Championship', 'PDC World Darts Championship', 'World Test Championship']
+  wiki search '2027 SuperEnduro World Championship': no match in ['2027 MotoGP World Championship', '2026 MotoGP World Championship', '2026 Formula One World Championship', 'World Test Championship', '2026 World Rally Championship']
+  wiki search '2028–29 FIM SuperEnduro World Championship': no match in ['2027 MotoGP World Championship', '2026 Formula One World Championship', 'Grand Prix motorcycle racing', "2026 Men's T20 World Cup", "2026 Sitting Volleyball World Championships – Women's event"]
+  wiki search '2028 FIM SuperEnduro World Championship': no match in ['2027 MotoGP World Championship', 'FIM Supermoto World Championship', 'Grand Prix motorcycle racing', '2026 Formula One World Championship', "2026 Men's T20 World Cup"]
+  wiki search '2028 SuperEnduro World Championship': no match in ['2027 MotoGP World Championship', '2026 Formula One World Championship', "Men's World Floorball Championship", 'FIFA World Cup', 'Formula One']
   -> kept (6)
 Speedway GP
-  wiki '2026 Speedway Grand Prix': 10 events
   wiki '2027 Speedway Grand Prix': 10 events
-  -> ok (20)
+  wiki search '2028 Speedway Grand Prix': no match in ['2027 Formula One World Championship', '2027 Speedway Grand Prix Qualification', '2027 MotoGP World Championship', 'Grand Prix motorcycle racing', '2027 Moto3 World Championship']
+  -> ok (10)
 Speedway of Nations
-  wiki '2026 Speedway of Nations 2': 1 events
-  wiki search '2027 Speedway of Nations': no match in ['2025 Speedway of Nations', '2027 Formula One World Championship', "2027 FIFA Women's World Cup", 'Dan Bewley', '2027 in sports']
-  -> ok (1)
+  wiki search '2027 Speedway of Nations': no match in ['2025 Speedway of Nations', '2027 Formula One World Championship', 'Dan Bewley', "2027 FIFA Women's World Cup", '2026 Speedway of Nations 2']
+  wiki search '2028 Speedway of Nations': no match in ["2026 European Women's Handball Championship", "Men's T20 World Cup", 'Motocross of Nations', '2027 PDC World Darts Championship', '2027 Formula One World Championship']
+  -> kept (1)
 TrialGP
-  wiki search '2026 FIM Trial World Championship': no match in ['FIM Trial World Championship', "FIM Women's Circuit Racing World Championship", 'FIM Endurance World Championship', 'Rally-Raid World Championship', 'FIM Sand Races World Championship']
-  wiki search '2026 Trial World Championship': no match in ['FIM Trial World Championship', '2026 in sports', '2026 UCI Road World Championships', '2026 World Rugby Junior World Championship', "2026 UCI Road World Championships – Men's time trial"]
-  wiki search '2027 FIM Trial World Championship': no match in ["FIM Women's Circuit Racing World Championship", 'FIM Sand Races World Championship', 'Grand Prix motorcycle racing', 'Graham Jarvis (motorcyclist)', '2026 UCI Road World Championships']
-  wiki search '2027 Trial World Championship': no match in ['2027', '2027 IIHF World Championship Division I', '2027 IIHF World Championship Division III', "2027 Men's Ice Hockey World Championships", '2027 IIHF World Championship Division II']
+  wiki search '2027 FIM Trial World Championship': no match in []
+  wiki search '2027 Trial World Championship': no match in ['2027', '2027 IIHF World Championship Division I', '2027 IIHF World Championship Division III', '2027 IIHF World Championship Division II', "2027 Men's Ice Hockey World Championships"]
+  wiki search '2028 FIM Trial World Championship': no match in ['FIM Supermoto World Championship', 'Grand Prix motorcycle racing', 'Motocross of Nations', 'List of world sports championships', '2026 in sports']
+  wiki search '2028 Trial World Championship': no match in ["Men's World Floorball Championship", "2027 Women's Ice Hockey World Championships", "2027 Men's Ice Hockey World Championships", '2027 IIHF World Championship Division I', 'UCI Road World Championships']
   -> kept (9)
 X-Trial
-  wiki search '2026 FIM X-Trial World Championship': no match in ['FIM Trial World Championship', 'Fédération Internationale de Motocyclisme', "FIM Women's Circuit Racing World Championship", 'FIM Supercross World Championship', 'Rally-Raid World Championship']
-  wiki search '2026 X-Trial World Championship': no match in ['FIM Trial World Championship', '2026 in sports', 'PDC World Darts Championship', 'Marcus Blaze', 'Marie Schreiber']
-  wiki search '2027 FIM X-Trial World Championship': no match in ["FIM Women's Circuit Racing World Championship", 'Grand Prix motorcycle racing', 'List of motorsport championships', 'SuperMotocross World Championship', '2026 in sports']
-  wiki search '2027 X-Trial World Championship': no match in ['PDC World Darts Championship', 'Benjamín Noval (cyclist, born 2008)', 'Marie Schreiber', 'UCI Cycling World Championships', 'List of career achievements by Wout van Aert']
-  -> kept (7)
+  wiki search '2027 FIM X-Trial World Championship': no match in ["FIM Women's Circuit Racing World Championship", 'Fédération Internationale de Motocyclisme', 'Grand Prix motorcycle racing', 'List of motorsport championships', 'SuperMotocross World Championship']
+  wiki search '2027 X-Trial World Championship': no match in ['Benjamín Noval (cyclist, born 2008)', 'PDC World Darts Championship', 'Marie Schreiber', 'Zoe Bäckstedt', 'List of career achievements by Wout van Aert']
+  wiki search '2028 FIM X-Trial World Championship': no match in ['Grand Prix motorcycle racing', 'Motocross of Nations', 'List of world sports championships', '2026 in sports', 'Circuito de Navarra']
+  wiki search '2028 X-Trial World Championship': no match in ['2026 WXV', 'Formula One', 'Ice Hockey World Championships', 'Sailing World Championships', 'WXV Global Series']
+  -> kept (6)
 American Flat Track
-  wiki search '2026 American Flat Track season': no match in ['American Flat Track', 'Blood on the Flat Track', 'Six Flags America', "Women's Flat Track Derby Association", '2026 Abu Dhabi Grand Prix']
-  wiki search '2026 AMA Grand National Championship': no match in ['AMA Supercross Championship', '2026 FIM Motocross World Championship', 'American Flat Track', 'Mert Lawwill', 'List of motorsport championships']
   wiki search '2027 American Flat Track season': no match in ['2027 ARCA Menards Series East', '2027 FIA World Endurance Championship', "2027 FIFA Women's World Cup", 'The Red Mile', 'List of British flat horse races']
-  wiki search '2027 AMA Grand National Championship': no match in ['AMA Supercross Championship', '2027 FIM Motocross World Championship', 'SuperMotocross World Championship', 'RJ Hampshire', 'List of motorsport championships']
+  wiki search '2027 AMA Grand National Championship': no match in ['AMA Supercross Championship', '2027 FIM Motocross World Championship', 'List of rider deaths in motorcycle racing', 'List of motorsport championships', '2026 FIM Motocross World Championship']
+  wiki search '2028 American Flat Track season': no match in ['Sports in Oklahoma City', 'The Americas (TV series)', 'Supermoto', 'Connor Zilisch', 'Sports in Sacramento, California']
+  wiki search '2028 AMA Grand National Championship': no match in ['2027 FIM Motocross World Championship', 'Fédération Internationale des Sociétés Magiques', 'Snapdragon Stadium', 'Road Atlanta', 'Mercedes-Benz Stadium']
   -> kept (16)
 Australian Off Road
-  wiki search '2026 Australian Off Road Championship': no match in ['2026 MotoGP World Championship', '2026 World Athletics Road Running Championships', '2026 F4 Spanish Championship', '2026 Formula One World Championship', '2026 World Rally Championship']
-  wiki search '2026 Motorsport Australia Off Road Championship': no match in []
-  wiki search '2027 Australian Off Road Championship': no match in ['2027 PDC World Darts Championship', "2027 World Men's Handball Championship", '2027 Rugby World Cup', 'UFC Fight Night: Salkilld vs. Saint Denis', '2027']
-  wiki search '2027 Motorsport Australia Off Road Championship': no match in ['List of motorsport championships', '2026 World Rally Championship', '2026 MotoGP World Championship', 'Sydney Motorsport Park', 'List of 2026 motorsport champions']
+  wiki search '2027 Australian Off Road Championship': no match in ['2027 PDC World Darts Championship', '2027', "2027 World Men's Handball Championship", 'UFC Fight Night: Salkilld vs. Saint Denis', '2027 Rugby World Cup']
+  wiki search '2027 Motorsport Australia Off Road Championship': no match in ['List of motorsport championships', '2026 MotoGP World Championship', '2026 World Rally Championship', 'Sydney Motorsport Park', 'List of 2026 motorsport champions']
+  wiki search '2028 Australian Off Road Championship': no match in ['Gairo Voro', "2026 European Women's Handball Championship", "Volleyball at the 2028 Summer Olympics – Men's qualification", '2028 Summer Olympics', "Men's World Floorball Championship"]
+  wiki search '2028 Motorsport Australia Off Road Championship': no match in ['2026 Formula One World Championship', 'Oscar Piastri', 'The Bend Motorsport Park', '2028 Summer Olympics', 'Supercars Championship']
   -> kept (5)
 FIM Flat Track
-  wiki search '2026 FIM Flat Track World Championship': no match in ['FIM Long Track World Championship', "FIM Women's Circuit Racing World Championship", 'FIM Endurance World Championship', 'FIM Supercross World Championship', 'Rally-Raid World Championship']
-  wiki search '2027 FIM Flat Track World Championship': no match in ["FIM Women's Circuit Racing World Championship", 'FIM Sand Races World Championship', 'Grand Prix motorcycle racing', 'List of motorsport championships', 'SuperMotocross World Championship']
+  wiki search '2027 FIM Flat Track World Championship': no match in ['FIM Sand Races World Championship', "FIM Women's Circuit Racing World Championship", 'Grand Prix motorcycle racing', 'List of motorsport championships', '2024 in speedway']
+  wiki search '2028 FIM Flat Track World Championship': no match in ['FIM Supermoto World Championship', 'Supermoto', 'Grand Prix motorcycle racing', 'Motocross of Nations', 'Circuit de Barcelona-Catalunya']
   -> kept (8)
 Formula 2
-  wiki '2026 Formula 2 Championship': 14 events
-  wiki search '2027 FIA Formula 2 Championship': no match in ['2027 FIA Formula 3 Championship', '2027 Formula 2 Championship', '2017 Formula 2 Championship', '2027 Formula Regional European Championship', '2027 Formula One World Championship']
-  -> ok (14)
+  wiki search '2027 FIA Formula 2 Championship': no match in ['2027 FIA Formula 3 Championship', '2027 Formula 2 Championship', '2017 Formula 2 Championship', '2026 Formula 2 Championship', '2027 Formula Regional European Championship']
+  wiki search '2028 FIA Formula 2 Championship': no match in ['2027 Formula 2 Championship', '2027 FIA Formula 3 Championship', '2027 Formula One World Championship', '2027 Formula Regional European Championship', '2026 Formula One World Championship']
+  -> kept (14)
 Formula 3
-  wiki '2026 FIA Formula 3 Championship': 9 events
   wiki '2027 FIA Formula 3 Championship': 10 events
-  -> ok (19)
+  wiki search '2028 FIA Formula 3 Championship': no match in ['2027 FIA Formula 3 Championship', '2027 Formula One World Championship', '2027 Formula 2 Championship', '2027 Formula Regional European Championship', '2026 Formula One World Championship']
+  -> ok (10)
 Formula E
-  wiki '2026–27 Formula E World Championship': 21 events
-  wiki search '2027–28 Formula E World Championship': no match in ['2026–27 Formula E World Championship', '2027 Formula One World Championship', '2027 Formula Regional European Championship', '2027 Formula 2 Championship', '2025–2027 World Test Championship']
-  -> ok (21)
+  wiki search '2027–28 Formula E World Championship': no match in ['2026–27 Formula E World Championship', '2027 Formula One World Championship', '2027 Formula 2 Championship', '2025–2027 World Test Championship', '2027 Formula Regional European Championship']
+  wiki search '2028–29 Formula E World Championship': no match in ['2027 Formula One World Championship', '2026 Formula One World Championship', '2027 Formula Regional European Championship', '2027 Formula 2 Championship', '2027 World Rally Championship']
+  -> ok (1)
 IndyCar
-  wiki '2026 IndyCar Series': 18 events
   wiki '2027 IndyCar Series': 18 events
-  -> ok (36)
-Super Formula
-  wiki '2026 Super Formula Championship': 12 events
-  wiki '2027 Super Formula Championship': 7 events
-  -> ok (19)
-WEC
-  wiki '2026 FIA World Endurance Championship': 11 events
-  wiki '2027 FIA World Endurance Championship': 10 events
-  -> ok (21)
-IMSA
-  wiki '2026 IMSA SportsCar Championship': 11 events
-  wiki '2027 IMSA SportsCar Championship': 11 events
-  -> ok (22)
-GT World Challenge Europe
-  wiki '2026 GT World Challenge Europe': 10 events
-  wiki '2027 GT World Challenge Europe': 10 events
-  -> ok (20)
-Super GT
-  wiki '2026 Super GT Series': 9 events
-  wiki '2027 Super GT Series': 9 events
+  wiki search '2028 IndyCar Series': no match in ['2027 IndyCar Series', '2026 IndyCar Series', 'Dallara IR-28', 'IndyCar Series', '2027 Indianapolis 500']
   -> ok (18)
-Supercars
-  wiki '2026 Supercars Championship': 14 events
-  wiki '2027 Supercars Championship': 14 events
-  -> ok (28)
-NASCAR Cup
-  wiki '2026 NASCAR Cup Series': 39 events
-  wiki '2027 NASCAR Cup Series': 39 events
-  -> ok (78)
-BTCC
-  wiki '2026 British Touring Car Championship': 10 events
-  wiki '2027 British Touring Car Championship': 10 events
-  -> ok (20)
-DTM
-  wiki '2026 Deutsche Tourenwagen Masters': 8 events
-  wiki '2027 Deutsche Tourenwagen Masters': 8 events
-  -> ok (16)
-WRC
-  wiki '2026 World Rally Championship': 13 events
-  wiki '2027 World Rally Championship': 15 events
-  -> ok (28)
-European Rallycross
-  wiki '2026 FIA European Rallycross Championship': 7 events
-  wiki search '2027 FIA European Rallycross Championship': no match in ['2026 FIA European Rallycross Championship', 'FIA European Rallycross Championship', '2025 FIA World Rallycross Championship', '2026 FIA Rallycross World Cup', 'List of motor racing circuits by FIA grade']
+Super Formula
+  wiki '2027 Super Formula Championship': 7 events
+  wiki search '2028 Super Formula Championship': no match in ['2027 Formula One World Championship', '2027 Super Formula Championship', '2027 Formula 2 Championship', '2027 Formula Regional European Championship', '2027 Formula Regional Japanese Championship']
   -> ok (7)
+WEC
+  wiki '2027 FIA World Endurance Championship': 10 events
+  wiki search '2028 FIA World Endurance Championship': no match in ['2025 FIA World Endurance Championship', '2027 FIA World Endurance Championship', '2027 World Rally Championship', '2027 Formula One World Championship', '2027 Formula 2 Championship']
+  -> ok (10)
+IMSA
+  wiki '2027 IMSA SportsCar Championship': 11 events
+  wiki search '2028 IMSA SportsCar Championship': no match in ['2027 IMSA SportsCar Championship', 'Le Mans Prototype', 'Ford GT41', '2027 FIA World Endurance Championship', '2027 Michelin Pilot Challenge']
+  -> ok (11)
+GT World Challenge Europe
+  wiki '2027 GT World Challenge Europe': 10 events
+  wiki search '2028 GT World Challenge Europe': no match in ['2027 GT World Challenge Europe', '2027 GT World Challenge Europe Endurance Cup', '2027 Intercontinental GT Challenge', '2027 GT World Challenge America', '2027 GT World Challenge Europe Sprint Cup']
+  -> ok (10)
+Super GT
+  wiki '2027 Super GT Series': 9 events
+  wiki search '2028 Super GT Series': no match in []
+  -> ok (9)
+Supercars
+  wiki '2027 Supercars Championship': 14 events
+  wiki search '2028 Supercars Championship': no match in []
+  -> ok (14)
+NASCAR Cup
+  wiki '2027 NASCAR Cup Series': 39 events
+  wiki search '2028 NASCAR Cup Series': no match in []
+  -> ok (39)
+BTCC
+  wiki '2027 British Touring Car Championship': 10 events
+  wiki search '2028 British Touring Car Championship': no match in []
+  -> ok (10)
+DTM
+  wiki '2027 Deutsche Tourenwagen Masters': 8 events
+  wiki search '2028 Deutsche Tourenwagen Masters': no match in []
+  -> ok (8)
+WRC
+  wiki '2027 World Rally Championship': 15 events
+  wiki search '2028 World Rally Championship': no match in []
+  -> ok (15)
+European Rallycross
+  wiki search '2027 FIA European Rallycross Championship': no match in []
+  wiki search '2028 FIA European Rallycross Championship': no match in []
+  -> none (0)
 
-Wrote 516 events; 38/56 series refreshed.
+Wrote 496 events; 24/56 series refreshed.
 Series with no upcoming events (9): All Japan Road Race, Super Hooligans, Ulster Grand Prix, Macau Grand Prix, World Supercross, Australian Supercross, ISDE, AMA EnduroCross, European Rallycross
+  kept  Formula 1  
+  kept  WorldSSP  
+  kept  WorldSPB  
   kept  ASBK  
+  kept  British Superbikes  
+  none  All Japan Road Race  
   kept  King of the Baggers  
   none  Super Hooligans  
   kept  Daytona 200  
+  kept  Red Bull Rookies Cup  
   kept  British Supersport  
   kept  North West 200  
   none  Ulster Grand Prix  
+  none  Macau Grand Prix  
+  none  World Supercross  
   none  Australian Supercross  
+  kept  AMA Pro Motocross  
+  kept  AUSMX  
   kept  Motocross des Nations  
+  kept  EnduroGP  
   kept  Hard Enduro  
   none  ISDE  
   none  AMA EnduroCross  
   kept  SuperEnduro  
+  kept  Speedway of Nations  
   kept  TrialGP  
   kept  X-Trial  
   kept  American Flat Track  
   kept  Australian Off Road  
   kept  FIM Flat Track  
+  kept  Formula 2  
+  none  European Rallycross  

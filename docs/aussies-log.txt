@@ -1,12 +1,16 @@
 Formula 1
-  -> 1 Aussies
+  kept previous
 MotoGP
   motogp api: HTTP Error 410: Gone; using Wikipedia
+  '2027 MotoGP World Championship': 0 standings tables, 0 Aussie rows
   '2026 MotoGP World Championship': 1 standings tables, 1 Aussie rows
+  '2027 Moto2 World Championship': 0 standings tables, 0 Aussie rows
   '2026 Moto2 World Championship': 1 standings tables, 2 Aussie rows
+  '2027 Moto3 World Championship': 0 standings tables, 0 Aussie rows
   '2026 Moto3 World Championship': 1 standings tables, 1 Aussie rows
   -> 4 Aussies
 WorldSBK
+  '2027 Superbike World Championship': 0 standings tables, 0 Aussie rows
   '2026 Superbike World Championship': 1 standings tables, 1 Aussie rows
   -> 1 Aussies
 WorldSSP
@@ -16,6 +20,8 @@ WorldSPB
   '2026 Sportbike World Championship': 1 standings tables, 2 Aussie rows
   -> 2 Aussies
 WorldWCR
+  '2027 FIM Women's Circuit Racing World Championship': 0 standings tables, 0 Aussie rows
+  '2027 FIM Women's Circuit Racing World Championship': 0 standings tables, 0 Aussie rows
   '2026 FIM Women's Circuit Racing World Championship': 1 standings tables, 1 Aussie rows
   -> 1 Aussies
 ASBK
@@ -23,6 +29,8 @@ British Superbikes
   '2026 British Superbike Championship': 1 standings tables, 3 Aussie rows
   -> 3 Aussies
 MotoAmerica
+  '2027 MotoAmerica Superbike Championship': 0 standings tables, 0 Aussie rows
+  '2027 MotoAmerica Superbike Championship': 0 standings tables, 0 Aussie rows
   '2026 MotoAmerica Superbike Championship': 2 standings tables, 0 Aussie rows
   -> 0 Aussies
 All Japan Road Race
@@ -35,8 +43,8 @@ Red Bull Rookies Cup
   -> 1 Aussies
 British Supersport
 AMA Supercross
-  '2026 AMA Supercross Championship': 3 standings tables, 3 Aussie rows
-  -> 1 Aussies
+  '2027 AMA Supercross Championship': 3 standings tables, 0 Aussie rows
+  -> 0 Aussies
 World Supercross
   '2026 FIM Supercross World Championship': 2 standings tables, 0 Aussie rows
   -> 0 Aussies
@@ -45,12 +53,14 @@ AMA Pro Motocross
   '2026 AMA National Motocross Championship': 2 standings tables, 9 Aussie rows
   -> 6 Aussies
 MXGP
+  '2027 FIM Motocross World Championship': 0 standings tables, 0 Aussie rows
   '2026 FIM Motocross World Championship': 2 standings tables, 9 Aussie rows
   -> 4 Aussies
 AUSMX
   '2026 ProMX Championship': 2 standings tables, 78 Aussie rows
   -> 5 Aussies
 SMX World Championship
+  '2027 SuperMotocross World Championship': 0 standings tables, 0 Aussie rows
   '2026 SuperMotocross World Championship': 2 standings tables, 3 Aussie rows
   -> 2 Aussies
 World Rally-Raid
@@ -63,6 +73,7 @@ Hard Enduro
 AMA EnduroCross
 SuperEnduro
 Speedway GP
+  '2027 Speedway Grand Prix': 0 standings tables, 0 Aussie rows
   '2026 Speedway Grand Prix': 1 standings tables, 3 Aussie rows
   -> 3 Aussies
 TrialGP
@@ -74,43 +85,53 @@ Formula 2
   '2026 Formula 2 Championship': 1 standings tables, 0 Aussie rows
   -> 0 Aussies
 Formula 3
+  '2027 FIA Formula 3 Championship': 0 standings tables, 0 Aussie rows
   '2026 FIA Formula 3 Championship': 1 standings tables, 2 Aussie rows
   -> 2 Aussies
 Formula E
   '2026–27 Formula E World Championship': 0 standings tables, 0 Aussie rows
-  '2025–26 Formula E World Championship': 1 standings tables, 0 Aussie rows
-  -> 0 Aussies
 IndyCar
+  '2027 IndyCar Series': 0 standings tables, 0 Aussie rows
   '2026 IndyCar Series': 1 standings tables, 1 Aussie rows
   -> 1 Aussies
 Super Formula
+  '2027 Super Formula Championship': 0 standings tables, 0 Aussie rows
   '2026 Super Formula Championship': 1 standings tables, 0 Aussie rows
   -> 0 Aussies
 WEC
+  '2027 FIA World Endurance Championship': 0 standings tables, 0 Aussie rows
   '2026 FIA World Endurance Championship': 2 standings tables, 2 Aussie rows
   -> 0 Aussies
 IMSA
+  '2027 IMSA SportsCar Championship': 0 standings tables, 0 Aussie rows
   '2026 IMSA SportsCar Championship': 4 standings tables, 8 Aussie rows
   -> 1 Aussies
 GT World Challenge Europe
+  '2027 GT World Challenge Europe': 0 standings tables, 0 Aussie rows
   '2026 GT World Challenge Europe': 4 standings tables, 4 Aussie rows
   -> 4 Aussies
 Super GT
+  '2027 Super GT Series': 0 standings tables, 0 Aussie rows
   '2026 Super GT Series': 2 standings tables, 0 Aussie rows
   -> 0 Aussies
 Supercars
+  '2027 Supercars Championship': 0 standings tables, 0 Aussie rows
   '2026 Supercars Championship': 1 standings tables, 30 Aussie rows
   -> 5 Aussies
 NASCAR Cup
+  '2027 NASCAR Cup Series': 0 standings tables, 0 Aussie rows
   '2026 NASCAR Cup Series': 1 standings tables, 0 Aussie rows
   -> 0 Aussies
 BTCC
+  '2027 British Touring Car Championship': 0 standings tables, 0 Aussie rows
   '2026 British Touring Car Championship': 3 standings tables, 0 Aussie rows
   -> 0 Aussies
 DTM
+  '2027 Deutsche Tourenwagen Masters': 0 standings tables, 0 Aussie rows
   '2026 Deutsche Tourenwagen Masters': 2 standings tables, 0 Aussie rows
   -> 0 Aussies
 WRC
+  '2027 World Rally Championship': 0 standings tables, 0 Aussie rows
   '2026 World Rally Championship': 2 standings tables, 2 Aussie rows
   -> 1 Aussies
 European Rallycross
