@@ -5,6 +5,11 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="theme-color" content="#0b0d10">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon-192.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <title>Race Frame</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -637,6 +642,10 @@
   #hero .flag { width: 12vmin; height: 12vmin; }
 
   #later { margin-top: 1.8vmin; }
+  /* Browser full screen: the browser floats its own exit (X) button over the top of the page,
+     so keep the top strip of the clock column clear. Not needed when installed as an app. */
+  body.fs #side { padding-top: calc(3vh + 64px); }
+  body.app #btnFull { display: none; }
 </style>
 </head>
 <body>
@@ -733,6 +742,10 @@
           <li><span class="hbtn">⚙</span> settings: time zone, practice, auto-rotate, night dimming, where-to-watch</li>
           <li><span class="hbtn">›</span> minimise the news pane; tap the strip to open it. The yellow badge counts new headlines.</li>
         </ul>
+      </section>
+
+      <section><h3>Best on a frame: install it</h3>
+        <p>In Chrome's menu choose <span class="hk">Add to Home screen</span> → <span class="hk">Install</span>, then open Race Frame from its icon. It runs full screen with no browser bar or exit button over the clock, and stays that way after a restart.</p>
       </section>
 
       <section><h3>Where the data comes from</h3>
@@ -1881,7 +1894,9 @@
   var ICON_FULL = '<svg width="1em" height="1em" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg>';
   var ICON_EXIT = '<svg width="1em" height="1em" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 4v5H4M15 4v5h5M9 20v-5H4M15 20v-5h5"/></svg>';
   function isFull() { return !!(document.fullscreenElement || document.webkitFullscreenElement); }
-  function updateFullBtn() { var b = $('btnFull'); b.innerHTML = isFull() ? ICON_EXIT : ICON_FULL; b.title = isFull() ? 'Exit full screen' : 'Full screen'; }
+  var APP_MODE = ['fullscreen', 'standalone', 'minimal-ui'].some(function (m) { return window.matchMedia && matchMedia('(display-mode: ' + m + ')').matches; }) || navigator.standalone === true;
+  if (APP_MODE) document.body.classList.add('app');
+  function updateFullBtn() { document.body.classList.toggle('fs', isFull() && !APP_MODE); var b = $('btnFull'); b.innerHTML = isFull() ? ICON_EXIT : ICON_FULL; b.title = isFull() ? 'Exit full screen' : 'Full screen'; }
   function goFull() {
     var d = document, el = d.documentElement;
     try {
