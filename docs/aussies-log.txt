@@ -64,8 +64,8 @@ SMX World Championship
   '2026 SuperMotocross World Championship': 2 standings tables, 3 Aussie rows
   -> 2 Aussies
 World Rally-Raid
-  '2026 World Rally-Raid Championship': 15 standings tables, 5 Aussie rows
-  -> 1 Aussies
+  '2027 Rally-Raid World Championship': 15 standings tables, 0 Aussie rows
+  -> 0 Aussies
 EnduroGP
   '2026 FIM Enduro World Championship': 3 standings tables, 2 Aussie rows
   -> 1 Aussies

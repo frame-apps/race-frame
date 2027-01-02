@@ -1,6 +1,6 @@
 {
-"generated":"2027-01-01T15:56:38Z",
-"count":496,
+"generated":"2027-01-02T20:00:01Z",
+"count":592,
 "needs_dates":[
 "All Japan Road Race",
 "Super Hooligans",
@@ -15,11 +15,11 @@
 "sources":[
 {
 "series":"Formula 1",
-"status":"kept",
-"source":null,
-"events":25,
+"status":"ok",
+"source":"jolpica",
+"events":120,
 "error":null,
-"upcoming":25
+"upcoming":121
 },
 {
 "series":"MotoGP",
@@ -1388,18 +1388,6 @@
 "disc":"Flat track"
 },
 {
-"series":"Formula 1",
-"title":"Bahrain Grand Prix",
-"date":"2027-03-12",
-"endDate":"2027-03-14",
-"location":"Sakhir, Bahrain",
-"source_series":"Formula 1",
-"groups":[
-"Cars"
-],
-"disc":"Open-wheel"
-},
-{
 "series":"MotoGP",
 "title":"Qatar GP",
 "date":"2027-03-12",
@@ -1434,6 +1422,32 @@
 "Cars"
 ],
 "disc":"Tin-tops"
+},
+{
+"series":"Formula 1",
+"title":"Bahrain GP – Practice 1",
+"start":"2027-03-12T11:30:00Z",
+"end":"2027-03-12T12:30:00Z",
+"location":"Bahrain International Circuit, Bahrain",
+"session":"practice",
+"source_series":"Formula 1",
+"groups":[
+"Cars"
+],
+"disc":"Open-wheel"
+},
+{
+"series":"Formula 1",
+"title":"Bahrain GP – Sprint Qualifying",
+"start":"2027-03-12T15:30:00Z",
+"end":"2027-03-12T16:30:00Z",
+"location":"Bahrain International Circuit, Bahrain",
+"session":"qualifying",
+"source_series":"Formula 1",
+"groups":[
+"Cars"
+],
+"disc":"Open-wheel"
 },
 {
 "series":"AMA Supercross",
@@ -1496,6 +1510,32 @@
 "disc":"Open-wheel"
 },
 {
+"series":"Formula 1",
+"title":"Bahrain GP – Sprint",
+"start":"2027-03-13T12:00:00Z",
+"end":"2027-03-13T13:00:00Z",
+"location":"Bahrain International Circuit, Bahrain",
+"session":"race",
+"source_series":"Formula 1",
+"groups":[
+"Cars"
+],
+"disc":"Open-wheel"
+},
+{
+"series":"Formula 1",
+"title":"Bahrain GP – Qualifying",
+"start":"2027-03-13T16:00:00Z",
+"end":"2027-03-13T17:00:00Z",
+"location":"Bahrain International Circuit, Bahrain",
+"session":"qualifying",
+"source_series":"Formula 1",
+"groups":[
+"Cars"
+],
+"disc":"Open-wheel"
+},
+{
 "series":"MXGP",
 "title":"MXGP of Argentina",
 "date":"2027-03-14",
@@ -1520,6 +1560,19 @@
 "disc":"Tin-tops"
 },
 {
+"series":"Formula 1",
+"title":"Bahrain GP – Race",
+"start":"2027-03-14T15:00:00Z",
+"end":"2027-03-14T17:00:00Z",
+"location":"Bahrain International Circuit, Bahrain",
+"session":"race",
+"source_series":"Formula 1",
+"groups":[
+"Cars"
+],
+"disc":"Open-wheel"
+},
+{
 "series":"WRC",
 "title":"Safari Rally Kenya",
 "date":"2027-03-18",
@@ -1530,18 +1583,6 @@
 "Cars"
 ],
 "disc":"Rally"
-},
-{
-"series":"Formula 1",
-"title":"Saudi Arabian Grand Prix",
-"date":"2027-03-19",
-"endDate":"2027-03-21",
-"location":"Jeddah, Saudi Arabia",
-"source_series":"Formula 1",
-"groups":[
-"Cars"
-],
-"disc":"Open-wheel"
 },
 {
 "series":"WorldSSP",
@@ -1598,6 +1639,32 @@
 "endDate":"2027-03-21",
 "location":"Jeddah, Saudi Arabia",
 "source_series":"Formula 2",
+"groups":[
+"Cars"
+],
+"disc":"Open-wheel"
+},
+{
+"series":"Formula 1",
+"title":"Saudi Arabian GP – Practice 1",
+"start":"2027-03-19T13:30:00Z",
+"end":"2027-03-19T14:30:00Z",
+"location":"Jeddah Corniche Circuit, Saudi Arabia",
+"session":"practice",
+"source_series":"Formula 1",
+"groups":[
+"Cars"
+],
+"disc":"Open-wheel"
+},
+{
+"series":"Formula 1",
+"title":"Saudi Arabian GP – Practice 2",
+"start":"2027-03-19T17:00:00Z",
+"end":"2027-03-19T18:00:00Z",
+"location":"Jeddah Corniche Circuit, Saudi Arabia",
+"session":"practice",
+"source_series":"Formula 1",
 "groups":[
 "Cars"
 ],
@@ -1688,6 +1755,32 @@
 "disc":"Endurance & GT"
 },
 {
+"series":"Formula 1",
+"title":"Saudi Arabian GP – Practice 3",
+"start":"2027-03-20T13:30:00Z",
+"end":"2027-03-20T14:30:00Z",
+"location":"Jeddah Corniche Circuit, Saudi Arabia",
+"session":"practice",
+"source_series":"Formula 1",
+"groups":[
+"Cars"
+],
+"disc":"Open-wheel"
+},
+{
+"series":"Formula 1",
+"title":"Saudi Arabian GP – Qualifying",
+"start":"2027-03-20T17:00:00Z",
+"end":"2027-03-20T18:00:00Z",
+"location":"Jeddah Corniche Circuit, Saudi Arabia",
+"session":"qualifying",
+"source_series":"Formula 1",
+"groups":[
+"Cars"
+],
+"disc":"Open-wheel"
+},
+{
 "series":"WorldSBK",
 "title":"Round",
 "date":"2027-03-21",
@@ -1749,6 +1842,19 @@
 "disc":"Tin-tops"
 },
 {
+"series":"Formula 1",
+"title":"Saudi Arabian GP – Race",
+"start":"2027-03-21T18:00:00Z",
+"end":"2027-03-21T20:00:00Z",
+"location":"Jeddah Corniche Circuit, Saudi Arabia",
+"session":"race",
+"source_series":"Formula 1",
+"groups":[
+"Cars"
+],
+"disc":"Open-wheel"
+},
+{
 "series":"WEC",
 "title":"Qatar 1812 km",
 "date":"2027-03-27",
@@ -1783,18 +1889,6 @@
 "Cars"
 ],
 "disc":"Tin-tops"
-},
-{
-"series":"Formula 1",
-"title":"Australian Grand Prix",
-"date":"2027-04-02",
-"endDate":"2027-04-04",
-"location":"Albert Park, Melbourne",
-"source_series":"Formula 1",
-"groups":[
-"Cars"
-],
-"disc":"Open-wheel"
 },
 {
 "series":"MotoGP",
@@ -1863,6 +1957,32 @@
 "endDate":"2027-04-04",
 "location":"Albert Park, Melbourne",
 "source_series":"Formula 2",
+"groups":[
+"Cars"
+],
+"disc":"Open-wheel"
+},
+{
+"series":"Formula 1",
+"title":"Australian GP – Practice 1",
+"start":"2027-04-02T01:30:00Z",
+"end":"2027-04-02T02:30:00Z",
+"location":"Albert Park Grand Prix Circuit, Australia",
+"session":"practice",
+"source_series":"Formula 1",
+"groups":[
+"Cars"
+],
+"disc":"Open-wheel"
+},
+{
+"series":"Formula 1",
+"title":"Australian GP – Sprint Qualifying",
+"start":"2027-04-02T05:30:00Z",
+"end":"2027-04-02T06:30:00Z",
+"location":"Albert Park Grand Prix Circuit, Australia",
+"session":"qualifying",
+"source_series":"Formula 1",
 "groups":[
 "Cars"
 ],
@@ -1965,6 +2085,32 @@
 "disc":"Endurance & GT"
 },
 {
+"series":"Formula 1",
+"title":"Australian GP – Sprint",
+"start":"2027-04-03T01:00:00Z",
+"end":"2027-04-03T02:00:00Z",
+"location":"Albert Park Grand Prix Circuit, Australia",
+"session":"race",
+"source_series":"Formula 1",
+"groups":[
+"Cars"
+],
+"disc":"Open-wheel"
+},
+{
+"series":"Formula 1",
+"title":"Australian GP – Qualifying",
+"start":"2027-04-03T05:00:00Z",
+"end":"2027-04-03T06:00:00Z",
+"location":"Albert Park Grand Prix Circuit, Australia",
+"session":"qualifying",
+"source_series":"Formula 1",
+"groups":[
+"Cars"
+],
+"disc":"Open-wheel"
+},
+{
 "series":"WorldSBK",
 "title":"Round",
 "date":"2027-04-04",
@@ -2013,6 +2159,19 @@
 "disc":"Tin-tops"
 },
 {
+"series":"Formula 1",
+"title":"Australian GP – Race",
+"start":"2027-04-04T05:00:00Z",
+"end":"2027-04-04T07:00:00Z",
+"location":"Albert Park Grand Prix Circuit, Australia",
+"session":"race",
+"source_series":"Formula 1",
+"groups":[
+"Cars"
+],
+"disc":"Open-wheel"
+},
+{
 "series":"WRC",
 "title":"Croatia Rally",
 "date":"2027-04-08",
@@ -2023,18 +2182,6 @@
 "Cars"
 ],
 "disc":"Rally"
-},
-{
-"series":"Formula 1",
-"title":"Japanese Grand Prix",
-"date":"2027-04-09",
-"endDate":"2027-04-11",
-"location":"Suzuka, Japan",
-"source_series":"Formula 1",
-"groups":[
-"Cars"
-],
-"disc":"Open-wheel"
 },
 {
 "series":"MotoGP",
@@ -2060,6 +2207,32 @@
 "Cars"
 ],
 "disc":"Off-road"
+},
+{
+"series":"Formula 1",
+"title":"Japanese GP – Practice 1",
+"start":"2027-04-09T02:30:00Z",
+"end":"2027-04-09T03:30:00Z",
+"location":"Suzuka Circuit, Japan",
+"session":"practice",
+"source_series":"Formula 1",
+"groups":[
+"Cars"
+],
+"disc":"Open-wheel"
+},
+{
+"series":"Formula 1",
+"title":"Japanese GP – Sprint Qualifying",
+"start":"2027-04-09T06:30:00Z",
+"end":"2027-04-09T07:30:00Z",
+"location":"Suzuka Circuit, Japan",
+"session":"qualifying",
+"source_series":"Formula 1",
+"groups":[
+"Cars"
+],
+"disc":"Open-wheel"
 },
 {
 "series":"AMA Supercross",
@@ -2110,6 +2283,32 @@
 "disc":"Tin-tops"
 },
 {
+"series":"Formula 1",
+"title":"Japanese GP – Sprint",
+"start":"2027-04-10T02:00:00Z",
+"end":"2027-04-10T03:00:00Z",
+"location":"Suzuka Circuit, Japan",
+"session":"race",
+"source_series":"Formula 1",
+"groups":[
+"Cars"
+],
+"disc":"Open-wheel"
+},
+{
+"series":"Formula 1",
+"title":"Japanese GP – Qualifying",
+"start":"2027-04-10T06:00:00Z",
+"end":"2027-04-10T07:00:00Z",
+"location":"Suzuka Circuit, Japan",
+"session":"qualifying",
+"source_series":"Formula 1",
+"groups":[
+"Cars"
+],
+"disc":"Open-wheel"
+},
+{
 "series":"WEC",
 "title":"6 Hours of Imola",
 "date":"2027-04-11",
@@ -2134,6 +2333,19 @@
 "disc":"Tin-tops"
 },
 {
+"series":"Formula 1",
+"title":"Japanese GP – Race",
+"start":"2027-04-11T06:00:00Z",
+"end":"2027-04-11T08:00:00Z",
+"location":"Suzuka Circuit, Japan",
+"session":"race",
+"source_series":"Formula 1",
+"groups":[
+"Cars"
+],
+"disc":"Open-wheel"
+},
+{
 "series":"GT World Challenge Europe",
 "title":"Circuit Paul Ricard",
 "date":"2027-04-15",
@@ -2144,18 +2356,6 @@
 "Cars"
 ],
 "disc":"Endurance & GT"
-},
-{
-"series":"Formula 1",
-"title":"Chinese Grand Prix",
-"date":"2027-04-16",
-"endDate":"2027-04-18",
-"location":"Shanghai, China",
-"source_series":"Formula 1",
-"groups":[
-"Cars"
-],
-"disc":"Open-wheel"
 },
 {
 "series":"WorldSSP",
@@ -2204,6 +2404,32 @@
 "Bikes"
 ],
 "disc":"Trials"
+},
+{
+"series":"Formula 1",
+"title":"Chinese GP – Practice 1",
+"start":"2027-04-16T05:30:00Z",
+"end":"2027-04-16T06:30:00Z",
+"location":"Shanghai International Circuit, China",
+"session":"practice",
+"source_series":"Formula 1",
+"groups":[
+"Cars"
+],
+"disc":"Open-wheel"
+},
+{
+"series":"Formula 1",
+"title":"Chinese GP – Practice 2",
+"start":"2027-04-16T09:00:00Z",
+"end":"2027-04-16T10:00:00Z",
+"location":"Shanghai International Circuit, China",
+"session":"practice",
+"source_series":"Formula 1",
+"groups":[
+"Cars"
+],
+"disc":"Open-wheel"
 },
 {
 "series":"WorldSBK",
@@ -2302,6 +2528,32 @@
 "disc":"Endurance & GT"
 },
 {
+"series":"Formula 1",
+"title":"Chinese GP – Practice 3",
+"start":"2027-04-17T04:30:00Z",
+"end":"2027-04-17T05:30:00Z",
+"location":"Shanghai International Circuit, China",
+"session":"practice",
+"source_series":"Formula 1",
+"groups":[
+"Cars"
+],
+"disc":"Open-wheel"
+},
+{
+"series":"Formula 1",
+"title":"Chinese GP – Qualifying",
+"start":"2027-04-17T08:00:00Z",
+"end":"2027-04-17T09:00:00Z",
+"location":"Shanghai International Circuit, China",
+"session":"qualifying",
+"source_series":"Formula 1",
+"groups":[
+"Cars"
+],
+"disc":"Open-wheel"
+},
+{
 "series":"WorldSBK",
 "title":"Round",
 "date":"2027-04-18",
@@ -2348,6 +2600,19 @@
 "Cars"
 ],
 "disc":"Tin-tops"
+},
+{
+"series":"Formula 1",
+"title":"Chinese GP – Race",
+"start":"2027-04-18T07:00:00Z",
+"end":"2027-04-18T09:00:00Z",
+"location":"Shanghai International Circuit, China",
+"session":"race",
+"source_series":"Formula 1",
+"groups":[
+"Cars"
+],
+"disc":"Open-wheel"
 },
 {
 "series":"MotoGP",
@@ -2458,18 +2723,6 @@
 "disc":"Tin-tops"
 },
 {
-"series":"Formula 1",
-"title":"Miami Grand Prix",
-"date":"2027-04-30",
-"endDate":"2027-05-02",
-"location":"Miami, USA",
-"source_series":"Formula 1",
-"groups":[
-"Cars"
-],
-"disc":"Open-wheel"
-},
-{
 "series":"Hard Enduro",
 "title":"Round 2 – Extreme Lagares",
 "date":"2027-04-30",
@@ -2480,6 +2733,32 @@
 "Bikes"
 ],
 "disc":"Enduro"
+},
+{
+"series":"Formula 1",
+"title":"Miami GP – Practice 1",
+"start":"2027-04-30T17:30:00Z",
+"end":"2027-04-30T18:30:00Z",
+"location":"Miami International Autodrome, USA",
+"session":"practice",
+"source_series":"Formula 1",
+"groups":[
+"Cars"
+],
+"disc":"Open-wheel"
+},
+{
+"series":"Formula 1",
+"title":"Miami GP – Practice 2",
+"start":"2027-04-30T21:00:00Z",
+"end":"2027-04-30T22:00:00Z",
+"location":"Miami International Autodrome, USA",
+"session":"practice",
+"source_series":"Formula 1",
+"groups":[
+"Cars"
+],
+"disc":"Open-wheel"
 },
 {
 "series":"British Superbikes",
@@ -2542,6 +2821,32 @@
 "disc":"Endurance & GT"
 },
 {
+"series":"Formula 1",
+"title":"Miami GP – Practice 3",
+"start":"2027-05-01T16:30:00Z",
+"end":"2027-05-01T17:30:00Z",
+"location":"Miami International Autodrome, USA",
+"session":"practice",
+"source_series":"Formula 1",
+"groups":[
+"Cars"
+],
+"disc":"Open-wheel"
+},
+{
+"series":"Formula 1",
+"title":"Miami GP – Qualifying",
+"start":"2027-05-01T20:00:00Z",
+"end":"2027-05-01T21:00:00Z",
+"location":"Miami International Autodrome, USA",
+"session":"qualifying",
+"source_series":"Formula 1",
+"groups":[
+"Cars"
+],
+"disc":"Open-wheel"
+},
+{
 "series":"MXGP",
 "title":"MXGP of China",
 "date":"2027-05-02",
@@ -2576,6 +2881,19 @@
 "Cars"
 ],
 "disc":"Tin-tops"
+},
+{
+"series":"Formula 1",
+"title":"Miami GP – Race",
+"start":"2027-05-02T20:00:00Z",
+"end":"2027-05-02T22:00:00Z",
+"location":"Miami International Autodrome, USA",
+"session":"race",
+"source_series":"Formula 1",
+"groups":[
+"Cars"
+],
+"disc":"Open-wheel"
 },
 {
 "series":"Super GT",
@@ -2866,18 +3184,6 @@
 "disc":"Tin-tops"
 },
 {
-"series":"Formula 1",
-"title":"Canadian Grand Prix",
-"date":"2027-05-21",
-"endDate":"2027-05-23",
-"location":"Montreal, Canada",
-"source_series":"Formula 1",
-"groups":[
-"Cars"
-],
-"disc":"Open-wheel"
-},
-{
 "series":"WorldSSP",
 "title":"Round 5 – Aragon",
 "date":"2027-05-21",
@@ -2962,6 +3268,32 @@
 "disc":"Endurance & GT"
 },
 {
+"series":"Formula 1",
+"title":"Canadian GP – Practice 1",
+"start":"2027-05-21T16:30:00Z",
+"end":"2027-05-21T17:30:00Z",
+"location":"Circuit Gilles Villeneuve, Canada",
+"session":"practice",
+"source_series":"Formula 1",
+"groups":[
+"Cars"
+],
+"disc":"Open-wheel"
+},
+{
+"series":"Formula 1",
+"title":"Canadian GP – Sprint Qualifying",
+"start":"2027-05-21T20:30:00Z",
+"end":"2027-05-21T21:30:00Z",
+"location":"Circuit Gilles Villeneuve, Canada",
+"session":"qualifying",
+"source_series":"Formula 1",
+"groups":[
+"Cars"
+],
+"disc":"Open-wheel"
+},
+{
 "series":"WorldSBK",
 "title":"Round",
 "date":"2027-05-22",
@@ -3010,6 +3342,32 @@
 "disc":"Open-wheel"
 },
 {
+"series":"Formula 1",
+"title":"Canadian GP – Sprint",
+"start":"2027-05-22T16:00:00Z",
+"end":"2027-05-22T17:00:00Z",
+"location":"Circuit Gilles Villeneuve, Canada",
+"session":"race",
+"source_series":"Formula 1",
+"groups":[
+"Cars"
+],
+"disc":"Open-wheel"
+},
+{
+"series":"Formula 1",
+"title":"Canadian GP – Qualifying",
+"start":"2027-05-22T20:00:00Z",
+"end":"2027-05-22T21:00:00Z",
+"location":"Circuit Gilles Villeneuve, Canada",
+"session":"qualifying",
+"source_series":"Formula 1",
+"groups":[
+"Cars"
+],
+"disc":"Open-wheel"
+},
+{
 "series":"WorldSBK",
 "title":"Round",
 "date":"2027-05-23",
@@ -3044,6 +3402,19 @@
 "Cars"
 ],
 "disc":"Tin-tops"
+},
+{
+"series":"Formula 1",
+"title":"Canadian GP – Race",
+"start":"2027-05-23T19:00:00Z",
+"end":"2027-05-23T21:00:00Z",
+"location":"Circuit Gilles Villeneuve, Canada",
+"session":"race",
+"source_series":"Formula 1",
+"groups":[
+"Cars"
+],
+"disc":"Open-wheel"
 },
 {
 "series":"MotoGP",
@@ -3178,18 +3549,6 @@
 "disc":"Rally"
 },
 {
-"series":"Formula 1",
-"title":"Monaco Grand Prix",
-"date":"2027-06-04",
-"endDate":"2027-06-06",
-"location":"Monte Carlo, Monaco",
-"source_series":"Formula 1",
-"groups":[
-"Cars"
-],
-"disc":"Open-wheel"
-},
-{
 "series":"WorldSSP",
 "title":"Round 6 – Czechia",
 "date":"2027-06-04",
@@ -3236,6 +3595,32 @@
 "Bikes"
 ],
 "disc":"Trials"
+},
+{
+"series":"Formula 1",
+"title":"Monaco GP – Practice 1",
+"start":"2027-06-04T10:30:00Z",
+"end":"2027-06-04T11:30:00Z",
+"location":"Circuit de Monaco, Monaco",
+"session":"practice",
+"source_series":"Formula 1",
+"groups":[
+"Cars"
+],
+"disc":"Open-wheel"
+},
+{
+"series":"Formula 1",
+"title":"Monaco GP – Sprint Qualifying",
+"start":"2027-06-04T14:30:00Z",
+"end":"2027-06-04T15:30:00Z",
+"location":"Circuit de Monaco, Monaco",
+"session":"qualifying",
+"source_series":"Formula 1",
+"groups":[
+"Cars"
+],
+"disc":"Open-wheel"
 },
 {
 "series":"WorldSBK",
@@ -3298,6 +3683,32 @@
 "disc":"Endurance & GT"
 },
 {
+"series":"Formula 1",
+"title":"Monaco GP – Sprint",
+"start":"2027-06-05T10:00:00Z",
+"end":"2027-06-05T11:00:00Z",
+"location":"Circuit de Monaco, Monaco",
+"session":"race",
+"source_series":"Formula 1",
+"groups":[
+"Cars"
+],
+"disc":"Open-wheel"
+},
+{
+"series":"Formula 1",
+"title":"Monaco GP – Qualifying",
+"start":"2027-06-05T14:00:00Z",
+"end":"2027-06-05T15:00:00Z",
+"location":"Circuit de Monaco, Monaco",
+"session":"qualifying",
+"source_series":"Formula 1",
+"groups":[
+"Cars"
+],
+"disc":"Open-wheel"
+},
+{
 "series":"WorldSBK",
 "title":"Round",
 "date":"2027-06-06",
@@ -3332,6 +3743,19 @@
 "Cars"
 ],
 "disc":"Tin-tops"
+},
+{
+"series":"Formula 1",
+"title":"Monaco GP – Race",
+"start":"2027-06-06T13:00:00Z",
+"end":"2027-06-06T15:00:00Z",
+"location":"Circuit de Monaco, Monaco",
+"session":"race",
+"source_series":"Formula 1",
+"groups":[
+"Cars"
+],
+"disc":"Open-wheel"
 },
 {
 "series":"MotoGP",
@@ -3492,18 +3916,6 @@
 "disc":"Enduro"
 },
 {
-"series":"Formula 1",
-"title":"Portuguese Grand Prix",
-"date":"2027-06-18",
-"endDate":"2027-06-20",
-"location":"Portimão, Portugal",
-"source_series":"Formula 1",
-"groups":[
-"Cars"
-],
-"disc":"Open-wheel"
-},
-{
 "series":"WorldSSP",
 "title":"Round 7 – Italy",
 "date":"2027-06-18",
@@ -3612,6 +4024,32 @@
 "disc":"Tin-tops"
 },
 {
+"series":"Formula 1",
+"title":"Portuguese GP – Practice 1",
+"start":"2027-06-18T12:30:00Z",
+"end":"2027-06-18T13:30:00Z",
+"location":"Autódromo Internacional do Algarve, Portugal",
+"session":"practice",
+"source_series":"Formula 1",
+"groups":[
+"Cars"
+],
+"disc":"Open-wheel"
+},
+{
+"series":"Formula 1",
+"title":"Portuguese GP – Practice 2",
+"start":"2027-06-18T16:00:00Z",
+"end":"2027-06-18T17:00:00Z",
+"location":"Autódromo Internacional do Algarve, Portugal",
+"session":"practice",
+"source_series":"Formula 1",
+"groups":[
+"Cars"
+],
+"disc":"Open-wheel"
+},
+{
 "series":"WorldSBK",
 "title":"Round",
 "date":"2027-06-19",
@@ -3648,6 +4086,32 @@
 "disc":"Tin-tops"
 },
 {
+"series":"Formula 1",
+"title":"Portuguese GP – Practice 3",
+"start":"2027-06-19T11:30:00Z",
+"end":"2027-06-19T12:30:00Z",
+"location":"Autódromo Internacional do Algarve, Portugal",
+"session":"practice",
+"source_series":"Formula 1",
+"groups":[
+"Cars"
+],
+"disc":"Open-wheel"
+},
+{
+"series":"Formula 1",
+"title":"Portuguese GP – Qualifying",
+"start":"2027-06-19T15:00:00Z",
+"end":"2027-06-19T16:00:00Z",
+"location":"Autódromo Internacional do Algarve, Portugal",
+"session":"qualifying",
+"source_series":"Formula 1",
+"groups":[
+"Cars"
+],
+"disc":"Open-wheel"
+},
+{
 "series":"WorldSBK",
 "title":"Round",
 "date":"2027-06-20",
@@ -3682,6 +4146,19 @@
 "Cars"
 ],
 "disc":"Tin-tops"
+},
+{
+"series":"Formula 1",
+"title":"Portuguese GP – Race",
+"start":"2027-06-20T14:00:00Z",
+"end":"2027-06-20T16:00:00Z",
+"location":"Autódromo Internacional do Algarve, Portugal",
+"session":"race",
+"source_series":"Formula 1",
+"groups":[
+"Cars"
+],
+"disc":"Open-wheel"
 },
 {
 "series":"GT World Challenge Europe",
@@ -3840,18 +4317,6 @@
 "disc":"Tin-tops"
 },
 {
-"series":"Formula 1",
-"title":"British Grand Prix",
-"date":"2027-07-02",
-"endDate":"2027-07-04",
-"location":"Silverstone, UK",
-"source_series":"Formula 1",
-"groups":[
-"Cars"
-],
-"disc":"Open-wheel"
-},
-{
 "series":"British Superbikes",
 "title":"Round 4 – Snetterton",
 "date":"2027-07-02",
@@ -3894,6 +4359,32 @@
 "endDate":"2027-07-04",
 "location":"Silverstone, UK",
 "source_series":"Formula 2",
+"groups":[
+"Cars"
+],
+"disc":"Open-wheel"
+},
+{
+"series":"Formula 1",
+"title":"British GP – Practice 1",
+"start":"2027-07-02T11:30:00Z",
+"end":"2027-07-02T12:30:00Z",
+"location":"Silverstone Circuit, UK",
+"session":"practice",
+"source_series":"Formula 1",
+"groups":[
+"Cars"
+],
+"disc":"Open-wheel"
+},
+{
+"series":"Formula 1",
+"title":"British GP – Sprint Qualifying",
+"start":"2027-07-02T15:30:00Z",
+"end":"2027-07-02T16:30:00Z",
+"location":"Silverstone Circuit, UK",
+"session":"qualifying",
+"source_series":"Formula 1",
 "groups":[
 "Cars"
 ],
@@ -3960,6 +4451,32 @@
 "disc":"Tin-tops"
 },
 {
+"series":"Formula 1",
+"title":"British GP – Sprint",
+"start":"2027-07-03T11:00:00Z",
+"end":"2027-07-03T12:00:00Z",
+"location":"Silverstone Circuit, UK",
+"session":"race",
+"source_series":"Formula 1",
+"groups":[
+"Cars"
+],
+"disc":"Open-wheel"
+},
+{
+"series":"Formula 1",
+"title":"British GP – Qualifying",
+"start":"2027-07-03T15:00:00Z",
+"end":"2027-07-03T16:00:00Z",
+"location":"Silverstone Circuit, UK",
+"session":"qualifying",
+"source_series":"Formula 1",
+"groups":[
+"Cars"
+],
+"disc":"Open-wheel"
+},
+{
 "series":"IndyCar",
 "title":"Honda Indy 200 at Mid-Ohio",
 "date":"2027-07-04",
@@ -3984,6 +4501,19 @@
 "disc":"Tin-tops"
 },
 {
+"series":"Formula 1",
+"title":"British GP – Race",
+"start":"2027-07-04T14:00:00Z",
+"end":"2027-07-04T16:00:00Z",
+"location":"Silverstone Circuit, UK",
+"session":"race",
+"source_series":"Formula 1",
+"groups":[
+"Cars"
+],
+"disc":"Open-wheel"
+},
+{
 "series":"WRC",
 "title":"Rally d'Italia",
 "date":"2027-07-08",
@@ -3994,18 +4524,6 @@
 "Cars"
 ],
 "disc":"Rally"
-},
-{
-"series":"Formula 1",
-"title":"Austrian Grand Prix",
-"date":"2027-07-09",
-"endDate":"2027-07-11",
-"location":"Spielberg, Austria",
-"source_series":"Formula 1",
-"groups":[
-"Cars"
-],
-"disc":"Open-wheel"
 },
 {
 "series":"MotoGP",
@@ -4092,6 +4610,32 @@
 "disc":"Tin-tops"
 },
 {
+"series":"Formula 1",
+"title":"Austrian GP – Practice 1",
+"start":"2027-07-09T11:30:00Z",
+"end":"2027-07-09T12:30:00Z",
+"location":"Red Bull Ring, Austria",
+"session":"practice",
+"source_series":"Formula 1",
+"groups":[
+"Cars"
+],
+"disc":"Open-wheel"
+},
+{
+"series":"Formula 1",
+"title":"Austrian GP – Practice 2",
+"start":"2027-07-09T15:00:00Z",
+"end":"2027-07-09T16:00:00Z",
+"location":"Red Bull Ring, Austria",
+"session":"practice",
+"source_series":"Formula 1",
+"groups":[
+"Cars"
+],
+"disc":"Open-wheel"
+},
+{
 "series":"WorldSBK",
 "title":"Round",
 "date":"2027-07-10",
@@ -4134,6 +4678,32 @@
 "endDate":"2027-07-10",
 "location":"",
 "source_series":"Formula 3",
+"groups":[
+"Cars"
+],
+"disc":"Open-wheel"
+},
+{
+"series":"Formula 1",
+"title":"Austrian GP – Practice 3",
+"start":"2027-07-10T10:30:00Z",
+"end":"2027-07-10T11:30:00Z",
+"location":"Red Bull Ring, Austria",
+"session":"practice",
+"source_series":"Formula 1",
+"groups":[
+"Cars"
+],
+"disc":"Open-wheel"
+},
+{
+"series":"Formula 1",
+"title":"Austrian GP – Qualifying",
+"start":"2027-07-10T14:00:00Z",
+"end":"2027-07-10T15:00:00Z",
+"location":"Red Bull Ring, Austria",
+"session":"qualifying",
+"source_series":"Formula 1",
 "groups":[
 "Cars"
 ],
@@ -4186,6 +4756,19 @@
 "Cars"
 ],
 "disc":"Tin-tops"
+},
+{
+"series":"Formula 1",
+"title":"Austrian GP – Race",
+"start":"2027-07-11T13:00:00Z",
+"end":"2027-07-11T15:00:00Z",
+"location":"Red Bull Ring, Austria",
+"session":"race",
+"source_series":"Formula 1",
+"groups":[
+"Cars"
+],
+"disc":"Open-wheel"
 },
 {
 "series":"MotoGP",
@@ -4332,18 +4915,6 @@
 "disc":"Rally"
 },
 {
-"series":"Formula 1",
-"title":"Belgian Grand Prix",
-"date":"2027-07-23",
-"endDate":"2027-07-25",
-"location":"Spa-Francorchamps, Belgium",
-"source_series":"Formula 1",
-"groups":[
-"Cars"
-],
-"disc":"Open-wheel"
-},
-{
 "series":"Australian Off Road",
 "title":"Round 3 – Loveday 400",
 "date":"2027-07-23",
@@ -4355,6 +4926,32 @@
 "Cars"
 ],
 "disc":"Off-road"
+},
+{
+"series":"Formula 1",
+"title":"Belgian GP – Practice 1",
+"start":"2027-07-23T11:30:00Z",
+"end":"2027-07-23T12:30:00Z",
+"location":"Circuit de Spa-Francorchamps, Belgium",
+"session":"practice",
+"source_series":"Formula 1",
+"groups":[
+"Cars"
+],
+"disc":"Open-wheel"
+},
+{
+"series":"Formula 1",
+"title":"Belgian GP – Practice 2",
+"start":"2027-07-23T15:00:00Z",
+"end":"2027-07-23T16:00:00Z",
+"location":"Circuit de Spa-Francorchamps, Belgium",
+"session":"practice",
+"source_series":"Formula 1",
+"groups":[
+"Cars"
+],
+"disc":"Open-wheel"
 },
 {
 "series":"AMA Pro Motocross",
@@ -4381,6 +4978,32 @@
 "disc":"Tin-tops"
 },
 {
+"series":"Formula 1",
+"title":"Belgian GP – Practice 3",
+"start":"2027-07-24T10:30:00Z",
+"end":"2027-07-24T11:30:00Z",
+"location":"Circuit de Spa-Francorchamps, Belgium",
+"session":"practice",
+"source_series":"Formula 1",
+"groups":[
+"Cars"
+],
+"disc":"Open-wheel"
+},
+{
+"series":"Formula 1",
+"title":"Belgian GP – Qualifying",
+"start":"2027-07-24T14:00:00Z",
+"end":"2027-07-24T15:00:00Z",
+"location":"Circuit de Spa-Francorchamps, Belgium",
+"session":"qualifying",
+"source_series":"Formula 1",
+"groups":[
+"Cars"
+],
+"disc":"Open-wheel"
+},
+{
 "series":"MXGP",
 "title":"MXGP of Czech Republic",
 "date":"2027-07-25",
@@ -4405,6 +5028,19 @@
 "disc":"Tin-tops"
 },
 {
+"series":"Formula 1",
+"title":"Belgian GP – Race",
+"start":"2027-07-25T13:00:00Z",
+"end":"2027-07-25T15:00:00Z",
+"location":"Circuit de Spa-Francorchamps, Belgium",
+"session":"race",
+"source_series":"Formula 1",
+"groups":[
+"Cars"
+],
+"disc":"Open-wheel"
+},
+{
 "series":"WRC",
 "title":"Rally Finland",
 "date":"2027-07-29",
@@ -4415,18 +5051,6 @@
 "Cars"
 ],
 "disc":"Rally"
-},
-{
-"series":"Formula 1",
-"title":"Hungarian Grand Prix",
-"date":"2027-07-30",
-"endDate":"2027-08-01",
-"location":"Budapest, Hungary",
-"source_series":"Formula 1",
-"groups":[
-"Cars"
-],
-"disc":"Open-wheel"
 },
 {
 "series":"British Superbikes",
@@ -4489,6 +5113,32 @@
 "disc":"Endurance & GT"
 },
 {
+"series":"Formula 1",
+"title":"Hungarian GP – Practice 1",
+"start":"2027-07-30T11:30:00Z",
+"end":"2027-07-30T12:30:00Z",
+"location":"Hungaroring, Hungary",
+"session":"practice",
+"source_series":"Formula 1",
+"groups":[
+"Cars"
+],
+"disc":"Open-wheel"
+},
+{
+"series":"Formula 1",
+"title":"Hungarian GP – Practice 2",
+"start":"2027-07-30T15:00:00Z",
+"end":"2027-07-30T16:00:00Z",
+"location":"Hungaroring, Hungary",
+"session":"practice",
+"source_series":"Formula 1",
+"groups":[
+"Cars"
+],
+"disc":"Open-wheel"
+},
+{
 "series":"Super GT",
 "title":"Suzuka GT 300 km Race",
 "date":"2027-07-31",
@@ -4499,6 +5149,32 @@
 "Cars"
 ],
 "disc":"Endurance & GT"
+},
+{
+"series":"Formula 1",
+"title":"Hungarian GP – Practice 3",
+"start":"2027-07-31T10:30:00Z",
+"end":"2027-07-31T11:30:00Z",
+"location":"Hungaroring, Hungary",
+"session":"practice",
+"source_series":"Formula 1",
+"groups":[
+"Cars"
+],
+"disc":"Open-wheel"
+},
+{
+"series":"Formula 1",
+"title":"Hungarian GP – Qualifying",
+"start":"2027-07-31T14:00:00Z",
+"end":"2027-07-31T15:00:00Z",
+"location":"Hungaroring, Hungary",
+"session":"qualifying",
+"source_series":"Formula 1",
+"groups":[
+"Cars"
+],
+"disc":"Open-wheel"
 },
 {
 "series":"MXGP",
@@ -4535,6 +5211,19 @@
 "Cars"
 ],
 "disc":"Tin-tops"
+},
+{
+"series":"Formula 1",
+"title":"Hungarian GP – Race",
+"start":"2027-08-01T13:00:00Z",
+"end":"2027-08-01T15:00:00Z",
+"location":"Hungaroring, Hungary",
+"session":"race",
+"source_series":"Formula 1",
+"groups":[
+"Cars"
+],
+"disc":"Open-wheel"
 },
 {
 "series":"British Superbikes",
@@ -4994,18 +5683,6 @@
 "disc":"Open-wheel"
 },
 {
-"series":"Formula 1",
-"title":"Italian Grand Prix",
-"date":"2027-09-03",
-"endDate":"2027-09-05",
-"location":"Monza, Italy",
-"source_series":"Formula 1",
-"groups":[
-"Cars"
-],
-"disc":"Open-wheel"
-},
-{
 "series":"WorldSSP",
 "title":"Round 9 – France",
 "date":"2027-09-03",
@@ -5066,6 +5743,32 @@
 "disc":"Open-wheel"
 },
 {
+"series":"Formula 1",
+"title":"Italian GP – Practice 1",
+"start":"2027-09-03T10:30:00Z",
+"end":"2027-09-03T11:30:00Z",
+"location":"Autodromo Nazionale di Monza, Italy",
+"session":"practice",
+"source_series":"Formula 1",
+"groups":[
+"Cars"
+],
+"disc":"Open-wheel"
+},
+{
+"series":"Formula 1",
+"title":"Italian GP – Sprint Qualifying",
+"start":"2027-09-03T14:30:00Z",
+"end":"2027-09-03T15:30:00Z",
+"location":"Autodromo Nazionale di Monza, Italy",
+"session":"qualifying",
+"source_series":"Formula 1",
+"groups":[
+"Cars"
+],
+"disc":"Open-wheel"
+},
+{
 "series":"WorldSBK",
 "title":"Round",
 "date":"2027-09-04",
@@ -5112,6 +5815,32 @@
 "Cars"
 ],
 "disc":"Endurance & GT"
+},
+{
+"series":"Formula 1",
+"title":"Italian GP – Sprint",
+"start":"2027-09-04T10:00:00Z",
+"end":"2027-09-04T11:00:00Z",
+"location":"Autodromo Nazionale di Monza, Italy",
+"session":"race",
+"source_series":"Formula 1",
+"groups":[
+"Cars"
+],
+"disc":"Open-wheel"
+},
+{
+"series":"Formula 1",
+"title":"Italian GP – Qualifying",
+"start":"2027-09-04T14:00:00Z",
+"end":"2027-09-04T15:00:00Z",
+"location":"Autodromo Nazionale di Monza, Italy",
+"session":"qualifying",
+"source_series":"Formula 1",
+"groups":[
+"Cars"
+],
+"disc":"Open-wheel"
 },
 {
 "series":"WorldSBK",
@@ -5175,10 +5904,11 @@
 },
 {
 "series":"Formula 1",
-"title":"Spanish Grand Prix",
-"date":"2027-09-10",
-"endDate":"2027-09-12",
-"location":"Madrid, Spain",
+"title":"Italian GP – Race",
+"start":"2027-09-05T13:00:00Z",
+"end":"2027-09-05T15:00:00Z",
+"location":"Autodromo Nazionale di Monza, Italy",
+"session":"race",
 "source_series":"Formula 1",
 "groups":[
 "Cars"
@@ -5228,6 +5958,32 @@
 "endDate":"2027-09-12",
 "location":"Madrid, Spain",
 "source_series":"Formula 2",
+"groups":[
+"Cars"
+],
+"disc":"Open-wheel"
+},
+{
+"series":"Formula 1",
+"title":"Spanish GP – Practice 1",
+"start":"2027-09-10T11:30:00Z",
+"end":"2027-09-10T12:30:00Z",
+"location":"Madring, Spain",
+"session":"practice",
+"source_series":"Formula 1",
+"groups":[
+"Cars"
+],
+"disc":"Open-wheel"
+},
+{
+"series":"Formula 1",
+"title":"Spanish GP – Practice 2",
+"start":"2027-09-10T15:00:00Z",
+"end":"2027-09-10T16:00:00Z",
+"location":"Madring, Spain",
+"session":"practice",
+"source_series":"Formula 1",
 "groups":[
 "Cars"
 ],
@@ -5294,6 +6050,32 @@
 "disc":"Tin-tops"
 },
 {
+"series":"Formula 1",
+"title":"Spanish GP – Practice 3",
+"start":"2027-09-11T10:30:00Z",
+"end":"2027-09-11T11:30:00Z",
+"location":"Madring, Spain",
+"session":"practice",
+"source_series":"Formula 1",
+"groups":[
+"Cars"
+],
+"disc":"Open-wheel"
+},
+{
+"series":"Formula 1",
+"title":"Spanish GP – Qualifying",
+"start":"2027-09-11T14:00:00Z",
+"end":"2027-09-11T15:00:00Z",
+"location":"Madring, Spain",
+"session":"qualifying",
+"source_series":"Formula 1",
+"groups":[
+"Cars"
+],
+"disc":"Open-wheel"
+},
+{
 "series":"MXGP",
 "title":"MXGP of Ziyang",
 "date":"2027-09-12",
@@ -5316,6 +6098,19 @@
 "Cars"
 ],
 "disc":"Endurance & GT"
+},
+{
+"series":"Formula 1",
+"title":"Spanish GP – Race",
+"start":"2027-09-12T13:00:00Z",
+"end":"2027-09-12T15:00:00Z",
+"location":"Madring, Spain",
+"session":"race",
+"source_series":"Formula 1",
+"groups":[
+"Cars"
+],
+"disc":"Open-wheel"
 },
 {
 "series":"MotoGP",
@@ -5451,18 +6246,6 @@
 "disc":"Rally-raid"
 },
 {
-"series":"Formula 1",
-"title":"Azerbaijan Grand Prix",
-"date":"2027-09-24",
-"endDate":"2027-09-26",
-"location":"Baku, Azerbaijan",
-"source_series":"Formula 1",
-"groups":[
-"Cars"
-],
-"disc":"Open-wheel"
-},
-{
 "series":"WorldSSP",
 "title":"Round 10 – Italy",
 "date":"2027-09-24",
@@ -5517,6 +6300,32 @@
 "endDate":"2027-09-26",
 "location":"Baku, Azerbaijan",
 "source_series":"Formula 2",
+"groups":[
+"Cars"
+],
+"disc":"Open-wheel"
+},
+{
+"series":"Formula 1",
+"title":"Azerbaijan GP – Practice 1",
+"start":"2027-09-24T08:30:00Z",
+"end":"2027-09-24T09:30:00Z",
+"location":"Baku City Circuit, Azerbaijan",
+"session":"practice",
+"source_series":"Formula 1",
+"groups":[
+"Cars"
+],
+"disc":"Open-wheel"
+},
+{
+"series":"Formula 1",
+"title":"Azerbaijan GP – Practice 2",
+"start":"2027-09-24T12:00:00Z",
+"end":"2027-09-24T13:00:00Z",
+"location":"Baku City Circuit, Azerbaijan",
+"session":"practice",
+"source_series":"Formula 1",
 "groups":[
 "Cars"
 ],
@@ -5583,6 +6392,32 @@
 "disc":"Tin-tops"
 },
 {
+"series":"Formula 1",
+"title":"Azerbaijan GP – Practice 3",
+"start":"2027-09-25T08:30:00Z",
+"end":"2027-09-25T09:30:00Z",
+"location":"Baku City Circuit, Azerbaijan",
+"session":"practice",
+"source_series":"Formula 1",
+"groups":[
+"Cars"
+],
+"disc":"Open-wheel"
+},
+{
+"series":"Formula 1",
+"title":"Azerbaijan GP – Qualifying",
+"start":"2027-09-25T12:00:00Z",
+"end":"2027-09-25T13:00:00Z",
+"location":"Baku City Circuit, Azerbaijan",
+"session":"qualifying",
+"source_series":"Formula 1",
+"groups":[
+"Cars"
+],
+"disc":"Open-wheel"
+},
+{
 "series":"WorldSBK",
 "title":"Round",
 "date":"2027-09-26",
@@ -5619,6 +6454,19 @@
 "disc":"Tin-tops"
 },
 {
+"series":"Formula 1",
+"title":"Azerbaijan GP – Race",
+"start":"2027-09-26T11:00:00Z",
+"end":"2027-09-26T13:00:00Z",
+"location":"Baku City Circuit, Azerbaijan",
+"session":"race",
+"source_series":"Formula 1",
+"groups":[
+"Cars"
+],
+"disc":"Open-wheel"
+},
+{
 "series":"WRC",
 "title":"Rally Scotland",
 "date":"2027-09-30",
@@ -5629,18 +6477,6 @@
 "Cars"
 ],
 "disc":"Rally"
-},
-{
-"series":"Formula 1",
-"title":"Turkish Grand Prix",
-"date":"2027-10-01",
-"endDate":"2027-10-03",
-"location":"Istanbul, Türkiye",
-"source_series":"Formula 1",
-"groups":[
-"Cars"
-],
-"disc":"Open-wheel"
 },
 {
 "series":"MotoGP",
@@ -5703,6 +6539,32 @@
 "disc":"Endurance & GT"
 },
 {
+"series":"Formula 1",
+"title":"Turkish GP – Practice 1",
+"start":"2027-10-01T10:30:00Z",
+"end":"2027-10-01T11:30:00Z",
+"location":"Istanbul Park, Turkey",
+"session":"practice",
+"source_series":"Formula 1",
+"groups":[
+"Cars"
+],
+"disc":"Open-wheel"
+},
+{
+"series":"Formula 1",
+"title":"Turkish GP – Practice 2",
+"start":"2027-10-01T14:00:00Z",
+"end":"2027-10-01T15:00:00Z",
+"location":"Istanbul Park, Turkey",
+"session":"practice",
+"source_series":"Formula 1",
+"groups":[
+"Cars"
+],
+"disc":"Open-wheel"
+},
+{
 "series":"FIM Flat Track",
 "title":"Round 7 – Pardubice",
 "date":"2027-10-02",
@@ -5721,6 +6583,32 @@
 "endDate":"2027-10-02",
 "location":"",
 "source_series":"Formula 3",
+"groups":[
+"Cars"
+],
+"disc":"Open-wheel"
+},
+{
+"series":"Formula 1",
+"title":"Turkish GP – Practice 3",
+"start":"2027-10-02T09:30:00Z",
+"end":"2027-10-02T10:30:00Z",
+"location":"Istanbul Park, Turkey",
+"session":"practice",
+"source_series":"Formula 1",
+"groups":[
+"Cars"
+],
+"disc":"Open-wheel"
+},
+{
+"series":"Formula 1",
+"title":"Turkish GP – Qualifying",
+"start":"2027-10-02T13:00:00Z",
+"end":"2027-10-02T14:00:00Z",
+"location":"Istanbul Park, Turkey",
+"session":"qualifying",
+"source_series":"Formula 1",
 "groups":[
 "Cars"
 ],
@@ -5751,6 +6639,19 @@
 "disc":"Tin-tops"
 },
 {
+"series":"Formula 1",
+"title":"Turkish GP – Race",
+"start":"2027-10-03T12:00:00Z",
+"end":"2027-10-03T14:00:00Z",
+"location":"Istanbul Park, Turkey",
+"session":"race",
+"source_series":"Formula 1",
+"groups":[
+"Cars"
+],
+"disc":"Open-wheel"
+},
+{
 "series":"Supercars",
 "title":"Mount Panorama Circuit",
 "date":"2027-10-07",
@@ -5763,18 +6664,6 @@
 "disc":"Tin-tops"
 },
 {
-"series":"Formula 1",
-"title":"Singapore Grand Prix",
-"date":"2027-10-08",
-"endDate":"2027-10-10",
-"location":"Marina Bay, Singapore",
-"source_series":"Formula 1",
-"groups":[
-"Cars"
-],
-"disc":"Open-wheel"
-},
-{
 "series":"Hard Enduro",
 "title":"Round 8 – Sea to Sky",
 "date":"2027-10-08",
@@ -5785,6 +6674,32 @@
 "Bikes"
 ],
 "disc":"Enduro"
+},
+{
+"series":"Formula 1",
+"title":"Singapore GP – Practice 1",
+"start":"2027-10-08T09:30:00Z",
+"end":"2027-10-08T10:30:00Z",
+"location":"Marina Bay Street Circuit, Singapore",
+"session":"practice",
+"source_series":"Formula 1",
+"groups":[
+"Cars"
+],
+"disc":"Open-wheel"
+},
+{
+"series":"Formula 1",
+"title":"Singapore GP – Practice 2",
+"start":"2027-10-08T13:00:00Z",
+"end":"2027-10-08T14:00:00Z",
+"location":"Marina Bay Street Circuit, Singapore",
+"session":"practice",
+"source_series":"Formula 1",
+"groups":[
+"Cars"
+],
+"disc":"Open-wheel"
 },
 {
 "series":"Motocross des Nations",
@@ -5847,6 +6762,32 @@
 "disc":"Tin-tops"
 },
 {
+"series":"Formula 1",
+"title":"Singapore GP – Practice 3",
+"start":"2027-10-09T09:30:00Z",
+"end":"2027-10-09T10:30:00Z",
+"location":"Marina Bay Street Circuit, Singapore",
+"session":"practice",
+"source_series":"Formula 1",
+"groups":[
+"Cars"
+],
+"disc":"Open-wheel"
+},
+{
+"series":"Formula 1",
+"title":"Singapore GP – Qualifying",
+"start":"2027-10-09T13:00:00Z",
+"end":"2027-10-09T14:00:00Z",
+"location":"Marina Bay Street Circuit, Singapore",
+"session":"qualifying",
+"source_series":"Formula 1",
+"groups":[
+"Cars"
+],
+"disc":"Open-wheel"
+},
+{
 "series":"NASCAR Cup",
 "title":"South Point 400",
 "date":"2027-10-10",
@@ -5857,6 +6798,19 @@
 "Cars"
 ],
 "disc":"Tin-tops"
+},
+{
+"series":"Formula 1",
+"title":"Singapore GP – Race",
+"start":"2027-10-10T12:00:00Z",
+"end":"2027-10-10T14:00:00Z",
+"location":"Marina Bay Street Circuit, Singapore",
+"session":"race",
+"source_series":"Formula 1",
+"groups":[
+"Cars"
+],
+"disc":"Open-wheel"
 },
 {
 "series":"MotoGP",
@@ -6016,18 +6970,6 @@
 "disc":"Rally"
 },
 {
-"series":"Formula 1",
-"title":"United States Grand Prix",
-"date":"2027-10-22",
-"endDate":"2027-10-24",
-"location":"Austin, USA",
-"source_series":"Formula 1",
-"groups":[
-"Cars"
-],
-"disc":"Open-wheel"
-},
-{
 "series":"MotoGP",
 "title":"Malaysia GP",
 "date":"2027-10-22",
@@ -6088,6 +7030,58 @@
 "disc":"Tin-tops"
 },
 {
+"series":"Formula 1",
+"title":"United States GP – Practice 1",
+"start":"2027-10-22T17:30:00Z",
+"end":"2027-10-22T18:30:00Z",
+"location":"Circuit of the Americas, USA",
+"session":"practice",
+"source_series":"Formula 1",
+"groups":[
+"Cars"
+],
+"disc":"Open-wheel"
+},
+{
+"series":"Formula 1",
+"title":"United States GP – Practice 2",
+"start":"2027-10-22T21:00:00Z",
+"end":"2027-10-22T22:00:00Z",
+"location":"Circuit of the Americas, USA",
+"session":"practice",
+"source_series":"Formula 1",
+"groups":[
+"Cars"
+],
+"disc":"Open-wheel"
+},
+{
+"series":"Formula 1",
+"title":"United States GP – Practice 3",
+"start":"2027-10-23T17:30:00Z",
+"end":"2027-10-23T18:30:00Z",
+"location":"Circuit of the Americas, USA",
+"session":"practice",
+"source_series":"Formula 1",
+"groups":[
+"Cars"
+],
+"disc":"Open-wheel"
+},
+{
+"series":"Formula 1",
+"title":"United States GP – Qualifying",
+"start":"2027-10-23T21:00:00Z",
+"end":"2027-10-23T22:00:00Z",
+"location":"Circuit of the Americas, USA",
+"session":"qualifying",
+"source_series":"Formula 1",
+"groups":[
+"Cars"
+],
+"disc":"Open-wheel"
+},
+{
 "series":"World Rally-Raid",
 "title":"Rallye du Maroc",
 "date":"2027-10-24",
@@ -6114,10 +7108,11 @@
 },
 {
 "series":"Formula 1",
-"title":"Mexico City Grand Prix",
-"date":"2027-10-29",
-"endDate":"2027-10-31",
-"location":"Mexico City, Mexico",
+"title":"United States GP – Race",
+"start":"2027-10-24T20:00:00Z",
+"end":"2027-10-24T22:00:00Z",
+"location":"Circuit of the Americas, USA",
+"session":"race",
 "source_series":"Formula 1",
 "groups":[
 "Cars"
@@ -6173,6 +7168,32 @@
 "disc":"Open-wheel"
 },
 {
+"series":"Formula 1",
+"title":"Mexico City GP – Practice 1",
+"start":"2027-10-29T17:30:00Z",
+"end":"2027-10-29T18:30:00Z",
+"location":"Autódromo Hermanos Rodríguez, Mexico",
+"session":"practice",
+"source_series":"Formula 1",
+"groups":[
+"Cars"
+],
+"disc":"Open-wheel"
+},
+{
+"series":"Formula 1",
+"title":"Mexico City GP – Practice 2",
+"start":"2027-10-29T21:00:00Z",
+"end":"2027-10-29T22:00:00Z",
+"location":"Autódromo Hermanos Rodríguez, Mexico",
+"session":"practice",
+"source_series":"Formula 1",
+"groups":[
+"Cars"
+],
+"disc":"Open-wheel"
+},
+{
 "series":"WorldSBK",
 "title":"Round",
 "date":"2027-10-30",
@@ -6195,6 +7216,32 @@
 "Bikes"
 ],
 "disc":"Speedway"
+},
+{
+"series":"Formula 1",
+"title":"Mexico City GP – Practice 3",
+"start":"2027-10-30T17:30:00Z",
+"end":"2027-10-30T18:30:00Z",
+"location":"Autódromo Hermanos Rodríguez, Mexico",
+"session":"practice",
+"source_series":"Formula 1",
+"groups":[
+"Cars"
+],
+"disc":"Open-wheel"
+},
+{
+"series":"Formula 1",
+"title":"Mexico City GP – Qualifying",
+"start":"2027-10-30T21:00:00Z",
+"end":"2027-10-30T22:00:00Z",
+"location":"Autódromo Hermanos Rodríguez, Mexico",
+"session":"qualifying",
+"source_series":"Formula 1",
+"groups":[
+"Cars"
+],
+"disc":"Open-wheel"
 },
 {
 "series":"WorldSBK",
@@ -6221,6 +7268,19 @@
 "disc":"Tin-tops"
 },
 {
+"series":"Formula 1",
+"title":"Mexico City GP – Race",
+"start":"2027-10-31T20:00:00Z",
+"end":"2027-10-31T22:00:00Z",
+"location":"Autódromo Hermanos Rodríguez, Mexico",
+"session":"race",
+"source_series":"Formula 1",
+"groups":[
+"Cars"
+],
+"disc":"Open-wheel"
+},
+{
 "series":"WRC",
 "title":"Rally Chile",
 "date":"2027-11-04",
@@ -6233,18 +7293,6 @@
 "disc":"Rally"
 },
 {
-"series":"Formula 1",
-"title":"São Paulo Grand Prix",
-"date":"2027-11-05",
-"endDate":"2027-11-07",
-"location":"Interlagos, Brazil",
-"source_series":"Formula 1",
-"groups":[
-"Cars"
-],
-"disc":"Open-wheel"
-},
-{
 "series":"Supercars",
 "title":"Phillip Island Grand Prix Circuit",
 "date":"2027-11-05",
@@ -6255,6 +7303,32 @@
 "Cars"
 ],
 "disc":"Tin-tops"
+},
+{
+"series":"Formula 1",
+"title":"Brazilian GP – Practice 1",
+"start":"2027-11-05T14:30:00Z",
+"end":"2027-11-05T15:30:00Z",
+"location":"Autódromo José Carlos Pace, Brazil",
+"session":"practice",
+"source_series":"Formula 1",
+"groups":[
+"Cars"
+],
+"disc":"Open-wheel"
+},
+{
+"series":"Formula 1",
+"title":"Brazilian GP – Sprint Qualifying",
+"start":"2027-11-05T18:30:00Z",
+"end":"2027-11-05T19:30:00Z",
+"location":"Autódromo José Carlos Pace, Brazil",
+"session":"qualifying",
+"source_series":"Formula 1",
+"groups":[
+"Cars"
+],
+"disc":"Open-wheel"
 },
 {
 "series":"FIM Flat Track",
@@ -6293,6 +7367,32 @@
 "disc":"Endurance & GT"
 },
 {
+"series":"Formula 1",
+"title":"Brazilian GP – Sprint",
+"start":"2027-11-06T14:00:00Z",
+"end":"2027-11-06T15:00:00Z",
+"location":"Autódromo José Carlos Pace, Brazil",
+"session":"race",
+"source_series":"Formula 1",
+"groups":[
+"Cars"
+],
+"disc":"Open-wheel"
+},
+{
+"series":"Formula 1",
+"title":"Brazilian GP – Qualifying",
+"start":"2027-11-06T18:00:00Z",
+"end":"2027-11-06T19:00:00Z",
+"location":"Autódromo José Carlos Pace, Brazil",
+"session":"qualifying",
+"source_series":"Formula 1",
+"groups":[
+"Cars"
+],
+"disc":"Open-wheel"
+},
+{
 "series":"NASCAR Cup",
 "title":"Xfinity 500",
 "date":"2027-11-07",
@@ -6303,6 +7403,19 @@
 "Cars"
 ],
 "disc":"Tin-tops"
+},
+{
+"series":"Formula 1",
+"title":"Brazilian GP – Race",
+"start":"2027-11-07T17:00:00Z",
+"end":"2027-11-07T19:00:00Z",
+"location":"Autódromo José Carlos Pace, Brazil",
+"session":"race",
+"source_series":"Formula 1",
+"groups":[
+"Cars"
+],
+"disc":"Open-wheel"
 },
 {
 "series":"MotoGP",
@@ -6330,10 +7443,24 @@
 },
 {
 "series":"Formula 1",
-"title":"Las Vegas Grand Prix",
-"date":"2027-11-18",
-"endDate":"2027-11-20",
-"location":"Las Vegas, USA",
+"title":"Las Vegas GP – Practice 1",
+"start":"2027-11-19T00:30:00Z",
+"end":"2027-11-19T01:30:00Z",
+"location":"Las Vegas Strip Street Circuit, USA",
+"session":"practice",
+"source_series":"Formula 1",
+"groups":[
+"Cars"
+],
+"disc":"Open-wheel"
+},
+{
+"series":"Formula 1",
+"title":"Las Vegas GP – Practice 2",
+"start":"2027-11-19T04:00:00Z",
+"end":"2027-11-19T05:00:00Z",
+"location":"Las Vegas Strip Street Circuit, USA",
+"session":"practice",
 "source_series":"Formula 1",
 "groups":[
 "Cars"
@@ -6351,6 +7478,45 @@
 "Cars"
 ],
 "disc":"Endurance & GT"
+},
+{
+"series":"Formula 1",
+"title":"Las Vegas GP – Practice 3",
+"start":"2027-11-20T00:30:00Z",
+"end":"2027-11-20T01:30:00Z",
+"location":"Las Vegas Strip Street Circuit, USA",
+"session":"practice",
+"source_series":"Formula 1",
+"groups":[
+"Cars"
+],
+"disc":"Open-wheel"
+},
+{
+"series":"Formula 1",
+"title":"Las Vegas GP – Qualifying",
+"start":"2027-11-20T04:00:00Z",
+"end":"2027-11-20T05:00:00Z",
+"location":"Las Vegas Strip Street Circuit, USA",
+"session":"qualifying",
+"source_series":"Formula 1",
+"groups":[
+"Cars"
+],
+"disc":"Open-wheel"
+},
+{
+"series":"Formula 1",
+"title":"Las Vegas GP – Race",
+"start":"2027-11-21T04:00:00Z",
+"end":"2027-11-21T06:00:00Z",
+"location":"Las Vegas Strip Street Circuit, USA",
+"session":"race",
+"source_series":"Formula 1",
+"groups":[
+"Cars"
+],
+"disc":"Open-wheel"
 },
 {
 "series":"Supercars",
@@ -6401,18 +7567,6 @@
 "disc":"Open-wheel"
 },
 {
-"series":"Formula 1",
-"title":"Qatar Grand Prix",
-"date":"2027-12-03",
-"endDate":"2027-12-05",
-"location":"Lusail, Qatar",
-"source_series":"Formula 1",
-"groups":[
-"Cars"
-],
-"disc":"Open-wheel"
-},
-{
 "series":"Formula 2",
 "title":"Round 13 – Qatar",
 "date":"2027-12-03",
@@ -6426,10 +7580,63 @@
 },
 {
 "series":"Formula 1",
-"title":"Abu Dhabi Grand Prix",
-"date":"2027-12-10",
-"endDate":"2027-12-12",
-"location":"Yas Marina, Abu Dhabi",
+"title":"Qatar GP – Practice 1",
+"start":"2027-12-03T13:30:00Z",
+"end":"2027-12-03T14:30:00Z",
+"location":"Lusail International Circuit, Qatar",
+"session":"practice",
+"source_series":"Formula 1",
+"groups":[
+"Cars"
+],
+"disc":"Open-wheel"
+},
+{
+"series":"Formula 1",
+"title":"Qatar GP – Sprint Qualifying",
+"start":"2027-12-03T17:30:00Z",
+"end":"2027-12-03T18:30:00Z",
+"location":"Lusail International Circuit, Qatar",
+"session":"qualifying",
+"source_series":"Formula 1",
+"groups":[
+"Cars"
+],
+"disc":"Open-wheel"
+},
+{
+"series":"Formula 1",
+"title":"Qatar GP – Sprint",
+"start":"2027-12-04T14:00:00Z",
+"end":"2027-12-04T15:00:00Z",
+"location":"Lusail International Circuit, Qatar",
+"session":"race",
+"source_series":"Formula 1",
+"groups":[
+"Cars"
+],
+"disc":"Open-wheel"
+},
+{
+"series":"Formula 1",
+"title":"Qatar GP – Qualifying",
+"start":"2027-12-04T18:00:00Z",
+"end":"2027-12-04T19:00:00Z",
+"location":"Lusail International Circuit, Qatar",
+"session":"qualifying",
+"source_series":"Formula 1",
+"groups":[
+"Cars"
+],
+"disc":"Open-wheel"
+},
+{
+"series":"Formula 1",
+"title":"Qatar GP – Race",
+"start":"2027-12-05T16:00:00Z",
+"end":"2027-12-05T18:00:00Z",
+"location":"Lusail International Circuit, Qatar",
+"session":"race",
 "source_series":"Formula 1",
 "groups":[
 "Cars"
@@ -6443,6 +7650,71 @@
 "endDate":"2027-12-12",
 "location":"Yas Marina, Abu Dhabi",
 "source_series":"Formula 2",
+"groups":[
+"Cars"
+],
+"disc":"Open-wheel"
+},
+{
+"series":"Formula 1",
+"title":"Abu Dhabi GP – Practice 1",
+"start":"2027-12-10T09:30:00Z",
+"end":"2027-12-10T10:30:00Z",
+"location":"Yas Marina Circuit, UAE",
+"session":"practice",
+"source_series":"Formula 1",
+"groups":[
+"Cars"
+],
+"disc":"Open-wheel"
+},
+{
+"series":"Formula 1",
+"title":"Abu Dhabi GP – Sprint Qualifying",
+"start":"2027-12-10T13:30:00Z",
+"end":"2027-12-10T14:30:00Z",
+"location":"Yas Marina Circuit, UAE",
+"session":"qualifying",
+"source_series":"Formula 1",
+"groups":[
+"Cars"
+],
+"disc":"Open-wheel"
+},
+{
+"series":"Formula 1",
+"title":"Abu Dhabi GP – Sprint",
+"start":"2027-12-11T10:00:00Z",
+"end":"2027-12-11T11:00:00Z",
+"location":"Yas Marina Circuit, UAE",
+"session":"race",
+"source_series":"Formula 1",
+"groups":[
+"Cars"
+],
+"disc":"Open-wheel"
+},
+{
+"series":"Formula 1",
+"title":"Abu Dhabi GP – Qualifying",
+"start":"2027-12-11T14:00:00Z",
+"end":"2027-12-11T15:00:00Z",
+"location":"Yas Marina Circuit, UAE",
+"session":"qualifying",
+"source_series":"Formula 1",
+"groups":[
+"Cars"
+],
+"disc":"Open-wheel"
+},
+{
+"series":"Formula 1",
+"title":"Abu Dhabi GP – Race",
+"start":"2027-12-12T13:00:00Z",
+"end":"2027-12-12T15:00:00Z",
+"location":"Yas Marina Circuit, UAE",
+"session":"race",
+"source_series":"Formula 1",
 "groups":[
 "Cars"
 ],

@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-01T15:59:17Z",
+ "generated": "2027-01-02T20:03:11Z",
  "series": [
   {
    "series": "Formula 1",
@@ -438,30 +438,6 @@
    ]
   },
   {
-   "series": "World Rally-Raid",
-   "groups": [
-    "Bikes",
-    "Cars"
-   ],
-   "disc": "Rally-raid",
-   "tables": [
-    {
-     "cls": "",
-     "season": "2026",
-     "source": "Wikipedia",
-     "url": "https://en.wikipedia.org/wiki/2026_World_Rally-Raid_Championship",
-     "riders": [
-      {
-       "name": "Toby Price",
-       "pos": 18,
-       "pts": "27",
-       "last": "P8 (DAK)"
-      }
-     ]
-    }
-   ]
-  },
-  {
    "series": "EnduroGP",
    "groups": [
     "Bikes"
@@ -810,7 +786,7 @@
   {
    "series": "World Rally-Raid",
    "status": "ok",
-   "aussies": 1
+   "aussies": 0
   },
   {
    "series": "EnduroGP",
